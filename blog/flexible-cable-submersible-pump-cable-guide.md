@@ -1,4 +1,4 @@
-Title: Flexible and Submersible Pump Cable: Sizes and Prices
+Title: Submersible Pump and Flexible Cable: Size Chart and Prices
 URL: https://mountcable.com/blog/flexible-cable-submersible-pump-cable-guide
 Updated: 2026-12-16
 Summary: Choosing multi-core flexible cable and submersible pump cable — 2, 3 and 4 core, flat versus round, how to size for pump horsepower and depth, and approximate
@@ -9,7 +9,7 @@ Product Guide
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
 
-A single-phase submersible pump uses 3 core flat cable, sized by motor current and borewell depth. A 0.5 to 1 HP pump needs about 1.5 sq mm up to 150 ft, 2.5 sq mm to 300 ft and 4.0 sq mm to 500 ft. Confirm the size against the pump manufacturer's chart. 
+A single-phase submersible pump uses 3 core flat cable. Size it by motor current and borewell depth. For a 0.5 to 1 HP pump, use about 1.5 sq mm up to 150 ft, 2.5 sq mm up to 300 ft and 4.0 sq mm up to 500 ft. Confirm the size against the pump manufacturer's chart. 
 
 House wire covers the walls; flexible and submersible cable covers everything else — appliances, pumps, motors and outdoor runs. It is a smaller line on the bill and a common place to get the sizing wrong. 
 
@@ -28,7 +28,7 @@ House wire is single-core with relatively few strands, built to sit still inside
 
 ## Sizing submersible pump cable 
 
-Two things decide the size: motor current and cable length down the borewell. Voltage drop over depth is the factor that catches people out — a cable that is adequate at 100 feet may starve the motor at 400 feet. 
+Two things decide the size: motor current and cable length down the borewell. Depth is the one that catches people out, because voltage drop grows with length. A cable that is adequate at 100 feet may starve the motor at 400 feet. For a 0.5 to 1 HP single-phase pump, move up from 1.5 sq mm to 2.5 sq mm beyond 150 ft, and to 4.0 sq mm beyond 300 ft. 
 
 | Pump | Up to 150 ft | 150–300 ft | 300–500 ft |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Two things decide the size: motor current and cable length down the borewell. Vo
 | 1.5 – 2 HP | 3 core 2.5 sq mm | 3 core 4.0 sq mm | 3 core 6.0 sq mm |
 | 3 – 5 HP | 3 core 4.0 sq mm | 3 core 6.0 sq mm | 3 core 10.0 sq mm |
 
-Indicative only — confirm against the pump manufacturer's chart for your exact motor rating and depth. Approximate rates run about ₹55–₹95 per metre for 3 core 1.5 sq mm flat, ₹90–₹150 for 2.5 sq mm and ₹140–₹240 for 4.0 sq mm. 
+Approximate rates for 3 core flat submersible cable are about ₹55–₹95 per metre for 1.5 sq mm, ₹90–₹150 for 2.5 sq mm and ₹140–₹240 for 4.0 sq mm. These sizes are indicative only. Confirm them against the pump manufacturer's chart for your exact motor rating and depth. 
 
 ## What "submersible grade" actually means 
 

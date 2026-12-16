@@ -1,7 +1,7 @@
-Title: Duplicate Havells Wire: 6 Signs to Check Before Buying
+Title: Havells Wire Original vs Duplicate: 6 Checks Before Buying
 URL: https://mountcable.com/blog/how-to-identify-duplicate-havells-wire
 Updated: 2026-12-16
-Summary: Havells is among the most counterfeited electrical names in India. Six signs — on the wire, the box and the bill — that tell genuine from fake.
+Summary: How to check Havells wire is original: print along the wire, metre numbers in sequence, carton print, QR or hologram check, copper and coil winding.
 
 Safety 
 
@@ -19,7 +19,7 @@ Few electrical brands are asked for by name as often as Havells, and in the coun
 - **2. Sequential metre marking.** Draw out a few metres; the numbers must increase in order. Repeats and jumps expose both fakes and short-length coils.
 - **3. Packaging print quality.** Compare the carton against one you know is genuine: sharpness of the logo, colour shade, spelling in the fine print. Counterfeit printing is rarely perfect.
 - **4. Brand verification features.** Where Havells provides a QR code, hologram or scratch-based verification on the pack, use it before paying. Refuse explanations for why it "cannot be checked today".
-- **5. Copper condition.** Bright, uniform strands at the cut end. Dull or greyish copper is a walk-away signal.
+- **5. Copper condition.** Look at the cut end. Genuine copper strands are bright and uniform. Dull or greyish copper is a walk-away signal.
 - **6. Coil winding.** Factory winding is tight and even. Loose, untidy coils suggest rewinding or tampering. 
 
 ## The two tests that need no expertise 

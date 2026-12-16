@@ -1,7 +1,7 @@
 Title: Duplicate Polycab Wire Is Everywhere: Here Is How to Catch It
 URL: https://mountcable.com/blog/how-to-identify-duplicate-polycab-wire
 Updated: 2026-12-16
-Summary: Polycab's scale makes it a favourite target for counterfeiters. Learn the markings, packaging cues and pricing logic that separate genuine coils from fakes.
+Summary: Read the insulation print, check the carton and QR or hologram, and compare prices. Spot duplicate Polycab wire before billing with these simple checks.
 
 Safety 
 
@@ -11,11 +11,11 @@ By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru
 
 To catch duplicate Polycab wire, have the shop pull out three or four metres and read the insulation. Genuine wire shows the brand name, size, standards marking and metre numbers in clean sequence. Faint print, repeated numbers, misspelt cartons or a price far below other shops point to a fake. 
 
-When a brand becomes the largest wire and cable maker in the country, two things follow: everyone asks for it by name, and counterfeiters start printing its logo. Polycab is a victim of its own success. The people who copy it rely on a simple fact — wire is judged by its label, bought in a hurry, and then buried inside conduits where no one can inspect it for the next twenty years. 
+Polycab is the largest wire and cable maker in the country. So people ask for it by name, and counterfeiters copy its logo. Fakes work because wire is judged by its label and bought in a hurry. Then it is buried inside conduits where no one can inspect it for the next twenty years. 
 
 ## Start with the wire itself 
 
-Ignore the box for a moment and read the conductor's insulation. Genuine Polycab wire is printed along its length with the brand name, the conductor size in sq mm, the relevant ISI or standards marking, and running metre numbers in clean sequence. On duplicates the print is often faint, unevenly spaced, or the metre numbers repeat. Ask the shop to pull out three or four metres and read it with your own eyes before billing. 
+Read the insulation first, not the box. Genuine Polycab wire is printed along its length with the brand name, the conductor size in sq mm, the ISI or standards marking, and running metre numbers in clean sequence. On duplicates the print is often faint or unevenly spaced, or the metre numbers repeat. Ask the shop to pull out three or four metres and read it yourself before billing. 
 
 ## Then examine the packaging 
 
@@ -26,7 +26,7 @@ Ignore the box for a moment and read the conductor's insulation. Genuine Polycab
 
 ## The price test never lies 
 
-This is the check that requires no expertise at all. Electrical trade margins are 3 to 5 percent, which means a genuine seller simply cannot go far below the prevailing market rate. When one shop quotes dramatically less than everyone else for the same Polycab item, that discount is not generosity — it is the standard signature of duplicate stock. Compare two or three shops and be suspicious of the outlier. 
+This check needs no expertise. Electrical trade margins are 3 to 5 percent, so a genuine seller cannot go far below the market rate. If one shop quotes far less than others for the same Polycab item, treat it as a sign of duplicate stock. Compare two or three shops and be suspicious of the outlier. 
 
 ## The channel test 
 

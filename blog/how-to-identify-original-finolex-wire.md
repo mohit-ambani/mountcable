@@ -9,15 +9,15 @@ Safety
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
 
-To check that Finolex wire is original, scan the QR code on the box and confirm it opens Finolex's official page with details matching the carton. Then look for clean printing, an intact seal, and sharp, evenly spaced brand, size and metre markings on the wire. Buying from an authorised distributor is the best safeguard. 
+To check if Finolex wire is original, scan the QR code on the box with your phone. A genuine carton opens Finolex's official page, and the details shown match the carton. Next, check for clean printing and an intact seal. Then read the wire itself: the brand, size and metre markings should be sharp and evenly spaced. Buying from an authorised distributor is the best safeguard. 
 
-Wire is hidden inside your walls for decades — so buying genuine, quality wire is one of the most important safety decisions in your home. Counterfeit and sub-standard wire uses less or impure copper and weaker insulation, which can overheat. Here's how to protect yourself. 
+Wire stays hidden inside your walls for decades, so buying genuine wire is a key safety decision for your home. Counterfeit and sub-standard wire uses less or impure copper and weaker insulation, which can overheat. Use these six checks before you buy. 
 
 ## 1. Buy from an authorized distributor 
 
 The single best safeguard. Authorized distributors source directly through Finolex's official channel, so the product is guaranteed genuine and warranty-backed. Mount Cable India is one of India's largest Finolex distributors — our surety is 100% original Finolex, every time. Not sure about a shop? [Ask to see their Finolex authorisation certificate](https://mountcable.com/blog/authorised-finolex-dealer-check) — every genuine channel partner holds one. 
 
-## 2. Scan the QR code on the box 
+## 2. Scan the QR code on the box with your phone 
 
 Finolex packaging carries a QR code you can scan with your phone to verify authenticity — it should open Finolex's official verification page with details matching the carton. No QR, a blurry code, or a code that opens a random website means walk away. [Step-by-step QR verification guide here.](https://mountcable.com/blog/finolex-qr-code-scan-genuine) 
 
@@ -27,7 +27,7 @@ Genuine Finolex boxes are cleanly printed with consistent branding, batch detail
 
 ## 4. Look for standards markings on the wire 
 
-Original wire carries clear, repeated printing along its length — brand, size (sq mm), grade and standards mark. The print should be sharp and evenly spaced. 
+Original wire is printed clearly and repeatedly along its length. Look for the brand, size (sq mm), grade and standards mark. The print should be sharp and evenly spaced. 
 
 ## 5. Sequential metre marking 
 

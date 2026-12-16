@@ -1,7 +1,7 @@
 Title: Finolex vs Polycab vs RR Kabel vs KEI: Best House Wire?
 URL: https://mountcable.com/blog/finolex-vs-polycab-vs-rr-kabel-vs-kei-wire-comparison
-Updated: 2026-07-22
-Summary: A neutral, factual look at India's four leading house-wire brands — what each is generally known for, and how to choose the right one for your budget
+Updated: 2026-12-16
+Summary: Same-grade prices sit within a few percent. We recommend Finolex FR-LSH for Bangalore homes: two QR codes verify every carton. See how the four compare.
 
 Comparison 
 
@@ -13,9 +13,9 @@ By Mount Cable India · July 22, 2026 · 35 years serving Bengaluru
 
 Head-to-head: [Finolex vs Polycab](https://mountcable.com/finolex-vs-polycab-wire), [KEI vs Finolex](https://mountcable.com/blog/kei-vs-finolex-wire-which-is-better), [RR Kabel vs Finolex](https://mountcable.com/blog/rr-kabel-vs-finolex-wire-which-is-better). Current Finolex prices: [per metre and per coil](https://mountcable.com/blog/finolex-wire-price-per-meter). 
 
-Ask five electricians which wire brand is "the best" and you will likely get five different answers, each defended with equal confidence. The honest answer is that Finolex, Polycab, RR Kabel and KEI are all established, widely used brands in the Indian market, and each has built its reputation on a slightly different strength. This guide lays out what each brand is generally known for, so you can match the brand to your own budget and requirement rather than someone else's opinion. 
+All four are established, widely used brands in India, and each is known for a different strength. Finolex is known for consistent FR and FR-LSH wire. Polycab is the largest by scale. RR Kabel is known for its FireX and HF ranges. KEI brings an industrial power-cable pedigree. This guide shows where each one fits, so you can match the brand to your own budget and project. 
 
-## What each brand is generally known for 
+## What Finolex, Polycab, RR Kabel and KEI are known for 
 
 **Finolex** is one of the longest-standing names in Indian house wiring, built on a reputation for consistent FR and FR-LSH insulated wire that has been the default choice in homes for decades. **Polycab** is India's largest wire and cable manufacturer by scale, with a broad range that stretches from house wire into a wide FMEG catalogue. **RR Kabel** has built strong recognition around its FireX and HF flame-retardant wire ranges, alongside a fast-growing FMEG portfolio. **KEI** carries a strong industrial and power-cable pedigree and is well trusted for housing wires that draw on that same manufacturing heritage. 
 
@@ -28,11 +28,11 @@ Ask five electricians which wire brand is "the best" and you will likely get fiv
 | RR Kabel | FireX / HF flame-retardant ranges | Mid | Buyers prioritising flame-retardant and heat-resistant specification |
 | KEI | Power-cable pedigree carried into housing wire | Economical to mid | Value-conscious buyers who still want an industrial-grade heritage |
 
-Price positions above are relative to each other and can shift with copper prices, grade and gauge — always confirm current rates rather than relying on general positioning. 
+The price positions above are relative to each other. They shift with copper prices, grade and gauge, so confirm current rates before you buy. 
 
 ## So which one should you actually buy? 
 
-There is no single "best" brand across the board — the right pick depends on your budget, the grade of wire your project needs, and sometimes simply which brand your electrician is most comfortable installing. A premium living-room circuit and a utility-area circuit do not need to use the same grade, and a like-for-like comparison across brands only means something when you are comparing an equivalent specification — same gauge, same FR or FRLS grade, same coil length. 
+For a house in Bangalore, we recommend Finolex in the FR-LSH grade, because every carton can be verified with two QR codes. Beyond that, pick by budget, the grade your project needs and the brand your electrician is used to installing. Compare brands only on an equivalent specification: same gauge, same FR or FRLS grade, same coil length. A living-room circuit and a utility-area circuit do not need the same grade. Whichever brand you choose, a genuine coil of the right size matters most. 
 
 ## Compare all four on one quote 
 

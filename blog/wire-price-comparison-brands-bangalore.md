@@ -11,7 +11,7 @@ By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru
 
 Finolex, Polycab, KEI, RR Kabel and V-Guard house wire prices differ by only single-digit percent on the same grade. A 90 m coil of 1.5 sq mm FR wire falls in an approximate band of ₹1,800 to ₹2,300 across all five in Bangalore in 2026. These ranges move with copper. 
 
-Every house builder eventually lines up four quotes and finds they are not comparable — different brands, different grades, different coil lengths. This page puts the major brands side by side so you can at least compare like with like. 
+Four wire quotes for the same house rarely compare like with like. Brands, grades and coil lengths all differ. This page puts the major brands side by side on the same 90 m coil. For current Finolex rates by size and grade, see our Finolex wire price today page. 
 
 ## Approximate 90m coil price bands (Bangalore, 2026) 
 
@@ -23,16 +23,16 @@ Every house builder eventually lines up four quotes and finds they are not compa
 | RR Kabel | ₹1,850 – ₹2,250 | ₹3,050 – ₹3,600 | ₹4,550 – ₹5,350 |
 | V-Guard | ₹1,800 – ₹2,200 | ₹2,950 – ₹3,500 | ₹4,450 – ₹5,250 |
 
-Approximate ranges that move with copper. The overlap between brands is the real story — the honest spread between major brands is single-digit percent, not the 20–30% that some quotes suggest. 
+These are approximate ranges, and they move with copper. The brands overlap heavily. The honest spread between major brands is single-digit percent, not the 20–30% that some quotes suggest. 
 
 ## What actually differs between the major brands 
 
-Less than marketing implies. All the brands above use electrolytic-grade copper and meet the same IS standards. The genuine differences: 
+The differences are smaller than marketing implies. All the brands above use electrolytic-grade copper and meet the same IS standards. What genuinely differs: 
 
 - **Insulation formulation and grade names.** Each brand's premium range (FRLS, low-smoke, halogen-free) has its own name and its own price step.
-- **Coil length options.** 90m is universal; 180m and 300m availability varies by brand and region.
+- **Coil length options.** 90m is universal. 180m and 300m availability varies by brand and region, so confirm the coil length before you compare a 300m price.
 - **Colour range and consistency** across batches, which matters if you extend wiring later.
-- **Local availability and replacement speed** — genuinely important, and where a strong local distributor makes more practical difference than the brand name.
+- **Local availability and replacement speed.** This genuinely matters. Here a strong local distributor makes more practical difference than the brand name.
 - **Counterfeit exposure.** The most heavily copied brands are the most popular ones, which is an argument for buying from an authorised source rather than for avoiding the brand. 
 
 ## How to compare quotes properly 

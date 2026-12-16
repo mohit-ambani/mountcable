@@ -1,6 +1,6 @@
 Title: Finolex Silver vs Gold: Difference and Price (₹2,257 vs ₹2,536)
 URL: https://mountcable.com/blog/finolex-silver-vs-gold-90m
-Updated: 2026-08-03
+Updated: 2026-12-16
 Summary: Finolex Silver and Gold are both FR house wire in 90 m coils; Gold is the higher line. A 1.5 sq mm coil is ₹2,257 in Silver and ₹2,536 in Gold.
 
 Buying Guide 
@@ -11,7 +11,7 @@ By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru
 
 **Finolex 90M Silver and 90M Gold are both flame-retardant (FR) grade house wire supplied in 90-metre coils, with Gold as the premium tier of the two. For ordinary domestic lighting, fan and socket circuits either does the job. The choice that materially changes fire behaviour is not Silver versus Gold but FR versus FR-LSH versus Ultra.** 
 
-## What the two ranges are 
+## Finolex Silver vs Gold: what differs and what does not 
 
 [Finolex 90M Silver](https://mountcable.com/finolex/90m-silver) is the everyday FR house wire — PVC insulated, electrolytic-grade bare copper conductor, 90-metre coil, available from 0.75 to 6.0 sq mm. It is what the great majority of houses in Karnataka are actually wired with. 
 
@@ -29,7 +29,7 @@ By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru
 | Typical use | Lights, fans, sockets, AC and geyser points | Lights, fans, sockets, AC and geyser points |
 | Price | Lower | Higher |
 
-Notice the row that does not change between the two columns: smoke and halogen behaviour. Both are FR. Moving from Silver to Gold moves you up a tier within the same grade — it does not change what the insulation does in a fire. 
+Smoke and halogen behaviour is the same in both columns. Both are FR. Gold moves you up a tier within the same grade. It does not change what the insulation does in a fire. 
 
 ## The decision most people should actually be making 
 
@@ -74,7 +74,7 @@ Indicative only — layout, point count and run lengths move these figures a gre
 
 Gold costs more than Silver, and both move with the copper market, because most of what you are paying for in a coil is the copper inside it. That is why we publish approximate ranges on the [Finolex price list page](https://mountcable.com/price-lists/finolex-price-list) rather than a rate card that would be wrong within days. 
 
-For today's exact difference on your specific list, message it across. And apply the standard test to whatever you are quoted anywhere: genuine branded wire runs on a 3 to 5 per cent dealer margin, so a seller 15 per cent below the market is not being generous — the money is coming out of the coil. 
+For today's price on every size in your list, send it across. Use one test on any quote you get. Genuine branded wire runs on a 3 to 5 per cent dealer margin. A seller 15 per cent below the market is not being generous. The money is coming out of the coil. 
 
 **Buying Finolex anywhere in Karnataka?** Mount Cable India is one of the largest dealers and distributors of Finolex cables in the country, working from two Bengaluru showrooms — Chickpete and Jayanagar. WhatsApp your list to [88676 76700](https://wa.me/918867676700) for an itemised quotation within 60 minutes. No obligation to buy: using it as a reference price to check someone else is a perfectly good reason to ask. 
 
