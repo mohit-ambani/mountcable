@@ -1,7 +1,7 @@
-Title: RR Kabel vs Finolex Wires: Which Is Better?
+Title: Finolex vs RR Kabel Wire: Which Is Better for Home Wiring?
 URL: https://mountcable.com/blog/rr-kabel-vs-finolex-wire-which-is-better
-Updated: 2026-09-08
-Summary: RR Kabel positions itself above Finolex on price with its Firex LS0H and Unilay conductor ranges.
+Updated: 2026-12-16
+Summary: Finolex matches RR Kabel on ISI copper and offers FR-LSH and halogen-free grades for less. See when RR Kabel's Firex LS0H premium is worth paying.
 
 Comparison 
 
@@ -9,7 +9,7 @@ Comparison
 
 By Mount Cable India · September 8, 2026 · 35 years serving Bengaluru 
 
-**RR Kabel is the premium-priced brand of the two and earns part of that premium with its Firex LS0H low-smoke range and its Unilay conductor; Finolex matches it on the ISI copper inside, offers an equivalent FR-LSH and halogen-free grade at a lower price, and is easier to verify and to buy in Bangalore. For most homes Finolex is the better value; RR Kabel is the choice when the specification names it or when the buyer wants the top-of-market brand.** 
+**For most homes, Finolex is the better value. It matches RR Kabel on the ISI copper inside. It offers an equivalent FR-LSH and halogen-free grade at a lower price. It is also easier to verify and to buy in Bangalore. RR Kabel costs more and earns part of that with its Firex LS0H low-smoke range and Unilay conductor. Choose RR Kabel when the specification names it or when you want the top-of-market brand.** 
 
 ## The two brands 
 
@@ -26,7 +26,7 @@ RR Kabel, from Mumbai, sells on the strength of international certifications and
 - **Price.** RR Kabel list prices sit above Finolex for the same size and grade, and dealer prices follow. Mount Cable India's Finolex Silver Pack coils are ₹2,257 in 1.5 sq mm and ₹3,683 in 2.5 sq mm, current to 4 September 2026, taxes extra. See the [Finolex price list](https://mountcable.com/price-lists/finolex-price-list).
 - **An equivalent grade for every RR Kabel grade.** Flamegard FR-LSH answers Firex LS0H for flats and stairwells; Finoultra is the halogen-free e-beam range. [FR vs FR-LSH vs Finoultra](https://mountcable.com/blog/fr-vs-frls-vs-finolex-ultra) explains which to use where.
 - **Verification.** Two QR codes checked against Finolex's own server, in ten seconds with the [Finolex wire scanner](https://mountcable.com/finolex-wire-scanner).
-- **Availability and coil options.** Finolex is in every Bangalore shop and offers 45, 90, 180, 300 and 200 m coils; RR Kabel is largely a 90 m coil brand stocked by fewer retailers. 
+- **Availability and coil options.** Finolex is in every Bangalore shop. It comes in 45, 90, 180, 200 and 300 m coils. RR Kabel is largely a 90 m coil brand, and fewer retailers stock it. 
 
 ## Grade for grade 
 

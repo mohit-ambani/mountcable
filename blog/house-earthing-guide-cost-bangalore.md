@@ -1,4 +1,4 @@
-Title: House Earthing in Bangalore: Types, Materials and What It Costs
+Title: House Earthing Cost in Bangalore: Per Pit Price and Materials
 URL: https://mountcable.com/blog/house-earthing-guide-cost-bangalore
 Updated: 2026-12-16
 Summary: Why earthing matters more than most people realise, the difference between conventional and chemical earthing, electrode types, earth resistance targets
@@ -34,7 +34,7 @@ Bangalore's rocky, often dry soil makes resistance harder to achieve than in all
 ## How many earth pits does a house need? 
 
 - **Apartment or small flat** — the building's earthing serves you; verify continuity at your sockets.
-- **Independent house** — at least two pits: one for the neutral/body earth and one separate earth. Three is common on larger homes.
+- **Independent house**: at least two pits, one for the neutral/body earth and one separate earth. Larger homes commonly have three.
 - **With solar or a borewell pump** — an additional dedicated pit is usually specified.
 - **With sensitive electronics or a home office** — a clean, dedicated earth is worth the extra pit. 
 
@@ -42,7 +42,7 @@ Bangalore's rocky, often dry soil makes resistance harder to achieve than in all
 
 For domestic installations, aim for an earth resistance below 5 ohms, and below 1 ohm where sensitive equipment or solar is involved. This is measurable — an earth resistance tester gives a number in minutes. Ask your electrician to test and record it, and to retest after the monsoon. An earthing system that has never been measured is an assumption, not a protection. 
 
-## What the material list looks like 
+## Earthing material list for a house 
 
 - Earth electrode — GI pipe, copper-bonded rod or chemical electrode.
 - Earth strip — GI or copper, sized to the installation.

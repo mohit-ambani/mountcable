@@ -9,9 +9,9 @@ Free Calculator
 
 Mount Cable India · Bengaluru · 35 years in electrical distribution 
 
-A 2BHK house usually needs 12 to 20 coils of 90 m wire across all sizes for about 70 points, including earth wire. Enter your point counts, average run length, meter to DB distance and wastage allowance, and the calculator gives the number of coils for your house. 
+A 2BHK house usually needs 12 to 20 coils of 90 m wire across all sizes for about 70 points, including earth wire. To calculate your wire quantity, enter your point counts, average run length, meter to DB distance and wastage allowance. The calculator then gives the number of coils your house needs. 
 
-Contractors quote coils generously because leftover wire stays with them. Enter your actual point counts and this gives you an independent estimate, including the earth wire that is so often under-ordered. 
+Use this to check a contractor's quote. Contractors quote coils generously because leftover wire stays with them. Enter your actual point counts and you get an independent estimate, including the earth wire that is so often under-ordered. 
 
 Light & fan points 6A socket points 16A power sockets AC / geyser points Average run per point (m) Meter to DB distance (m) Wastage allowance Coil length 
 

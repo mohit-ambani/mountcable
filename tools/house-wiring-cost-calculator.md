@@ -1,4 +1,4 @@
-Title: House Wiring Cost Calculator — Bangalore 2026
+Title: House Wiring Cost Calculator Bangalore 2026 | 2BHK & 3BHK
 URL: https://mountcable.com/tools/house-wiring-cost-calculator
 Updated: 2026-12-16
 Summary: Estimate the electrical material cost for a house in Bangalore — wire, conduit, switches, MCBs, DB, earthing, fans and lights — by size and specification level.
@@ -9,7 +9,7 @@ Free Calculator
 
 Mount Cable India · Bengaluru · 35 years in electrical distribution 
 
-Electrical material for a 2BHK in Bangalore costs approximately ₹1,30,000 to ₹1,90,000 at standard specification, and a 3BHK typically runs ₹1,50,000 to ₹3,00,000. Labour is not included. Enter your built-up area, switch points, air conditioners, wire grade and switch range for a planning budget for your house. 
+A 2BHK in Bangalore needs about ₹1,30,000 to ₹1,90,000 of electrical material at standard specification. A 3BHK typically needs ₹1,50,000 to ₹3,00,000. These figures cover material only, not labour. Enter your built-up area, switch points, air conditioners, wire grade and switch range to get a planning budget for your house. 
 
 Enter your built-up area, point count and the specification level you have in mind. The result is an approximate **material** budget in current Bangalore bands, broken down so you can see where the money actually goes — and which line to adjust if the total is too high. 
 

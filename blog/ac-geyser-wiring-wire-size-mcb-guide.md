@@ -1,7 +1,7 @@
-Title: AC and Geyser Wiring: Wire Size and MCB Rating
+Title: Geyser and AC Wire Size: 2.5 or 4 sq mm, and Which MCB
 URL: https://mountcable.com/blog/ac-geyser-wiring-wire-size-mcb-guide
 Updated: 2026-12-16
-Summary: How to wire high-load appliances correctly — wire size for 1, 1.5 and 2 ton ACs and for geysers, MCB and RCBO selection, dedicated circuits, stabiliser points
+Summary: A 2000W geyser needs 2.5 sq mm wire and a 16A MCB; a 3000W geyser or 1.5 ton AC needs 4.0 sq mm and 20A. See why, plus the mistakes to avoid.
 
 Product Guide 
 
@@ -9,11 +9,11 @@ Product Guide
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
 
-A 1.5 ton AC needs 4.0 sq mm wire and a 20A Curve C MCB. A 2000W geyser needs 2.5 sq mm wire with a 16A MCB, and a 3000W geyser needs 4.0 sq mm with 20A. Give each appliance its own circuit, and go one wire size up on runs beyond about 20 metres. 
+Quick answer: a 2000W geyser needs 2.5 sq mm wire and a 16A MCB. A 3000W geyser needs 4.0 sq mm wire and a 20A MCB. A 1.5 ton AC needs 4.0 sq mm wire and a 20A Curve C MCB. Give each appliance its own circuit. On runs beyond about 20 metres, go one wire size up. 
 
 Air conditioners and geysers are the two highest-load appliances in an Indian home and the two most often wired incorrectly, because both are frequently added after the house is built. 
 
-## Wire size and protection by appliance 
+## Wire size and MCB rating for each AC and geyser 
 
 | Appliance | Approx load | Wire size | MCB |
 | --- | --- | --- | --- |

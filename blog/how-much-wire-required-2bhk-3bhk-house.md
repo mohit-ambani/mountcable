@@ -1,7 +1,7 @@
-Title: How Much Wire Is Required for a 2BHK or 3BHK House?
+Title: How Much Wire for a 2BHK or 3BHK House? Coils by Size
 URL: https://mountcable.com/blog/how-much-wire-required-2bhk-3bhk-house
 Updated: 2026-12-16
-Summary: A practical method to calculate house wire quantity — how many 90m coils of 1.0, 1.5, 2.5, 4.0 and 6.0 sq mm you need, why contractors over-order, and how
+Summary: A 2BHK needs about 4 to 6 coils of 1.5 sq mm and 3 to 5 of 2.5 sq mm wire; a 3BHK needs 7 to 10 and 5 to 8. All 90 m coils. Here is the method.
 
 Buying Guide 
 
@@ -9,9 +9,9 @@ Buying Guide
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
 
-A 2BHK with about 70 points needs roughly 4 to 6 coils of 1.5 sq mm wire and 3 to 5 of 2.5 sq mm. A 3BHK with about 110 points needs 7 to 10 and 5 to 8. These are 90 m coils; the 1.0, 4.0, 6.0 sq mm and earth wires are extra. 
+A 2BHK with about 70 points needs roughly 4 to 6 coils of 1.5 sq mm wire and 3 to 5 coils of 2.5 sq mm. A 3BHK with about 110 points needs 7 to 10 coils of 1.5 sq mm and 5 to 8 coils of 2.5 sq mm. One coil is 90 metres. The 1.0, 4.0 and 6.0 sq mm wires and the earth wire are extra. 
 
-Wire is the second-largest line on a house electrical bill and the easiest one to over-order. Contractors quote coils generously because leftover wire belongs to them, not to you. Here is how to work out the real number. 
+Wire is the second-largest line on a house electrical bill and the easiest to over-order. Contractors quote coils generously because leftover wire belongs to them, not to you. Count your points to find the real number. 
 
 ## The method: count points, not square feet 
 
@@ -27,7 +27,7 @@ Each point needs wire from the DB to the point and back, plus vertical drops, pl
 
 ## The quick estimate 
 
-A working rule for Bangalore homes: **average run length per point is 9–14 metres** of each conductor. Multiply points by run length, by the number of conductors (phase, neutral and earth — so three), then divide by 90 to get coils. 
+A working rule for Bangalore homes: **average run length per point is 9–14 metres** of each conductor. The formula is simple. Coils = points × run length × 3 conductors (phase, neutral and earth) ÷ 90 metres per coil. 
 
 | Wire size | 2BHK (~70 points) | 3BHK (~110 points) | Typical use |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ A working rule for Bangalore homes: **average run length per point is 9–14 met
 | 6.0 sq mm | 1 coil | 1–2 coils | Mains, meter to DB |
 | Earth (green) | 2–3 coils | 4–5 coils | All circuits |
 
-A 90m coil is the standard house-wire pack in India. Some brands also sell 180m and 300m coils, which cost less per metre and are worth it on larger houses. 
+One coil of house wire in India is normally 90 metres. Some brands also sell 180 m and 300 m coils. These cost less per metre and are worth it on larger houses. 
 
 ## Why 90m coils, and when to buy bigger 
 

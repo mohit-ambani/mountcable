@@ -13,7 +13,7 @@ Anchor by Panasonic and Legrand are the two switch brands Bangalore buyers ask u
 
 **Both are reputable, ISI-marked switch brands. Anchor is a familiar value choice. We recommend Legrand because its mechanism and premium ranges are a step up, Legrand states a 10-year manufacturing-defect replacement on Myrius and Britzy switches and sockets, and at Mount Cable India's 65% off MRP Legrand costs about the same as Anchor.**
 
-## MRP compared, like for like
+## Legrand vs Anchor switch prices: MRP compared, like for like
 
 | Item (MRP) | Legrand Britzy | Anchor Penta modular | Legrand Lyncus | Anchor Roma Urban |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ MRP inclusive of GST: Legrand Corp MPL 2026, Anchor by Panasonic pricelist April
 
 ## Where each fits
 
-Anchor Penta and Roma are long-established, widely available ranges and a sensible budget choice. Legrand's ladder runs from Britzy and Allzy to Lyncus and Myrius, so one brand covers every room from utility to living room, with Legrand DX3 MCBs behind them.
+Legrand's switch ranges run from Britzy and Allzy to Lyncus and Myrius. One brand covers every room, from utility to living room, with Legrand DX3 MCBs behind them. Anchor Penta and Roma are long-established, widely available ranges and a sensible budget choice.
 
 ## Our recommendation
 

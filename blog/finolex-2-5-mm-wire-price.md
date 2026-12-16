@@ -1,7 +1,7 @@
-Title: Finolex 2.5 mm Wire Price 2026: Coil, 180 m and Per Metre
+Title: Finolex 2.5 sq mm Wire Price 2026: 90 m, 180 m and 300 m
 URL: https://mountcable.com/blog/finolex-2-5-mm-wire-price
-Updated: 2026-08-03
-Summary: Finolex 2.5 sq mm wire price: 90 m coil ₹3,683 Silver, ₹4,032 Gold, ₹3,739 FR-LSH; 180 m ₹7,186; 300 m ₹10,852. Per-metre price and what the size is used for.
+Updated: 2026-12-16
+Summary: Finolex 2.5 sq mm wire: 90 m ₹3,683 Silver, ₹4,032 Gold; 180 m ₹7,186; 300 m ₹10,852. How to scan both QR codes to check it is original.
 
 Pricing 
 
@@ -9,7 +9,7 @@ Pricing
 
 By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru 
 
-**One 90 m coil of Finolex 2.5 sq mm is ₹3,683 in Silver FR, ₹4,032 in Gold FR and ₹3,739 in FR-LSH at Mount Cable India, which is about ₹40.9 a metre. The 180 m FR coil is ₹7,186 and the 300 m coil is ₹10,852 (about ₹36.2 a metre).** Every pack and coil length is listed below, current to 4 September 2026. Taxes extra as applicable. Larger quantities are priced better. 
+**Finolex 2.5 sq mm wire costs ₹3,683 for a 90 m Silver FR coil, ₹4,032 in Gold FR and ₹3,739 in FR-LSH at Mount Cable India. That is about ₹40.9 a metre. The 180 m FR coil is ₹7,186. The 300 m coil is ₹10,852, about ₹36.2 a metre.** Every pack and coil length is listed below, current to 4 September 2026. Taxes extra as applicable. Larger quantities are priced better. 
 
 ## Finolex 2.5 sq mm price — every pack 
 
@@ -31,15 +31,15 @@ Taxes extra as applicable. Larger quantities are priced better than the rates sh
 
 ## What 2.5 sq mm wire is used for 
 
-Finolex 2.5 sq mm is the size for **16A power sockets, kitchen points and geysers**. In a normal house that means kitchen, fridge, washing machine, geyser. The matching protection is a **16A, Curve C** breaker at the distribution board. 
+Use Finolex 2.5 sq mm for **16A power sockets, kitchen points and geysers**. In a house that means the kitchen, fridge, washing machine and geyser circuits. Protect it with a **16A, Curve C** breaker at the distribution board. 
 
 Anything intended for a fridge, microwave or washing machine belongs on 2.5, not 1.5. 
 
 Typical requirement: **3–5 coils in a 2BHK, 5–8 in a 3BHK**, though the real number depends on your point count and the run length from the distribution board. Work out your own quantity with the [wire quantity calculator](https://mountcable.com/tools/wire-quantity-calculator), and confirm the size for each circuit with the [wire size calculator](https://mountcable.com/tools/wire-size-calculator) — a long run can need the next size up purely because of voltage drop. 
 
-## What you get at this price
+## How to check Finolex wire is original before you pay
 
-**100% genuine Finolex stock, verified by you before you pay.** Every carton carries a QR on the outside and a second QR inside the box. Scan both at your own site: a genuine coil passes both, while a genuine carton refilled with duplicate wire passes only the outer scan. Anything that does not verify goes back on the vehicle and you pay nothing for it.
+**Scan both QR codes on the carton. A genuine Finolex coil passes both.** Every carton has one QR on the outside and a second QR inside the box. Scan both at your own site before you pay. A genuine carton refilled with duplicate wire passes only the outer scan. Anything that does not verify goes back on the vehicle and you pay nothing for it.
 
 Taxes extra as applicable. Larger quantities are priced better than the rates shown. Use our quote as your reference price anywhere in Bangalore — there is no obligation to buy from us, and plenty of people ask purely to cross-check another shop. 
 

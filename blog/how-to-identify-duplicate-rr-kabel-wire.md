@@ -1,7 +1,7 @@
 Title: How to Identify Duplicate RR Kabel Wire: 7 Checks Before You Pay
 URL: https://mountcable.com/blog/how-to-identify-duplicate-rr-kabel-wire
 Updated: 2026-12-16
-Summary: RR Kabel is one of the most copied wire brands in India. These seven practical checks help you spot a fake coil before it disappears inside your walls.
+Summary: How to check RR Kabel wire is original: read the print, metre marking, QR code or hologram, copper colour and coil weight before you pay.
 
 Safety 
 
@@ -9,9 +9,9 @@ Safety
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
 
-To identify duplicate RR Kabel wire, look for faded or uneven printing, metre markings that repeat or skip, blurry labels, dull copper, a light coil or loose winding. Use the brand's QR code or hologram where provided. A price far below two or three other shops is also a warning sign. 
+To check if RR Kabel wire is original, look at the print, metre marking, label, copper, coil weight and winding before you pay. The print along the wire should be crisp and even. Metre numbers should run in sequence without repeats or skips. The label should be sharp, the copper bright, and the coil tight and of normal weight. Use the brand's QR code or hologram where provided. A price far below two or three other shops is a warning sign. 
 
-RR Kabel has spent decades building a reputation for flame-retardant, long-life house wire, and that reputation is exactly what counterfeiters trade on. Wire is the perfect product to fake: once it goes inside a conduit and behind plaster, nobody ever sees it again, and very few buyers can judge copper quality by eye. A duplicate coil looks almost identical on the shelf but may carry thinner copper, recycled metal or substandard insulation that fails years later, hidden inside your walls. 
+Counterfeiters copy RR Kabel because buyers trust its flame-retardant, long-life house wire. Wire is easy to fake. Once it goes inside a conduit and behind plaster, nobody sees it again, and few buyers can judge copper by eye. A duplicate coil can look almost identical on the shelf but carry thinner copper, recycled metal or substandard insulation that fails years later inside your walls. 
 
 ## Seven checks before you pay 
 
@@ -25,7 +25,7 @@ RR Kabel has spent decades building a reputation for flame-retardant, long-life 
 
 ## The price test 
 
-Electrical distribution runs on 3 to 5 percent margins. No genuine seller can price RR Kabel far below the market and survive, so a price that looks like a steal is the classic duplicate signature. Compare quotes from two or three shops; the outlier that is dramatically cheaper is the one to question, not celebrate. 
+A price far below the market is the classic sign of duplicate wire. Electrical distribution runs on 3 to 5 percent margins, so no genuine seller can sell RR Kabel much cheaper and survive. Compare quotes from two or three shops. Question the one that is dramatically cheaper. 
 
 ## The channel test 
 

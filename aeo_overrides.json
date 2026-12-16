@@ -1,4 +1,18 @@
 {
+ "blog/ac-geyser-wiring-wire-size-mcb-guide.html": {
+  "description": "A 2000W geyser needs 2.5 sq mm wire and a 16A MCB; a 3000W geyser or 1.5 ton AC needs 4.0 sq mm and 20A. See why, plus the mistakes to avoid.",
+  "replace": [
+   [
+    "A 1.5 ton AC needs 4.0 sq mm wire and a 20A Curve C MCB. A 2000W geyser needs 2.5 sq mm wire with a 16A MCB, and a 3000W geyser needs 4.0 sq mm with 20A. Give each appliance its own circuit, and go one wire size up on runs beyond about 20 metres.",
+    "Quick answer: a 2000W geyser needs 2.5 sq mm wire and a 16A MCB. A 3000W geyser needs 4.0 sq mm wire and a 20A MCB. A 1.5 ton AC needs 4.0 sq mm wire and a 20A Curve C MCB. Give each appliance its own circuit. On runs beyond about 20 metres, go one wire size up."
+   ],
+   [
+    "Wire size and protection by appliance",
+    "Wire size and MCB rating for each AC and geyser"
+   ]
+  ],
+  "title": "Geyser and AC Wire Size: 2.5 or 4 sq mm, and Which MCB"
+ },
  "blog/best-modular-switch-brands-india-2026.html": {
   "description": "Anchor for every budget, Legrand for a premium finish, Schneider for engineering, Greatwhite for design at a competitive price. See which fits each room.",
   "replace": [
@@ -20,6 +34,28 @@
    ]
   ],
   "title": "Best Modular Switch Brands in India (2026): 4 Compared"
+ },
+ "blog/finolex-2-5-mm-wire-price.html": {
+  "description": "Finolex 2.5 sq mm wire: 90 m ₹3,683 Silver, ₹4,032 Gold; 180 m ₹7,186; 300 m ₹10,852. How to scan both QR codes to check it is original.",
+  "replace": [
+   [
+    "<strong>One 90 m coil of Finolex 2.5 sq mm is &#8377;3,683 in Silver FR, &#8377;4,032 in Gold FR and &#8377;3,739 in FR-LSH at Mount Cable India, which is about &#8377;40.9 a metre. The 180 m FR coil is &#8377;7,186 and the 300 m coil is &#8377;10,852 (about &#8377;36.2 a metre).</strong> Every pack and coil length is listed below, current to 4 September 2026. Taxes extra as applicable. Larger quantities are priced better.",
+    "<strong>Finolex 2.5 sq mm wire costs &#8377;3,683 for a 90 m Silver FR coil, &#8377;4,032 in Gold FR and &#8377;3,739 in FR-LSH at Mount Cable India. That is about &#8377;40.9 a metre. The 180 m FR coil is &#8377;7,186. The 300 m coil is &#8377;10,852, about &#8377;36.2 a metre.</strong> Every pack and coil length is listed below, current to 4 September 2026. Taxes extra as applicable. Larger quantities are priced better."
+   ],
+   [
+    "Finolex 2.5 sq mm is the size for <strong>16A power sockets, kitchen points and geysers</strong>. In a normal house that means kitchen, fridge, washing machine, geyser.\nThe matching protection is a <strong>16A, Curve C</strong> breaker at the distribution board.",
+    "Use Finolex 2.5 sq mm for <strong>16A power sockets, kitchen points and geysers</strong>. In a house that means the kitchen, fridge, washing machine and geyser circuits.\nProtect it with a <strong>16A, Curve C</strong> breaker at the distribution board."
+   ],
+   [
+    "What you get at this price",
+    "How to check Finolex wire is original before you pay"
+   ],
+   [
+    "<strong>100% genuine Finolex stock, verified by you before you pay.</strong> Every carton carries a QR on the outside and a second QR inside the box. Scan both at your own site: a genuine coil passes both, while a genuine carton refilled with duplicate wire passes only the outer scan. Anything that does not verify goes back on the vehicle and you pay nothing for it.",
+    "<strong>Scan both QR codes on the carton. A genuine Finolex coil passes both.</strong> Every carton has one QR on the outside and a second QR inside the box. Scan both at your own site before you pay. A genuine carton refilled with duplicate wire passes only the outer scan. Anything that does not verify goes back on the vehicle and you pay nothing for it."
+   ]
+  ],
+  "title": "Finolex 2.5 sq mm Wire Price 2026: 90 m, 180 m and 300 m"
  },
  "blog/finolex-silver-vs-gold-90m.html": {
   "replace": [
@@ -75,6 +111,41 @@
   ],
   "title": "Submersible Pump and Flexible Cable: Size Chart and Prices"
  },
+ "blog/house-earthing-guide-cost-bangalore.html": {
+  "replace": [
+   [
+    "What the material list looks like",
+    "Earthing material list for a house"
+   ],
+   [
+    "<strong>Independent house</strong> — at least two pits: one for the neutral/body earth and one separate earth. Three is common on larger homes.",
+    "<strong>Independent house</strong>: at least two pits, one for the neutral/body earth and one separate earth. Larger homes commonly have three."
+   ]
+  ],
+  "title": "House Earthing Cost in Bangalore: Per Pit Price and Materials"
+ },
+ "blog/how-much-wire-required-2bhk-3bhk-house.html": {
+  "description": "A 2BHK needs about 4 to 6 coils of 1.5 sq mm and 3 to 5 of 2.5 sq mm wire; a 3BHK needs 7 to 10 and 5 to 8. All 90 m coils. Here is the method.",
+  "replace": [
+   [
+    "A 2BHK with about 70 points needs roughly 4 to 6 coils of 1.5 sq mm wire and 3 to 5 of 2.5 sq mm. A 3BHK with about 110 points needs 7 to 10 and 5 to 8. These are 90 m coils; the 1.0, 4.0, 6.0 sq mm and earth wires are extra.",
+    "A 2BHK with about 70 points needs roughly 4 to 6 coils of 1.5 sq mm wire and 3 to 5 coils of 2.5 sq mm. A 3BHK with about 110 points needs 7 to 10 coils of 1.5 sq mm and 5 to 8 coils of 2.5 sq mm. One coil is 90 metres. The 1.0, 4.0 and 6.0 sq mm wires and the earth wire are extra."
+   ],
+   [
+    "Wire is the second-largest line on a house electrical bill and the easiest one to over-order. Contractors quote coils generously because leftover wire belongs to them, not to you. Here is how to work out the real number.",
+    "Wire is the second-largest line on a house electrical bill and the easiest to over-order. Contractors quote coils generously because leftover wire belongs to them, not to you. Count your points to find the real number."
+   ],
+   [
+    "A working rule for Bangalore homes: <strong>average run length per point is 9–14 metres</strong> of each conductor. Multiply points by run length, by the number of conductors (phase, neutral and earth — so three), then divide by 90 to get coils.",
+    "A working rule for Bangalore homes: <strong>average run length per point is 9–14 metres</strong> of each conductor. The formula is simple. Coils = points × run length × 3 conductors (phase, neutral and earth) ÷ 90 metres per coil."
+   ],
+   [
+    "A 90m coil is the standard house-wire pack in India. Some brands also sell 180m and 300m coils, which cost less per metre and are worth it on larger houses.",
+    "One coil of house wire in India is normally 90 metres. Some brands also sell 180 m and 300 m coils. These cost less per metre and are worth it on larger houses."
+   ]
+  ],
+  "title": "How Much Wire for a 2BHK or 3BHK House? Coils by Size"
+ },
  "blog/how-to-identify-duplicate-havells-wire.html": {
   "description": "How to check Havells wire is original: print along the wire, metre numbers in sequence, carton print, QR or hologram check, copper and coil winding.",
   "replace": [
@@ -102,6 +173,23 @@
    ]
   ]
  },
+ "blog/how-to-identify-duplicate-rr-kabel-wire.html": {
+  "description": "How to check RR Kabel wire is original: read the print, metre marking, QR code or hologram, copper colour and coil weight before you pay.",
+  "replace": [
+   [
+    "To identify duplicate RR Kabel wire, look for faded or uneven printing, metre markings that repeat or skip, blurry labels, dull copper, a light coil or loose winding. Use the brand's QR code or hologram where provided. A price far below two or three other shops is also a warning sign.",
+    "To check if RR Kabel wire is original, look at the print, metre marking, label, copper, coil weight and winding before you pay. The print along the wire should be crisp and even. Metre numbers should run in sequence without repeats or skips. The label should be sharp, the copper bright, and the coil tight and of normal weight. Use the brand's QR code or hologram where provided. A price far below two or three other shops is a warning sign."
+   ],
+   [
+    "RR Kabel has spent decades building a reputation for flame-retardant, long-life house wire, and that reputation is exactly what counterfeiters trade on. Wire is the perfect product to fake: once it goes inside a conduit and behind plaster, nobody ever sees it again, and very few buyers can judge copper quality by eye. A duplicate coil looks almost identical on the shelf but may carry thinner copper, recycled metal or substandard insulation that fails years later, hidden inside your walls.",
+    "Counterfeiters copy RR Kabel because buyers trust its flame-retardant, long-life house wire. Wire is easy to fake. Once it goes inside a conduit and behind plaster, nobody sees it again, and few buyers can judge copper by eye. A duplicate coil can look almost identical on the shelf but carry thinner copper, recycled metal or substandard insulation that fails years later inside your walls."
+   ],
+   [
+    "Electrical distribution runs on 3 to 5 percent margins. No genuine seller can price RR Kabel far below the market and survive, so a price that looks like a steal is the classic duplicate signature. Compare quotes from two or three shops; the outlier that is dramatically cheaper is the one to question, not celebrate.",
+    "A price far below the market is the classic sign of duplicate wire. Electrical distribution runs on 3 to 5 percent margins, so no genuine seller can sell RR Kabel much cheaper and survive. Compare quotes from two or three shops. Question the one that is dramatically cheaper."
+   ]
+  ]
+ },
  "blog/how-to-identify-original-finolex-wire.html": {
   "replace": [
    [
@@ -121,6 +209,41 @@
     "Original wire is printed clearly and repeatedly along its length. Look for the brand, size (sq mm), grade and standards mark. The print should be sharp and evenly spaced."
    ]
   ]
+ },
+ "blog/rr-kabel-vs-finolex-wire-which-is-better.html": {
+  "description": "Finolex matches RR Kabel on ISI copper and offers FR-LSH and halogen-free grades for less. See when RR Kabel's Firex LS0H premium is worth paying.",
+  "replace": [
+   [
+    "<strong>RR Kabel is the premium-priced brand of the two and earns part of that premium with its Firex LS0H\nlow-smoke range and its Unilay conductor; Finolex matches it on the ISI copper inside, offers an equivalent FR-LSH and\nhalogen-free grade at a lower price, and is easier to verify and to buy in Bangalore. For most homes Finolex is the\nbetter value; RR Kabel is the choice when the specification names it or when the buyer wants the top-of-market brand.</strong>",
+    "<strong>For most homes, Finolex is the better value. It matches RR Kabel on the ISI copper inside. It offers an equivalent FR-LSH and halogen-free grade at a lower price. It is also easier to verify and to buy in Bangalore. RR Kabel costs more and earns part of that with its Firex LS0H low-smoke range and Unilay conductor. Choose RR Kabel when the specification names it or when you want the top-of-market brand.</strong>"
+   ],
+   [
+    "<strong>Availability and coil options.</strong> Finolex is in every Bangalore shop and offers 45, 90, 180, 300\nand 200 m coils; RR Kabel is largely a 90 m coil brand stocked by fewer retailers.",
+    "<strong>Availability and coil options.</strong> Finolex is in every Bangalore shop. It comes in 45, 90, 180, 200 and 300 m coils. RR Kabel is largely a 90 m coil brand, and fewer retailers stock it."
+   ]
+  ],
+  "title": "Finolex vs RR Kabel Wire: Which Is Better for Home Wiring?"
+ },
+ "blog/switchgear-brands-comparison-india.html": {
+  "replace": [
+   [
+    "Choose Schneider for a wide protection range, Legrand to match a premium switch range, HPL for good value in a mainstream home, GreatWhite when you buy switches and switchgear together, and Anchor on a tight budget. Single-pole MCBs run from about ₹150 at entry level to ₹800 for premium.",
+    "Choose Legrand to match a premium switch range. Choose Schneider for a wide protection range. HPL is good value for a mainstream home. GreatWhite works well when you buy switches and switchgear together. Anchor suits a tight budget. Single-pole MCBs run from about ₹150 at entry level to ₹800 for premium."
+   ],
+   [
+    "Switchgear is bought once and relied on for twenty years, so the brand decision matters more here than in almost any other category in a house. Here is an honest comparison of what is actually available in Bangalore.",
+    "You buy switchgear once and rely on it for twenty years. That makes the brand choice matter more here than in most other parts of a house. Below is an honest comparison of the brands actually available in Bangalore, with price bands and what to check beyond the name."
+   ],
+   [
+    "Where each brand sits",
+    "Where each switchgear brand sits on price and range"
+   ],
+   [
+    "For most Bangalore homes: a mid-range board and MCBs from one brand, a 30mA RCCB from the same family, RCBOs on the geyser and any outdoor circuit, and everything bought in sealed boxes from an authorised source. Spending up to premium is defensible if you want the wider protection range or are matching a premium switch series; spending down to the cheapest available is not, because this is the category where the saving is smallest and the consequence largest.",
+    "For most Bangalore homes, pick a mid-range board and MCBs from one brand. Add a 30mA RCCB from the same family. Fit RCBOs on the geyser and any outdoor circuit. Buy everything in sealed boxes from an authorised source. Spending up to premium makes sense if you want the wider protection range or are matching a premium switch series. Spending down to the cheapest available does not, because here the saving is smallest and the consequence largest."
+   ]
+  ],
+  "title": "Switchgear Brands in India: Legrand vs Schneider vs HPL"
  },
  "blog/which-switch-brand-should-you-buy.html": {
   "description": "The best modular switch brand in India depends on your budget per switch. See the price bands from Hifi to Norisys and when Legrand is worth paying for.",
@@ -171,6 +294,51 @@
    [
     "<strong>Local availability and replacement speed</strong> — genuinely important, and where a strong local distributor makes more practical difference than the brand name.",
     "<strong>Local availability and replacement speed.</strong> This genuinely matters. Here a strong local distributor makes more practical difference than the brand name."
+   ]
+  ]
+ },
+ "legrand-vs-anchor-switches.html": {
+  "replace": [
+   [
+    "MRP compared, like for like",
+    "Legrand vs Anchor switch prices: MRP compared, like for like"
+   ],
+   [
+    "Anchor Penta and Roma are long-established, widely available ranges and a sensible budget choice. Legrand's ladder runs from Britzy and Allzy to Lyncus and Myrius, so one brand covers every room from utility to living room, with Legrand DX3 MCBs behind them.",
+    "Legrand's switch ranges run from Britzy and Allzy to Lyncus and Myrius. One brand covers every room, from utility to living room, with Legrand DX3 MCBs behind them. Anchor Penta and Roma are long-established, widely available ranges and a sensible budget choice."
+   ]
+  ]
+ },
+ "tools/house-wiring-cost-calculator.html": {
+  "replace": [
+   [
+    "Electrical material for a 2BHK in Bangalore costs approximately ₹1,30,000 to ₹1,90,000 at standard specification, and a 3BHK typically runs ₹1,50,000 to ₹3,00,000. Labour is not included. Enter your built-up area, switch points, air conditioners, wire grade and switch range for a planning budget for your house.",
+    "A 2BHK in Bangalore needs about ₹1,30,000 to ₹1,90,000 of electrical material at standard specification. A 3BHK typically needs ₹1,50,000 to ₹3,00,000. These figures cover material only, not labour. Enter your built-up area, switch points, air conditioners, wire grade and switch range to get a planning budget for your house."
+   ],
+   [
+    "Wiring labour in Bangalore is typically quoted per point or as a percentage of material and is <strong>not</strong> included above. The biggest lever on this total is the switch range — moving between entry and premium can change the figure by more than a lakh on a large house.",
+    "Wiring labour is <strong>not</strong> included above. In Bangalore it is typically quoted per point or as a percentage of material. The switch range moves this total the most. On a large house, moving between entry and premium switches can change the figure by more than a lakh."
+   ]
+  ],
+  "title": "House Wiring Cost Calculator Bangalore 2026 | 2BHK & 3BHK"
+ },
+ "tools/wire-quantity-calculator.html": {
+  "replace": [
+   [
+    "A 2BHK house usually needs 12 to 20 coils of 90 m wire across all sizes for about 70 points, including earth wire. Enter your point counts, average run length, meter to DB distance and wastage allowance, and the calculator gives the number of coils for your house.",
+    "A 2BHK house usually needs 12 to 20 coils of 90 m wire across all sizes for about 70 points, including earth wire. To calculate your wire quantity, enter your point counts, average run length, meter to DB distance and wastage allowance. The calculator then gives the number of coils your house needs."
+   ],
+   [
+    "Contractors quote coils generously because leftover wire stays with them. Enter your actual point counts and this gives you an independent estimate, including the earth wire that is so often under-ordered.",
+    "Use this to check a contractor's quote. Contractors quote coils generously because leftover wire stays with them. Enter your actual point counts and you get an independent estimate, including the earth wire that is so often under-ordered."
+   ],
+   [
+    "An estimate for planning, not a substitute for the electrician measuring your actual layout. Order about 90% of this and top up after the first floor is pulled — we deliver next day across Bangalore, so there is no reason to carry spare coils.",
+    "This is an estimate for planning. It does not replace your electrician measuring your actual layout. Order about 90% of this and top up after the first floor is pulled. We deliver next day across Bangalore, so there is no reason to carry spare coils."
+   ],
+   [
+    "100% genuine, QR-verified material · free next-day delivery across Bangalore · pay on delivery — and 35 years of trust behind every order. Exact quote on WhatsApp within 60 minutes.",
+    "100% genuine, QR-verified material · free next-day delivery across Bangalore · pay on delivery, with 35 years of trust behind every order. Exact quote on WhatsApp within 60 minutes."
    ]
   ]
  }
