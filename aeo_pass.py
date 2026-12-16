@@ -57,7 +57,7 @@ def locs():
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'wbr', 'area', 'col', 'embed', 'track'}
 DROP = {'script', 'style', 'noscript', 'svg', 'nav', 'footer', 'form', 'button', 'iframe', 'template', 'select', 'head'}
 DROP_ID = {'pilars-bookbar', 'navlinks', 'pilars-hookbar'}
-DROP_CLASS = {'nav', 'footer', 'site-header', 'site-footer', 'cta-band', 'ctaband', 'cta-banner', 'breadcrumb', 'crumbs', 'aeo-line', 'btn-text'}
+DROP_CLASS = {'nav', 'footer', 'site-header', 'site-footer', 'cta-band', 'ctaband', 'cta-banner', 'breadcrumb', 'crumbs', 'aeo-line', 'btn-text', 'aeo-related'}
 
 
 class MD(HTMLParser):

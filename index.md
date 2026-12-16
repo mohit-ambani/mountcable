@@ -43,7 +43,7 @@ Genuine products from the brands you trust
 
 [legrand](https://mountcable.com/brands/legrand)[Hi-Fi](https://mountcable.com/brands/hifi) 
 
-[See our brands →](https://mountcable.com/index#brands) 
+[See our brands →](https://mountcable.com/#brands) 
 
 Which Brand Should You Buy? 
 

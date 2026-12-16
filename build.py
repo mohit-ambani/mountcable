@@ -4053,7 +4053,8 @@ if __name__ == "__main__":
     build_tools_hub()
     for t in TOOLS: build_tool(t)
     build_sitemap()
-    import aeo_openings, aeo_pass
+    import aeo_links, aeo_openings, aeo_pass
+    aeo_links.main()     # direct links, and no page left without links
     aeo_openings.main()  # answer-first opening paragraphs
     aeo_pass.main()      # titles, updated dates, Markdown copies; always last
     total = 1 + len(I18N_LANGS) + len(BRANDS) + len(CATEGORIES) + len(AREAS) + len(KARNATAKA_CITIES) + 7 + len(BLOG) + len(SEO_PAGES) + len(FINOLEX_RANGE) + len(PRICE_LISTS) + len(KNOWLEDGE) + len(TOOLS)
