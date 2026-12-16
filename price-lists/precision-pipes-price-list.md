@@ -1,11 +1,13 @@
 Title: Precision Conduit Pipe Price List Bangalore (2026)
 URL: https://mountcable.com/price-lists/precision-pipes-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Precision PVC conduit prices in Bangalore: 20/25/32mm pipes, casing-capping, bends, junction and modular boxes.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # Precision Pipes Conduit Price List — Bangalore (2026) 
+
+Precision PVC conduit in medium gauge costs roughly ₹55 to ₹80 for a 20mm pipe and ₹75 to ₹110 for a 25mm pipe, per 3m length, in Bangalore in 2026. Heavy gauge is about ₹70 to ₹100 and ₹95 to ₹135. Rates move with resin costs, so ask for an exact quote. 
 
 This page shows approximate, MRP-linked price ranges for Precision PVC conduits and accessories in Bangalore for 2026. PVC pricing follows resin costs and market cycles, so actual rates move through the year. Mount Cable stocks the full Precision range at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

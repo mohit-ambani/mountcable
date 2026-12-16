@@ -1,6 +1,6 @@
 Title: Which Switch Brand Should You Buy? A Budget-Wise Guide
 URL: https://mountcable.com/blog/which-switch-brand-should-you-buy
-Updated: 2026-07-23
+Updated: 2026-12-16
 Summary: Modular switch brands in India span a wide price ladder, from very economical entry-level ranges to designer luxury ranges.
 
 Buying Guide 
@@ -8,6 +8,8 @@ Buying Guide
 # Which Switch Brand Should You Buy? A Budget-Wise Guide to Hifi, Elleys, Lisha, GM, Legrand and Norisys 
 
 By Mount Cable India · July 23, 2026 · 35 years serving Bengaluru 
+
+Choose a switch brand by your budget per switch: Hifi at about ₹8 to ₹12, Elleys at ₹13 to ₹17, Lisha at ₹18 to ₹22, GM at ₹23 to ₹28, Legrand at ₹30 to ₹50 and Norisys at ₹75 to ₹85. These bands are illustrative. Legrand is generally the safer premium pick for living areas. 
 
 Walk into any electrical shop and ask for "a good modular switch" and you will likely be shown five or six different brands, each at a different price point, each with someone confidently calling it the best. The truth is simpler than it sounds: there is no single best switch brand for every home. The right pick depends on how much you want to spend per switch, and — just as importantly — what you personally value most: raw durability, a modern look, or plain value for money. This guide lays out the budget ladder and the priority-based picks so you can make that call for your own home rather than relying on whichever brand the shop in front of you happens to stock. 
 

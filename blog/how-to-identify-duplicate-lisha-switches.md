@@ -1,6 +1,6 @@
 Title: Duplicate Lisha Switches: How Buyers Get Fooled, and How Not To
 URL: https://mountcable.com/blog/how-to-identify-duplicate-lisha-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Budget switch brands like Lisha are faked more casually than premium ones. Here is the inspection routine that catches copies before they reach your wall.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Duplicate Lisha Switches: How Buyers Get Fooled, and How Not To 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To avoid duplicate Lisha switches, toggle several pieces and feel for a clean, consistent click, fit one into its plate to check for even gaps, and look for clear embossing and ratings on the back. For bulk orders, inspect pieces from the middle of the carton, not just the top layer. 
 
 There is a myth that counterfeiters only bother with premium brands. In reality, budget-friendly names like Lisha get copied constantly, because at lower price points buyers inspect even less. A switch that costs relatively little gets tossed into the order without a glance — and that casualness is the counterfeiter's entire business model. Lisha, like any real manufacturer, meets standards and stands behind its product; the copies borrowing its name do neither. 
 

@@ -1,6 +1,6 @@
 Title: Switchgear Brands Compared: Legrand, Schneider, HPL
 URL: https://mountcable.com/blog/switchgear-brands-comparison-india
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How the major Indian switchgear brands compare on range, price band, availability and where each fits — plus what to look for beyond the brand name when buying
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Switchgear Brands Compared: Schneider, Legrand, HPL, GreatWhite and Anchor 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Choose Schneider for a wide protection range, Legrand to match a premium switch range, HPL for good value in a mainstream home, GreatWhite when you buy switches and switchgear together, and Anchor on a tight budget. Single-pole MCBs run from about ₹150 at entry level to ₹800 for premium. 
 
 Switchgear is bought once and relied on for twenty years, so the brand decision matters more here than in almost any other category in a house. Here is an honest comparison of what is actually available in Bangalore. 
 

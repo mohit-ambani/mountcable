@@ -1,13 +1,13 @@
 Title: Finolex CCTV and Co-axial Cable Price List 2026
 URL: https://mountcable.com/price-lists/finolex-cctv-cable-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex CCTV cable (3+1, 4+1, Gen Z, RG59 combo) and co-axial cable (RG6, RG11, RG59 in CU, CCS, CCA) prices, current to 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex CCTV and co-axial cable price list 2026 
 
-Finolex CCTV and co-axial cable at Mount Cable India's selling price, from the Finolex list effective 4 September 2026. Taxes extra as applicable. 
+Finolex CCTV cable costs ₹1,904 for a 90 m coil of 3+1 and ₹2,148 for 4+1. Co-axial RG 6 CCS, the usual pick for DTH and TV points, is ₹1,144 per 100 m. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 ## Finolex CCTV cable
 

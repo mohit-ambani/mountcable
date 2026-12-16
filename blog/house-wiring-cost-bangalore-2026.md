@@ -1,6 +1,6 @@
 Title: House Wiring Cost in Bangalore 2026: 2BHK, 3BHK, Villa
 URL: https://mountcable.com/blog/house-wiring-cost-bangalore-2026
-Updated: 2026-07-22
+Updated: 2026-12-16
 Summary: What actually drives your electrical wiring bill, illustrative material cost ranges by home size, and how to get an exact itemised quote instead of guessing.
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # House Wiring Cost in Bangalore (2026): What a 2BHK, 3BHK and Villa Actually Cost 
 
 By Mount Cable India · July 22, 2026 · 35 years serving Bengaluru 
+
+House wiring material in Bangalore costs roughly ₹35,000 to ₹60,000 for a 2BHK, ₹55,000 to ₹95,000 for a 3BHK and ₹1,10,000 to ₹2,20,000 for an independent villa in 2026. These are illustrative planning ranges and exclude labour. Your cost depends on the number of points, wire sizes and switch brand. 
 
 "What does house wiring cost in Bangalore?" is one of the most common questions we get on WhatsApp, and it rarely has a single number as an answer. Total wiring cost depends on far more than square footage — it depends on how the home is planned, wired and finished. This guide explains what actually drives the number, gives illustrative planning ranges by home size, and shows how to get an exact figure for your own home. 
 

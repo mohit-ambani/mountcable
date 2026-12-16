@@ -1,6 +1,6 @@
 Title: MCB, RCCB and RCBO: What Each One Does and What Your Home Needs
 URL: https://mountcable.com/blog/mcb-rccb-rcbo-guide-for-homes
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: A plain-language guide to home switchgear — what an MCB protects, why an RCCB saves lives, when an RCBO is worth it, correct ratings for Indian homes and how
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # MCB, RCCB and RCBO: What Each One Does and What Your Home Needs 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+An MCB protects your wiring from overload and short circuit. An RCCB protects people from electric shock by tripping when current leaks to earth. An RCBO does both jobs for a single circuit. Your home needs both kinds of protection, because an MCB will not save you from a shock. 
 
 Switchgear is the part of a house electrical list that people understand least and question most. It is also the part where a wrong choice is genuinely dangerous rather than merely expensive. 
 

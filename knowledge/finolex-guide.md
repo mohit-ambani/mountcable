@@ -1,6 +1,6 @@
 Title: Finolex Wires Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/finolex-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Everything home builders should know about Finolex wires: FR and FR-LSH ranges, what Finolex is best at, how to verify genuine coils, and Bangalore pricing.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Finolex: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Finolex is a Pune-based wire and cable maker, and its FR wire is the safe default for house wiring. The main ranges are FR in 1.0 to 6 sq mm, FR-LSH (Flamegard) for apartments and basements where smoke matters, and multicore flexible cables for pumps and appliances. 
 
 Finolex Cables is one of the most recognised names in Indian house wiring. For decades, electricians across Karnataka have specified **Finolex FR wires** almost by reflex, and for a homeowner doing a one-time wiring job, that reputation matters: the wire inside your walls is the one component you cannot easily replace later. 
 

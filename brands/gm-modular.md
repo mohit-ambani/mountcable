@@ -1,6 +1,6 @@
 Title: GM Modular Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/gm-modular
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized GM Modular dealer & distributor in Bengaluru. Designer modular switches, plates and LED lighting in a wide range of colours and finishes.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ GM Modular
 
 # GM Modular dealer & distributor in Bengaluru 
 
-Designer modular switches, plates and LED lighting in a wide range of colours and finishes. 
+Mount Cable India is a GM Modular dealer and distributor in Bengaluru, supplying 100% original stock with free next-day delivery and payment at your site. You can buy GM modular switches and plates in a wide range of colours and finishes, sockets, USB chargers, LED lighting and home automation. 
 
 ## About our GM Modular range 
 

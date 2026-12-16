@@ -1,6 +1,6 @@
 Title: 3M Electrical Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/3m-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: 3M electrical guide for Bangalore: Scotch and Temflex insulation tapes, splicing and termination products, why tape quality matters, and genuine checks.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # 3M: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+3M makes the electrical insulation tapes that the trade uses as its standard. Scotch Super 33+ is the premium vinyl tape for a tight, lasting wrap, and Temflex is the value tape for general home wiring. For joints exposed to moisture, 3M also makes resin kits and mastic tapes. 
 
 3M is the company behind the world's benchmark electrical insulation tapes. Every joint your electrician makes is finished with tape, and that thin layer is all that insulates a live conductor inside your wall. That is why the trade treats **3M Scotch** tapes as the standard against which every other tape is judged. 
 

@@ -1,11 +1,13 @@
 Title: Univyin Cables Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/univyin-cables-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Univyin cable prices in Bangalore: budget-friendly ISI FR wires 1.0 to 6.0 sq mm 90m coils and multicore flexibles.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # Univyin Cables Price List — Bangalore (2026) 
+
+Univyin FR house wire in Bangalore costs approximately ₹1,550 to ₹1,850 for a 90 m coil of 1.5 sq mm and ₹2,550 to ₹3,000 for 2.5 sq mm in 2026. It is a value-focused, ISI-marked brand. Rates move with copper, so WhatsApp 88676 76700 for an exact quote within 60 minutes. 
 
 This page shows approximate, MRP-linked price ranges for Univyin cables in Bangalore for 2026. Univyin is a value-focused ISI-marked wire brand that rental projects and budget builds in Karnataka use widely, and its rates also move with the copper market. Mount Cable stocks Univyin at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

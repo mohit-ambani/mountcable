@@ -1,11 +1,13 @@
 Title: Legrand MCB Price List 2026: DX3 MRP and 65% Off Net Price
 URL: https://mountcable.com/price-lists/legrand-mcb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand DX3 MCB price list 2026: MRP and net price at 65% off for SP, DP, TP and FP in C and D curve, every rating, plus isolators.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand MCB price list 2026 (DX3) 
+
+A Legrand DX3 C curve MCB, 6 to 32A, costs ₹173 in single pole, ₹593 in double pole and ₹1,305 in four pole at Mount Cable India in Bangalore. Every rating inside a band costs the same, so a 6A and a 32A match, and the next jump comes at 40A. 
 
 Every Legrand DX3 MCB with its MRP from the Corp MPL 2026. Legrand prices MCBs in rating bands, so a 6A and a 32A of the same pole cost the same, and the jump comes at 40A. Mount Cable India stocks the full DX3 range in Bangalore and sells below MRP. 
 

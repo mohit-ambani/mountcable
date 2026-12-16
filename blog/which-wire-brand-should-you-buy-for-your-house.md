@@ -1,6 +1,6 @@
 Title: Which Wire Brand Should You Buy for Your House?
 URL: https://mountcable.com/blog/which-wire-brand-should-you-buy-for-your-house
-Updated: 2026-07-23
+Updated: 2026-12-16
 Summary: Finolex, Polycab, Havells, V-Guard, Anchor, RR Kabel, KEI, Fybros and Orbit all come up in Bangalore wire conversations.
 
 Buying Guide 
@@ -8,6 +8,8 @@ Buying Guide
 # Which Wire Brand Should You Buy for Your House? Finolex, Polycab and Every Other Option Compared 
 
 By Mount Cable India · July 23, 2026 · 35 years serving Bengaluru 
+
+For most homes, buy Finolex: it has a decades-long track record in Indian house wiring, and electricians already know its FR and FR-LSH ranges. Choose Polycab instead when you want one brand to cover wires, fans, lighting and switchgear together. 
 
 Ask around before wiring a new home in Bangalore and you will hear almost every brand in the market mentioned at some point — Finolex, Polycab, Havells, V-Guard, Anchor, RR Kabel, KEI, Fybros, Orbit and more. With this many names in circulation, it is easy to end up more confused after asking five people than before you started. This guide gives a straightforward, situation-based answer, rather than a long list of pros and cons for every brand on the market. 
 

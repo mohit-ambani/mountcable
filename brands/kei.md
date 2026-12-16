@@ -1,6 +1,6 @@
 Title: KEI Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/kei
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized KEI dealer & distributor in Bengaluru. High-quality wires, power cables and stainless steel wires.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ KEI
 
 # KEI dealer & distributor in Bengaluru 
 
-High-quality wires, power cables and stainless steel wires. 
+Mount Cable India is a KEI dealer and distributor in Bengaluru, with free next-day delivery to your site. You can buy genuine KEI house wires in FR and FR-LSH, LT and HT power cables, control and instrumentation cables, flexible cables and stainless steel wires for homes, commercial buildings and industry. 
 
 ## About our KEI range 
 

@@ -1,6 +1,6 @@
 Title: Polycab Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/polycab
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Polycab dealer & distributor in Bengaluru. India's largest wires & cables maker and a complete FMEG brand.
 
 ★ Authorized Dealer & Distributor 
@@ -8,6 +8,8 @@ Summary: Authorized Polycab dealer & distributor in Bengaluru. India's largest w
 Polycab 
 
 # Polycab dealer & distributor in Bengaluru 
+
+Mount Cable India is a Polycab dealer and distributor in Bengaluru, supplying the complete range at distributor pricing with free next-day site delivery. You can buy Polycab wires and cables, power and control cables, fans, LED lighting, switchgear and conduits, all genuine and warranty-backed. 
 
 India's largest wires & cables maker and a complete FMEG brand. 
 

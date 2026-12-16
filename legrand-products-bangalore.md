@@ -1,11 +1,13 @@
 Title: Legrand Products in Bangalore: The Complete Range
 URL: https://mountcable.com/legrand-products-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: The complete Legrand product range available in Bangalore from Mount Cable India: DX3 MCBs, RCCBs, RCBOs, isolators, contactors and timers, Ekinox distribution
 
 Every Legrand range · Stock and order items · Original 
 
 # All Legrand products available in Bangalore: the complete range 
+
+You can buy the full Legrand range in Bangalore from Mount Cable India. DX3 MCBs, RCCBs, Ekinox distribution boards and Britzy, Allzy, Lyncus and Myrius switches are in stock. Arteor, Mylinc, DPX3 MCCBs and EMDX3 meters are ordered from Legrand against your requirement. Order any item by its cat number. 
 
 Legrand's Indian catalogue runs to more than 360 pages, from a 6 A single-pole MCB to KNX home automation. This page lists the whole of it as it is available from Mount Cable India in Bangalore: what is on the shelf at Jayanagar and Chickpete, what is ordered from Legrand against your requirement, and how to order any item by its cat number so that you get exactly the product the specification names. 
 

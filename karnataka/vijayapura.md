@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Vijayapura, Karnataka
 URL: https://mountcable.com/karnataka/vijayapura
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Vijayapura (Bijapur), Vijayapura district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors
 
 Finolex Supply to Vijayapura / Bijapur · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Vijayapura (Bijapur), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Vijayapura by road from its Bengaluru godown, roughly 520 km away. At that distance an order makes sense for a full house or a project, not for a few coils. Freight is itemised on the quote, and we have no showroom there. 
 
 Vijayapura is a long run from Bengaluru, so orders here make sense at full-house or project scale rather than for a few coils. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Vijayapura against transport from its Chickpete godown. 
 

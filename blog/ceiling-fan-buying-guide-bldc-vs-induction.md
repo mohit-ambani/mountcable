@@ -1,6 +1,6 @@
 Title: Ceiling Fan Buying Guide: BLDC vs Ordinary Fans
 URL: https://mountcable.com/blog/ceiling-fan-buying-guide-bldc-vs-induction
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Whether a BLDC fan is worth the extra money, how sweep size and air delivery actually work, star ratings, what to check before buying, and approximate 2026
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # Ceiling Fan Buying Guide: BLDC vs Ordinary, Sweep Size and Price Bands 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Buy a BLDC fan for rooms where it runs long hours or on an inverter: it draws 28 to 35 W against 70 to 80 W for an ordinary fan, and the extra price pays back in roughly two to two and a half years. An ordinary fan suits a rarely used guest room. 
 
 Ceiling fans are the appliance Indian homes run the most hours per year, which makes them the one place where a small efficiency difference compounds into real money. 
 

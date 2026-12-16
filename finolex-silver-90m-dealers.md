@@ -1,11 +1,13 @@
 Title: Finolex Silver 90m Dealers in Bengaluru and Karnataka
 URL: https://mountcable.com/finolex-silver-90m-dealers
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex 90M Silver dealers in Bengaluru and across Karnataka. Mount Cable India holds every size from 0.75 to 6.0 sq mm in stock, at the best pricing
 
 Finolex 90M Silver · Every Size In Stock 
 
 # Finolex Silver 90M dealers 
+
+Mount Cable India is a Finolex Silver 90m dealer in Bengaluru, with every size from 0.75 to 6.0 sq mm in stock at distributor pricing and supply across Karnataka. Finolex 90M Silver is flame-retardant (FR) copper house wire, the everyday choice for lighting, fan and socket circuits. 
 
 Finolex 90M Silver is the FR-grade house wire most Indian homes are actually wired with. Here is what it is, which sizes go where, what it should cost, and how to make sure the coil you are handed is the real thing. 
 

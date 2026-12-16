@@ -1,11 +1,13 @@
 Title: Finolex Solar DC Cable Price List 2026: 4 and 6 sq mm
 URL: https://mountcable.com/price-lists/finolex-solar-cable-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex solar DC cable prices for 2.5, 4, 6 and 10 sq mm tinned-copper e-beam cable per 100 m, current to 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex solar DC cable price list 2026 
+
+Finolex solar DC cable costs ₹6,243 per 100 m in 4 sq mm and ₹9,106 in 6 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. Use 4 sq mm for most home rooftop strings and 6 sq mm for longer inverter runs. 
 
 Rooftop solar strings run on DC cable built for sun, heat and decades outdoors: tinned copper conductor and electron-beam cross-linked insulation. Mount Cable India's selling prices per 100 m, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
 

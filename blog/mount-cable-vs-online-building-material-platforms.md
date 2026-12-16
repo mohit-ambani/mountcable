@@ -1,6 +1,6 @@
 Title: Electrical Material: Quick-Commerce App vs Distributor
 URL: https://mountcable.com/blog/mount-cable-vs-online-building-material-platforms
-Updated: 2026-08-03
+Updated: 2026-12-16
 Summary: Sixty-minute delivery is a real convenience. Here is what it does not tell you about the coil in the box — authorisation, chain of custody, after-sale recourse
 
 Comparison 
@@ -8,6 +8,8 @@ Comparison
 # Buying Electrical Material from a Quick-Commerce App vs a Distributor 
 
 By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru 
+
+Use a quick-commerce app when you run out of something mid-job and need it fast. Buy the electrical material for a whole house from an authorised distributor, because the stock comes through one chain traceable to the manufacturer and you can scan every carton at your site before paying. 
 
 **Quick-commerce building-material apps compete on speed. A distributor competes on what is inside the box and on who answers when something goes wrong eight months later. For a phone charger those are the same purchase; for the wire going inside your walls for the next thirty years, they are not.** 
 

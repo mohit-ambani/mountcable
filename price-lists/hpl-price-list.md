@@ -1,11 +1,13 @@
 Title: HPL MCB Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/hpl-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate HPL MCB, RCCB, distribution board and changeover prices in Bangalore for 2026 — India's value switchgear brand.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # HPL MCB Price List — Bangalore (2026) 
+
+An HPL single-pole MCB, 6 to 32A, costs roughly ₹150 to ₹230 in Bangalore in 2026, and a double-pole one ₹390 to ₹540. A 25 to 40A double-pole 30mA RCCB is about ₹1,400 to ₹1,950. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 
 These are approximate, MRP-linked price ranges for HPL switchgear in Bangalore for 2026. HPL is an Indian brand that delivers ISI-marked protection at clearly lower prices than the European majors, and its rates also move with market revisions. Mount Cable stocks HPL at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

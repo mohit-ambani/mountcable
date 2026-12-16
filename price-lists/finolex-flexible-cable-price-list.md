@@ -1,11 +1,13 @@
 Title: Finolex Flexible Cable Price List 2026: FR and FRLS
 URL: https://mountcable.com/price-lists/finolex-flexible-cable-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex flexible cable prices: single core 0.5 to 70 sq mm and 2, 3 and 4 core round sheathed in FR and FRLS, per 100 m coil, current to 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex flexible cable price list 2026 
+
+A 100 m coil of Finolex flexible cable in FR single core costs ₹1,375 in 0.75 sq mm, ₹2,597 in 1.5 sq mm and ₹4,270 in 2.5 sq mm. Three-core 1.5 sq mm FR is ₹8,154. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 Finolex flexible cable uses a fine-stranded Class 5 copper conductor to IS 694, for appliance leads, panel wiring, extension boards and machine connections. Single core and round-sheathed multicore, in FR and FRLS, at Mount Cable India's selling price per 100 m coil, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
 

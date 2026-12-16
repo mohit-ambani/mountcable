@@ -1,6 +1,6 @@
 Title: Finolex QR Code Scan: Check a Coil Is Genuine in 30 Seconds
 URL: https://mountcable.com/blog/finolex-qr-code-scan-genuine
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Scan the QR code on a Finolex carton with your phone to check it is genuine. Where the code is, what the genuine reply looks like, and what to do if it fails
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Scan the QR Code: Verify Your Finolex Wire Is Genuine in 30 Seconds 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To check a Finolex coil, scan the QR code printed on the carton with your phone camera before you pay. The link should open Finolex's own domain, and the range, size and batch shown should match the box. Treat the coil as suspect if the page shows an error or many earlier scans. 
 
 The fastest way to know whether the Finolex wire in your hands is genuine is printed right on the box: a **QR code**. Finolex puts a scannable code on its packaging so that any customer — not just dealers — can verify a coil before paying for it. Here's how to use it properly. 
 

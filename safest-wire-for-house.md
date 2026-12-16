@@ -1,13 +1,13 @@
 Title: Which Wire Is Safest for House Wiring? FR vs FRLS vs Halogen-Free
 URL: https://mountcable.com/safest-wire-for-house
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which electrical wire is the safest for a house? FR, FR-LSH (FRLS) and halogen-free (HFFR) explained, why we recommend Finolex Flamegard or Finoultra, the right
 
 Safety · Finolex Flamegard and Finoultra 
 
 # Which wire is the safest for house wiring? 
 
-In a house fire, most injuries come from smoke, not flame. That single fact decides which wire is safest. 
+The safest wire for house wiring is a low-smoke grade: Finolex Flamegard FR-LSH, or halogen-free Finoultra. Both stop flame running along the cable and give off much less smoke than standard FR wire. That matters because most injuries in a house fire come from smoke, not flame. 
 
 **The safest house wire is a low-smoke grade: Finolex Flamegard FR-LSH, or Finolex Finoultra, which is halogen-free with e-beam insulation. Both stop flame running along the cable and give off much less smoke and fewer toxic gases than standard FR wire. Size it correctly for each circuit and verify it is genuine.**
 

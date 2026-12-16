@@ -1,6 +1,6 @@
 Title: Finolex 0.75 mm Wire Price 2026: 90 m Coil, 300 m and Flexible
 URL: https://mountcable.com/blog/finolex-0-75-mm-wire-price
-Updated: 2026-08-03
+Updated: 2026-12-16
 Summary: Finolex 0.75 sq mm wire price: 90 m coil ₹1,215 Silver, ₹1,276 Gold, ₹1,234 FR-LSH; 300 m ₹3,470. Plus 0.75 and 0.5 sq mm flexible.
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # Finolex 0.75 mm Wire Price (2026): Flexible Coils and the 0.75 House-Wire Pack 
 
 By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru 
+
+A 90 m coil of Finolex 0.75 sq mm house wire is ₹1,215 in Silver FR, ₹1,276 in Gold FR and ₹1,234 in FR-LSH at Mount Cable India. A single-core flexible coil is ₹1,375. Use 0.75 sq mm for appliance leads and light fittings, not for concealed circuits in a wall. 
 
 **0.75 sq mm and 0.5 sq mm are flexible-cable sizes, used for appliance leads, extension boards and light fittings, not for wiring a wall. Finolex's 4 September 2026 list also carries a 0.75 sq mm house-wire coil in the Silver, Gold and FR-LSH packs, priced below, but it is not a size to run inside a concealed circuit.** A 0.75 sq mm single-core flexible coil is ₹1,375 at Mount Cable India. If you were quoted 0.75 sq mm for a lighting circuit in a house, that is a specification error worth correcting before the wire goes into the wall. 
 

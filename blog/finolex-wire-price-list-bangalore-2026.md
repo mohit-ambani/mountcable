@@ -1,6 +1,6 @@
 Title: Finolex Wire Price List 2026 in Bangalore: Net Price Per Coil
 URL: https://mountcable.com/blog/finolex-wire-price-list-bangalore-2026
-Updated: 2026-08-03
+Updated: 2026-12-16
 Summary: Finolex wire prices in Bangalore on the list effective 4 September 2026: 1.0 sq mm ₹1,538, 1.5 sq mm ₹2,257, 2.5 sq mm ₹3,683 per 90 m coil.
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # Finolex Wire Price List 2026: Full Current Prices in Bangalore 
 
 By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru 
+
+A 90 m coil of Finolex Silver FR wire in Bangalore costs ₹1,538 in 1.0 sq mm, ₹2,257 in 1.5, ₹3,683 in 2.5, ₹5,592 in 4.0 and ₹8,494 in 6.0 sq mm at Mount Cable India. Prices are effective 4 September 2026, taxes extra as applicable. Larger quantities are priced better. 
 
 **The full Finolex wire price list below shows Mount Cable India's current prices, effective 4 September 2026.** Larger quantities are priced better. Order any size on our [buy Finolex wires page](https://mountcable.com/buy-finolex-wires). 
 

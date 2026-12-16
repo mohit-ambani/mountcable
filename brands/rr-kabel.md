@@ -1,6 +1,6 @@
 Title: RR Kabel Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/rr-kabel
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized RR Kabel dealer & distributor in Bengaluru. Premium wires & cables plus a growing FMEG range.
 
 ★ Authorized Dealer & Distributor 
@@ -8,6 +8,8 @@ Summary: Authorized RR Kabel dealer & distributor in Bengaluru. Premium wires & 
 RR Kabel 
 
 # RR Kabel dealer & distributor in Bengaluru 
+
+Mount Cable India is an RR Kabel dealer and distributor in Bengaluru, with free next-day delivery to your site. You can buy genuine RR Kabel house wires, including FireX and HF, along with power and flexible cables, fans, LED lighting, switches and conduits. WhatsApp your list to +91 88676 76700 for pricing. 
 
 Premium wires & cables plus a growing FMEG range. 
 

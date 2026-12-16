@@ -1,6 +1,6 @@
 Title: Anchor by Panasonic Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/anchor-panasonic-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Anchor by Panasonic guide for Bangalore homes: Roma, Penta and Ziva switch ranges, wires and accessories, honest positioning, genuine checks and pricing.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Anchor by Panasonic: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Anchor by Panasonic is a switch and wiring accessory brand, and its Roma range is the practical choice for most homes because spares are easy to find. Penta suits tight budgets and rental properties, while Ziva gives you a sleeker look at a mid price. Anchor also sells wires, MCBs and lighting. 
 
 Anchor is arguably the most widely installed switch brand in India. Walk into almost any home built in the last two decades and there is a fair chance the switchboards carry Anchor plates. Since Panasonic acquired the company, the brand trades as **Anchor by Panasonic**, combining Indian market reach with Japanese ownership. 
 

@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Yelahanka, Bangalore
 URL: https://mountcable.com/areas/yelahanka
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Yelahanka, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Yelahanka 
 
 # Electrical products & Finolex wire dealer in Yelahanka, Bangalore 
 
-Building or wiring a home in Yelahanka? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Yelahanka and nearby Hebbal, Jakkur, Doddaballapur Road and Vidyaranyapura — by the next day — often the same day, free of cost. 
+Your Yelahanka site can have 100% original Finolex wires, switches, earthing products and MCBs by the next day, often the same day, with free delivery from Mount Cable India. You pay on site, in any mode. Hebbal, Jakkur, Doddaballapur Road and Vidyaranyapura are covered too. 
 
 ## Your local electrical distributor for Yelahanka 
 

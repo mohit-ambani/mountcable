@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Hubballi-Dharwad, Karnataka
 URL: https://mountcable.com/karnataka/hubballi-dharwad
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Hubballi-Dharwad (Hubli-Dharwad), Dharwad district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors
 
 Finolex Supply to Hubballi-Dharwad / Hubli-Dharwad · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Hubballi-Dharwad (Hubli-Dharwad), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Hubballi-Dharwad by road from its Bengaluru godown, roughly 410 km away, for homes, shops, clinics and offices. You can combine 90, 180 and 300 metre coils in one order. Freight is itemised on the quote, and we have no showroom there. 
 
 Hubballi-Dharwad is the commercial hub of north Karnataka, so orders from here are often larger and mix house wiring with small-commercial work. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Hubballi-Dharwad against transport from its Chickpete godown. 
 

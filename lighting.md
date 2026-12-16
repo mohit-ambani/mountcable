@@ -1,13 +1,13 @@
 Title: Lighting in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/lighting
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy lighting in Bangalore at distributor prices. LED bulbs, panels, battens, downlights and decorative lighting from Finolex, Polycab, V-Guard, HPL
 
 💡 Distributor Price · Bangalore 
 
 # Lighting in Bangalore 
 
-LED bulbs, panels, battens, downlights and decorative lighting from Finolex, Polycab, V-Guard, HPL and Greatwhite. 
+Get original LED lighting delivered free to your Bangalore site by the next day, and pay when it arrives. Mount Cable India stocks bulbs, battens, panels, downlights, flood lights and decorative lights from Finolex, Polycab, V-Guard, HPL and Greatwhite. WhatsApp your list for an itemised quote within 60 minutes. 
 
 In This Category
 

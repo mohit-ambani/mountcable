@@ -1,13 +1,13 @@
 Title: Finolex Submersible Cable Price List 2026: 3 Core Flat
 URL: https://mountcable.com/price-lists/finolex-submersible-cable-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex 3-core flat submersible pump cable prices, 1.5 to 35 sq mm, PVC and XLPE insulated, per 100 m, current to 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex submersible cable price list 2026 
 
-Borewell and openwell pumps run on 3-core flat submersible cable. Finolex makes it in PVC and in XLPE insulation, which handles heat better on long, heavily loaded runs. Mount Cable India's selling prices per 100 m, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
+Finolex 3 core flat submersible cable with PVC insulation costs ₹12,984 per 100 m in 2.5 sq mm, ₹18,636 in 4.0 sq mm and ₹27,651 in 6.0 sq mm. XLPE costs more and handles heat better. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 ## Finolex 3-core flat submersible cable, per 100 m
 

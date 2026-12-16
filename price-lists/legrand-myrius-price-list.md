@@ -1,11 +1,13 @@
 Title: Legrand Myrius Price List 2026: Switches at 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-myrius-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand Myrius switch, socket, MCB module and cover plate prices from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP beside every line.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand Myrius price list 2026 
+
+Legrand Myrius in regular white costs ₹63 for a 6A one-way switch, ₹155 for a 16A switch and ₹239 for a 6/16A socket at Mount Cable India. A 4 module plate is ₹132. Myrius is Legrand's premium modular range, and its plates also come in charcoal grey, sonic silver and toughened glass. 
 
 Myrius is Legrand's premium modular switch range, specified in high-end apartments and villas, with the widest choice of plate finishes. Every line below shows the Legrand MRP and Mount Cable India's price at 65% off. 
 

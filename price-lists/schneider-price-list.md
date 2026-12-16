@@ -1,11 +1,13 @@
 Title: Schneider MCB Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/schneider-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Schneider MCB, RCCB, isolator and distribution board prices in Bangalore for 2026. WhatsApp 88676 76700 and get an exact quote within 60 minutes.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # Schneider Electric MCB Price List — Bangalore (2026) 
+
+A Schneider single-pole MCB, 6 to 32A, costs roughly ₹240 to ₹360 in Bangalore in 2026, and a double-pole one ₹620 to ₹820. A 25 to 40A double-pole 30mA RCCB is about ₹1,900 to ₹2,600. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 
 This page lists approximate, MRP-linked price ranges for Schneider Electric switchgear in Bangalore for 2026. Schneider revises its price list periodically and billing rates move with market conditions, so use these bands for budgeting. Mount Cable stocks Schneider MCBs, RCCBs and distribution boards at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

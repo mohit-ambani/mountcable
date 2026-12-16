@@ -1,6 +1,6 @@
 Title: V-Guard Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/v-guard
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized V-Guard dealer & distributor in Bengaluru. Wires, cables, stabilizers, pumps, fans and home appliances.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ V-Guard
 
 # V-Guard dealer & distributor in Bengaluru 
 
-Wires, cables, stabilizers, pumps, fans and home appliances. 
+Mount Cable India is a V-Guard dealer and distributor in Bengaluru, offering genuine warranty, distributor pricing and free next-day site delivery. You can buy V-Guard wires and cables, voltage stabilizers, pumps and motors, fans, water heaters and switchgear. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 ## About our V-Guard range 
 

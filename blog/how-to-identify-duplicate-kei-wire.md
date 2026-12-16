@@ -1,6 +1,6 @@
 Title: How to Spot Duplicate KEI Wire Before It Goes Into Your Walls
 URL: https://mountcable.com/blog/how-to-identify-duplicate-kei-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: KEI's industrial pedigree makes its house wire a target for fakes. Here is how to verify a coil in two minutes at the counter.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Spot Duplicate KEI Wire Before It Goes Into Your Walls 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To spot duplicate KEI wire, pull out a few metres and check that the brand name, size and standards marking are sharp and the metre numbers run in sequence. Then check the copper, the label spelling and the coil winding. Be wary of any quote far below two or three other shops. 
 
 An electrician once told us the most expensive wire is the one you buy twice — first the fake, then the genuine replacement after rewiring the whole flat. KEI, with its strong industrial and projects pedigree, has become a sought-after name in house wiring, and demand like that always attracts counterfeiters. The fraud works because the product is invisible after installation: nobody chips open plaster to check what brand is actually inside the conduit. 
 

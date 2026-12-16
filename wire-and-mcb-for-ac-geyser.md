@@ -1,11 +1,13 @@
 Title: Which Wire and MCB for AC and Geyser? Finolex Size + Legrand MCB
 URL: https://mountcable.com/wire-and-mcb-for-ac-geyser
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: The right wire size and MCB for an AC or geyser: Finolex 4.0 or 6.0 sq mm FR-LSH with a Legrand DX3 DP MCB, with prices for both.
 
 Finolex wire + Legrand MCB 
 
 # Which wire and MCB for an AC and geyser 
+
+For a geyser or 1.5-ton AC, use 4.0 sq mm Finolex wire with a Legrand DX3 double pole 20 A C curve MCB; 25 A also suits the AC. For a 2-ton AC, use 6.0 sq mm wire with a double pole 32 A. Give each heavy appliance its own circuit. 
 
 ACs and geysers are the heaviest loads in a house and the circuits most often under-wired. Here is the pairing we supply. 
 

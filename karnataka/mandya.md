@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Mandya, Karnataka
 URL: https://mountcable.com/karnataka/mandya
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Mandya, Mandya district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Mandya · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Mandya, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Mandya by road from its Bengaluru godown, roughly 100 km away. The run is short, so transport adds little to the landed cost, and the quote shows freight separately. We have no showroom in Mandya. 
 
 At about 100 km on the Mysuru road, Mandya is one of the shortest and cheapest runs outside Bengaluru. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Mandya against transport from its Chickpete godown. 
 

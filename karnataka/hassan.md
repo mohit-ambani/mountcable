@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Hassan, Karnataka
 URL: https://mountcable.com/karnataka/hassan
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Hassan, Hassan district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Hassan · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Hassan, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Hassan by road from its Bengaluru godown, roughly 185 km away. Hassan is on the Bengaluru to Mangaluru road, so part-load freight is reasonable, and the quote shows it separately. We have no showroom in Hassan. 
 
 Hassan is on the main road to the coast, which makes it a convenient stop for consignments already heading towards Mangaluru. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Hassan against transport from its Chickpete godown. 
 

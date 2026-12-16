@@ -1,6 +1,6 @@
 Title: KEI Wires and Cables Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/kei-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: KEI wires and cables explained for Bangalore home builders: house wire ranges, where KEI fits on quality and price, genuine-stock checks and local buying.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # KEI: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+KEI is a Delhi-based cable manufacturer whose range runs from house wire to industrial power cable. For homes, it offers FR wire in 1.0 to 6 sq mm and low-smoke FRLS wire for apartments. It suits you best when one order includes both house wire and armoured cable. 
 
 KEI Industries is one of India's major cable manufacturers, with deep roots in industrial and institutional projects — the kind of buyer who tests cable before paying for it. That engineering-first background is exactly why KEI house wire is a smart pick for homeowners who care about what is inside the insulation. 
 

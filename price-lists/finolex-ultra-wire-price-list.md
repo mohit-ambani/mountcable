@@ -1,11 +1,13 @@
 Title: Finolex Ultra Wire Price List 2026 (Halogen-Free)
 URL: https://mountcable.com/price-lists/finolex-ultra-wire-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex Finoultra e-beam halogen-free house wire prices, 0.75 to 6.0 sq mm 90 m coils, current to 4 September 2026, compared with Gold and Flamegard FR-LSH.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex Ultra (Finoultra) wire price list 2026 
+
+A 90 m coil of Finolex Ultra (Finoultra) halogen-free wire costs ₹2,467 in 1.5 sq mm, ₹4,001 in 2.5 sq mm, ₹6,364 in 4.0 sq mm and ₹9,435 in 6.0 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 Finoultra is Finolex's top house wire: electron-beam (e-beam) cross-linked, halogen-free insulation to IS 17048, with better heat resistance and the lowest smoke and halogen emission in the Finolex range. Here is every size at Mount Cable India's selling price with the Gold and Flamegard packs alongside, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
 

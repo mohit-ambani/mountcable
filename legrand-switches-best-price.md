@@ -1,11 +1,13 @@
 Title: Legrand Switches Best Price in Bangalore: 65% Off MRP
 URL: https://mountcable.com/legrand-switches-best-price
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Best price on Legrand modular switches in Bangalore: Myrius, Lyncus, Allzy and Britzy mechanisms, plates and boxes sold at 65% off MPL 2026 MRP.
 
 All four ranges in stock · 65% off MRP · 10-year replacement on switches and sockets 
 
 # Best price on Legrand switches in Bangalore: Myrius, Lyncus, Allzy and Britzy 
+
+Mount Cable India sells Legrand switches in Bangalore at 65% off MRP: a 6A one-way switch is ₹20 in Britzy and Allzy, ₹35 in Lyncus and ₹63 in Myrius. Plates and boxes are priced separately, so send your full board list on WhatsApp for a quote within 60 minutes. 
 
 Legrand prices every switch range as a kit of parts: the mechanism, the cover plate with its support frame, and the flush box. The best price on a Legrand switchboard therefore comes from quoting the whole board, and the whole house, as one list. Mount Cable India stocks Myrius, Lyncus, Allzy and Britzy in every module count at 65% off MRP, one of the highest Legrand discounts in Bangalore; send the board count and the quote comes back within 60 minutes. 
 

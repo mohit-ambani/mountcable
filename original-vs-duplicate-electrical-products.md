@@ -1,11 +1,13 @@
 Title: Original vs Duplicate Electrical Products: How to Tell
 URL: https://mountcable.com/original-vs-duplicate-electrical-products
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How duplicate electrical products are sold in Bangalore: electrician commissions, fake discounts, showroom fronts and material-included contracts.
 
 Buyer Protection Guide · Reference Pricing on WhatsApp 
 
 # Original vs duplicate: how buyers get fooled — and how to protect yourself 
+
+You cannot tell original from duplicate electrical products by looking, so open the boxes, scan the QR codes and check the price against a reference before you pay. Genuine wires and cables are a 3 to 5% margin business, so a price far below the market rate is a strong warning sign. 
 
 Duplicate wires, switches and MCBs don't reach your home by accident — they reach it through well-practised selling tactics that exploit one fact: you cannot judge electrical quality by looking at it. This guide explains exactly how the duplicate trade works, the four tactics used on honest buyers, and one simple habit that defeats all of them: checking your prices against a reference before you pay. 
 

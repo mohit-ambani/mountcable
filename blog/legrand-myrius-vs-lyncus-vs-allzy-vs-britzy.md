@@ -1,6 +1,6 @@
 Title: Legrand Myrius vs Lyncus vs Allzy vs Britzy: Which One?
 URL: https://mountcable.com/blog/legrand-myrius-vs-lyncus-vs-allzy-vs-britzy
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: The four Legrand modular switch ranges compared on price from the MPL 2026, plate finishes, modules available, warranty and where each belongs in a Bangalore
 
 Comparison 
@@ -9,7 +9,7 @@ Comparison
 
 By Mount Cable India · September 8, 2026 · 35 years serving Bengaluru 
 
-**Britzy and Allzy are Legrand's entry ranges at the same mechanism price, with Allzy adding coloured plates; Lyncus is the mid range with the widest plate palette and the most modern modules; Myrius is the premium range with glass, metallic and antibacterial options. For most Bangalore homes, Lyncus through the house with Myrius in the living room is the combination that balances looks and budget.** 
+For most Bangalore homes, choose Legrand Lyncus through the house and Myrius in the living room to balance looks and budget. Britzy and Allzy are the entry ranges, and Allzy adds coloured plates. Lyncus is the mid range with the most modern modules, and Myrius is the premium range with glass and metallic options. 
 
 ## The four ranges on price 
 

@@ -1,11 +1,13 @@
 Title: V-Guard Wire Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/v-guard-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate V-Guard wire prices in Bangalore: FR and FRLS 90m coils, 1.0 to 6.0 sq mm plus flat submersible cable.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # V-Guard Wire Price List — Bangalore (2026) 
+
+V-Guard FR house wire in Bangalore costs approximately ₹1,900 to ₹2,200 for a 90 m coil of 1.5 sq mm and ₹3,050 to ₹3,550 for 2.5 sq mm in 2026. Rates change with the metal market, so use these bands for budgeting. WhatsApp 88676 76700 for an exact quote within 60 minutes. 
 
 These are approximate, MRP-linked price bands for V-Guard wires in Bangalore for 2026. Like all copper products, actual V-Guard rates change with the metal market, so treat this page as a budgeting reference. Mount Cable carries V-Guard at Jayanagar and Chickpete. WhatsApp your requirement to 88676 76700 for an exact quote within 60 minutes. 
 

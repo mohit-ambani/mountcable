@@ -1,6 +1,6 @@
 Title: Hi-Fi Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/hifi
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Hi-Fi dealer & distributor in Bengaluru. Economical modular switches, sockets and accessories from the Elleys group.
 
 ★ Authorized Dealer & Distributor 
@@ -8,6 +8,8 @@ Summary: Authorized Hi-Fi dealer & distributor in Bengaluru. Economical modular 
 Hi-Fi 
 
 # Hi-Fi dealer & distributor in Bengaluru 
+
+Mount Cable India is a Hi-Fi dealer and distributor in Bengaluru, supplying 100% original stock with free next-day delivery and payment at your site. Hi-Fi is a value-priced modular switch range from the Elleys group, a sensible pick for bedrooms, utility areas and back-of-house points. 
 
 Economical modular switches, sockets and accessories from the Elleys group. 
 

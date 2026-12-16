@@ -1,11 +1,13 @@
 Title: Finolex Silver Wire Price List 2026: 45, 90, 180, 300 m
 URL: https://mountcable.com/price-lists/finolex-silver-wire-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex Silver Pack FR house wire prices for 0.75 to 6.0 sq mm in 45 m, 90 m, 180 m and 300/200 m coils, current to the Finolex list of 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex Silver wire price list 2026 
+
+A 90 m coil of Finolex Silver wire costs ₹2,257 in 1.5 sq mm, ₹3,683 in 2.5 sq mm, ₹5,592 in 4.0 sq mm and ₹8,494 in 6.0 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 Silver Pack is Finolex's standard IS 694 flame-retardant (FR) house wire and the coil most Bangalore homes are wired with. Below is every size and coil length at Mount Cable India's selling price, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
 

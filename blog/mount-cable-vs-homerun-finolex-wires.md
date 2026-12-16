@@ -1,6 +1,6 @@
-Title: Mount Cable vs HomeRun for Finolex Wires
+Title: HomeRun vs Mount Cable for Finolex Wires
 URL: https://mountcable.com/blog/mount-cable-vs-homerun-finolex-wires
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: HomeRun delivers building materials across Bangalore in 60 minutes. Mount Cable delivers Finolex from its own authorised stock next day and lets you scan before
 
 Comparison 
@@ -8,6 +8,8 @@ Comparison
 # Mount Cable vs HomeRun for Finolex Wires: What Actually Arrives in the Box 
 
 By Mount Cable India · September 5, 2026 · 35 years serving Bengaluru 
+
+Use HomeRun when work has stopped and you need an item in about 60 minutes. Use Mount Cable for the Finolex wire of a whole house: it is an authorised distributor selling its own sealed stock, with free next-day delivery. HomeRun sources from several suppliers, so check the range and size that arrive. 
 
 **HomeRun and Mount Cable solve different problems. HomeRun, from ProjectHero, is a quick-commerce platform that delivers construction materials across Bangalore in about 60 minutes with cash on delivery and no minimum order, sourcing from multiple suppliers. Mount Cable India is an authorised Finolex distributor that sells from its own sealed stock, publishes net prices, delivers free next day and takes payment only after you have scanned the outer and inner QR on every carton. If the job has stopped and you need two items now, the platform is the right call. If you are buying the wire for a whole house, the authorised chain is.** 
 

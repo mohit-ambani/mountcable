@@ -1,11 +1,13 @@
 Title: Best Wire for House Wiring in 2026: Brand, Grade and Size
 URL: https://mountcable.com/best-wire-for-house-wiring
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: The best wire for house wiring: Finolex, in the right grade (Flamegard FR-LSH for most homes) and the right size for each circuit, with a size table, current
 
 Recommendation · Finolex Flamegard FR-LSH 
 
 # Best wire for house wiring: brand, grade and size 
+
+The best wire for house wiring is Finolex Flamegard FR-LSH, sized to each circuit: 1.5 sq mm for lights and fans, 2.5 sq mm for sockets, 4.0 sq mm for geysers and 1.5-ton ACs, and 6.0 sq mm for 2-ton ACs and the main feed. On a tighter budget, choose Silver or Gold FR. 
 
 Choosing house wire comes down to three questions: which brand, which grade, which size. Here is our answer to all three. 
 

@@ -1,6 +1,6 @@
 Title: How to Choose a Distribution Board for Your Home
 URL: https://mountcable.com/blog/distribution-board-selection-guide-home
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Sizing a DB by way count, single vs double door, IP rating, busbar quality, separate DBs per floor, and the brands worth considering — with approximate price
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # How to Choose a Distribution Board for Your Home 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Choose a distribution board by counting every MCB, adding two modules each for the incomer and RCCB, then adding about 30% spare. That usually means a 12-way board for a 2BHK and a 16-way for a 3BHK. A double-door board is the right default for a home. 
 
 The distribution board is the one component in a house that nobody looks at again for twenty years, which is exactly why it is worth choosing properly the first time. 
 

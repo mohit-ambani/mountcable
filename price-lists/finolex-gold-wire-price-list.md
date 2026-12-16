@@ -1,11 +1,13 @@
 Title: Finolex Gold Wire Price List 2026: 90 m Gold Pack
 URL: https://mountcable.com/price-lists/finolex-gold-wire-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex Gold Pack 90 m coil prices for 0.75 to 6.0 sq mm, current to 4 September 2026, with Silver Pack and FR-LSH alongside so you can see the difference per
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex Gold wire price list 2026 
+
+A 90 m coil of Finolex Gold wire costs ₹2,536 in 1.5 sq mm, ₹4,032 in 2.5 sq mm, ₹5,916 in 4.0 sq mm and ₹8,874 in 6.0 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. 
 
 The Gold Pack is Finolex's premium FR house wire. Here is every size at Mount Cable India's selling price, current to the Finolex list effective 4 September 2026, with the Silver Pack next to it so the extra cost per coil is visible. Taxes extra as applicable. 
 

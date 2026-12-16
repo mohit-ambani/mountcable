@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Indiranagar, Bangalore
 URL: https://mountcable.com/areas/indiranagar
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Indiranagar, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Indiranagar 
 
 # Electrical products & Finolex wire dealer in Indiranagar, Bangalore 
 
-Building or wiring a home in Indiranagar? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Indiranagar and nearby Domlur, CV Raman Nagar, Halasuru and Old Airport Road — by the next day — often the same day, free of cost. 
+Your Indiranagar site can have 100% original Finolex wires, switches, conduits and MCBs by the next day, often the same day, with free delivery from Mount Cable India. You buy at distributor prices and pay on site. Domlur, CV Raman Nagar, Halasuru and Old Airport Road are covered too. 
 
 ## Your local electrical distributor for Indiranagar 
 

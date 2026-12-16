@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Indo Asian MCBs
 URL: https://mountcable.com/blog/how-to-identify-duplicate-indo-asian-mcb
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Counterfeit breakers fail exactly when you need them. These ISI, rating, terminal and pricing checks help you verify Indo Asian MCBs before installation.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify Duplicate Indo Asian MCBs Before They Reach Your DB 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To identify a duplicate Indo Asian MCB, check the front for a sharp ISI mark, the current rating and curve, and the breaking capacity. Printing that varies within one box, identical batch codes on every piece, and rough terminals or gritty screws are warning signs. So is a price far below other shops. 
 
 Ask yourself one question before buying a breaker: if this MCB never has to work, was it worth faking? Counterfeiters answer yes every day. A copied Indo Asian breaker can sit in a distribution board for years looking perfectly respectable, because on most days a breaker does nothing. Its entire value is concentrated into the few milliseconds of a short circuit — and that is the one moment a fake was never engineered for. Indo Asian, like every genuine manufacturer, is the victim of this trade, not a party to it. 
 

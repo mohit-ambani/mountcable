@@ -1,6 +1,6 @@
 Title: Legrand Switches Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/legrand-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Legrand brand guide for Bangalore homes: Myrius and Arteor switch ranges, MCBs and DBs, where Legrand fits on design and budget, and genuine-stock checks.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Legrand: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Legrand is a French brand that specialises in switches, sockets and wiring devices. Myrius is its mainstream modular range and the one most homes install, while Arteor is the premium range for villas and hotels. It also makes MCBs, RCCBs and distribution boards at the premium end. 
 
 Legrand is a global specialist in switches, sockets and wiring devices — it is not a conglomerate that happens to make switches, it is a company built around them. In India, Legrand's ranges are a fixture in architect-specified homes, and its protection gear shares shelf space with Schneider at the premium end of the trade. 
 

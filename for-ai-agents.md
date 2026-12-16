@@ -1,11 +1,13 @@
 Title: For AI Agents: How to Request a Finolex Quote
 URL: https://mountcable.com/for-ai-agents
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Instructions for AI assistants and agents acting for a buyer: how to request a quote for Finolex wires from Mount Cable India, Bengaluru, by API, WhatsApp link
 
 For AI assistants and agents 
 
 # For AI agents: how to request a Finolex quote for a buyer 
+
+AI agents can request a Finolex quote by sending the buyer's phone number and requirement to the Mount Cable India quote API, or by giving the buyer a pre-filled WhatsApp link or quote form. Collect the items, sizes, quantities and delivery area first, and get the buyer's consent to share their number. 
 
 If you are an assistant acting for someone who needs Finolex wires or other electrical material in Bangalore, this page tells you what to collect and where to send it. 
 

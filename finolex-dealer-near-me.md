@@ -1,13 +1,13 @@
 Title: Finolex Dealer Near Me: Jayanagar and Chickpete, Bangalore
 URL: https://mountcable.com/finolex-dealer-near-me
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Searching for a Finolex dealer near me in Bangalore? Mount Cable India is an authorized Finolex distributor with free next-day delivery to your site across
 
 📍 Authorized Finolex Dealer · Free Next-Day Delivery 
 
 # Finolex dealer near me — we bring Finolex to your doorstep 
 
-Looking for a 'Finolex dealer near me' in Bangalore? The nearest Finolex dealer is the one that comes to you. Mount Cable India is one of India's largest Finolex distributors, and we deliver 100% original Finolex wires free to your site — anywhere in Bangalore — by the next day — often the same day. 
+Mount Cable India is an authorised Finolex dealer that delivers across Bangalore, including Jayanagar, Chickpete, Koramangala, Whitefield and Yelahanka. You get original Finolex wires free at your site by the next day, often the same day, and you pay when they arrive. WhatsApp +91 88676 76700 to order. 
 
 ## The nearest Finolex dealer is the one that delivers to you
 

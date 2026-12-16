@@ -1,4 +1,4 @@
-Title: Mount Cable vs a Wholesale Electrical Shop: Finolex Price
+Title: Wholesale Electrical Shop vs Mount Cable: Finolex Price
 URL: https://mountcable.com/blog/mount-cable-vs-wholesale-electrical-shop
 Updated: 2026-09-05
 Summary: Bangalore's wholesale electrical markets promise the lowest price. For Finolex wire that promise runs into a 3 to 5% margin, mixed-source stock and cash memos.

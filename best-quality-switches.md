@@ -1,11 +1,13 @@
 Title: Which Switches Are the Best Quality? Legrand Modular Switches
 URL: https://mountcable.com/best-quality-switches
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which modular switches have the best quality? What quality means in a switch (mechanism, contacts, plate, socket shutters) and why we recommend Legrand Myrius
 
 Quality · Legrand Myrius and Lyncus 
 
 # Which switches are the best quality? 
+
+For the best quality switches, we recommend Legrand, and within it the Myrius and Lyncus ranges. The mechanism stays crisp, the sockets are shuttered and ISI marked, and the plates keep their finish. Myrius is the top of the line, and Lyncus is our pick for most homes. 
 
 Two switches can look identical in a showroom. Quality shows after five years: whether the rocker still clicks cleanly, whether the plate has yellowed, whether the socket still grips a plug. 
 

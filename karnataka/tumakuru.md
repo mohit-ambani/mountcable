@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Tumakuru, Karnataka
 URL: https://mountcable.com/karnataka/tumakuru
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Tumakuru (Tumkur), Tumakuru district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex
 
 Finolex Supply to Tumakuru / Tumkur · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Tumakuru (Tumkur), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Tumakuru by road from its Bengaluru godown, roughly 70 km away, so freight is low and shown separately on the quote. You can also collect from our Chickpete showroom. We have no showroom in Tumakuru. 
 
 At roughly 70 km, Tumakuru is close enough to Bengaluru that delivery is straightforward and the distributor rate is worth having on almost any list. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Tumakuru against transport from its Chickpete godown. 
 

@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Chikkamagaluru, Karnataka
 URL: https://mountcable.com/karnataka/chikkamagaluru
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Chikkamagaluru (Chikmagalur), Chikkamagaluru district, from Mount Cable India in Bengaluru — one of the largest dealers
 
 Finolex Supply to Chikkamagaluru / Chikmagalur · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Chikkamagaluru (Chikmagalur), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Chikkamagaluru by road from its Bengaluru godown, roughly 245 km away, with freight itemised on the quote. For estate houses and homestays with long runs, choose 180 or 300 metre coils to get fewer joints. We have no showroom there. 
 
 Estate bungalows and homestays around Chikkamagaluru often need longer cable runs than a town house, which changes the coil lengths that make sense. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Chikkamagaluru against transport from its Chickpete godown. 
 

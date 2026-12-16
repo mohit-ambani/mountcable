@@ -1,6 +1,6 @@
 Title: FR vs FR-LSH vs Finolex Ultra: Which House Wire?
 URL: https://mountcable.com/blog/fr-vs-frls-vs-finolex-ultra
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: A plain-English comparison of Finolex's three main house-wire grades so you can pick the right safety level for your home.
 
 Comparison 
@@ -8,6 +8,8 @@ Comparison
 # FR vs FR-LSH vs Finolex Ultra: Which House Wire Should You Choose? 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+Choose Finolex FR for general wiring on a budget, FR-LSH for bedrooms and enclosed spaces, and Finolex Ultra for a premium home where fire safety comes first. The main difference is smoke and halogen gas in a fire: FR-LSH gives off less than FR, and Ultra the least. 
 
 Finolex house wires come in a few grades, and the names can be confusing. Here's what FR, FR-LSH and Finolex Ultra actually mean — and where each one fits in a home. 
 

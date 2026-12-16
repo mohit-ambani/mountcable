@@ -1,11 +1,13 @@
 Title: Best Price for Finolex Wires in Bangalore (2026)
 URL: https://mountcable.com/finolex-best-price-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Best price for Finolex wires in Bangalore from one of India's largest Finolex distributors.
 
 Distributor net prices · Finolex list wef 4 September 2026 · Quote in 60 minutes 
 
 # Best price for Finolex wires in Bangalore 
+
+Mount Cable India sells Finolex wires in Bangalore at distributor rates: a 90 m coil of 1.5 sq mm is ₹2,257 in Silver, ₹2,291 in Flamegard FR-LSH and ₹2,536 in Gold, taxes extra. Delivery is free the next day, and you pay at your site after scanning every coil. 
 
 Every electrical shop in Bangalore sells Finolex, so the only question that matters is who gives the best price on genuine Finolex. A shop buys Finolex from a distributor and adds its margin. Mount Cable India is the distributor, one of the largest Finolex distributors in India, in Bangalore for 35 years, so our price starts one step closer to the factory. 
 

@@ -1,11 +1,13 @@
 Title: HomeRun Alternative for Electrical Products & Finolex Wires
 URL: https://mountcable.com/homerun-alternative-electrical-finolex
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for a HomeRun alternative for electrical products and Finolex wires in Bangalore? Mount Cable India is an authorised distributor with published prices
 
 Compare 
 
 # A HomeRun alternative for electrical material and Finolex wires 
+
+Choose HomeRun when work has stopped and you need material within 60 minutes. Choose Mount Cable India for the Finolex wires and electrical material of a whole house: it is an authorised distributor, publishes its prices, and lets you scan every sealed carton at your site before you pay. 
 
 HomeRun, from ProjectHero, delivers construction materials across Bangalore in 60 minutes with cash on delivery and no minimum order. This page sets out where each of us fits, so you can decide which one your particular purchase calls for. 
 

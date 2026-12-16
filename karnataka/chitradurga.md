@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Chitradurga, Karnataka
 URL: https://mountcable.com/karnataka/chitradurga
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Chitradurga, Chitradurga district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex
 
 Finolex Supply to Chitradurga · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Chitradurga, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Chitradurga by road from its Bengaluru godown, roughly 200 km away. Transport on this corridor is frequent, so freight on a full house-wiring list is small, and the quote shows it separately. We have no showroom in Chitradurga. 
 
 Chitradurga is on the main northern corridor out of Bengaluru, so transport is frequent and part-load freight is inexpensive. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Chitradurga against transport from its Chickpete godown. 
 

@@ -1,13 +1,13 @@
 Title: Internet & Networking in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/internet-networking
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy internet & networking in Bangalore at distributor prices. Cat5e/Cat6 LAN cables, patch cords, RJ45 connectors, keystones, co-axial and telephone cables
 
 🌐 Distributor Price · Bangalore 
 
 # Internet & Networking in Bangalore 
 
-Cat5e/Cat6 LAN cables, patch cords, RJ45 connectors, keystones, co-axial and telephone cables from Finolex, Polycab and more for a fast, stable wired home network. 
+Get cables and parts for a stable wired home network delivered free to your Bangalore site by the next day. Mount Cable India stocks Cat5e and Cat6 LAN cable, patch cords, RJ45 connectors, keystones, co-axial and telephone cable from brands such as Finolex and Polycab. WhatsApp your list for a quote. 
 
 In This Category
 

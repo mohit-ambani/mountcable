@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Basavanagudi, Bangalore
 URL: https://mountcable.com/areas/basavanagudi
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Basavanagudi, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Basavanagudi 
 
 # Electrical products & Finolex wire dealer in Basavanagudi, Bangalore 
 
-Building or wiring a home in Basavanagudi? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Basavanagudi and nearby Jayanagar, Gandhi Bazaar, NR Colony and South Bengaluru — by the next day — often the same day, free of cost. 
+You can get 100% original Finolex wires and other electrical products delivered free in Basavanagudi by the next day, often the same day, from Mount Cable India. You buy at distributor prices and pay at your site. Delivery also covers Jayanagar, Gandhi Bazaar, NR Colony and South Bengaluru. 
 
 ## Your local electrical distributor for Basavanagudi 
 

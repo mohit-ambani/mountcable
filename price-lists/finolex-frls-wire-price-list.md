@@ -1,11 +1,13 @@
 Title: Finolex FRLS Wire Price List 2026 — Flamegard FR-LSH 90/180/300 m
 URL: https://mountcable.com/price-lists/finolex-frls-wire-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex Flamegard FR-LSH (FRLS) house wire prices for 0.75 to 6.0 sq mm in 90 m, 180 m and 300/200 m coils, current to 4 September 2026, with Silver FR
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex FRLS (Flamegard FR-LSH) wire price list 2026 
+
+A 90 m coil of Finolex FRLS wire (Flamegard FR-LSH) costs ₹2,291 in 1.5 sq mm, ₹3,739 in 2.5 sq mm and ₹5,676 in 4.0 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. We recommend this low-smoke grade for most homes. 
 
 Flamegard is Finolex's flame-retardant, low-smoke and low-halogen (FR-LSH, often written FRLS) house wire. In a fire, smoke is what hurts people first, so this is the grade we recommend for flats, bedrooms, children's rooms and enclosed stairwells. Every size and coil length below is at Mount Cable India's selling price, current to the Finolex list effective 4 September 2026. Taxes extra as applicable. 
 

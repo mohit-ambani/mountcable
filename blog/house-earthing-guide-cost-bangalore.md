@@ -1,6 +1,6 @@
 Title: House Earthing in Bangalore: Types, Materials and What It Costs
 URL: https://mountcable.com/blog/house-earthing-guide-cost-bangalore
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Why earthing matters more than most people realise, the difference between conventional and chemical earthing, electrode types, earth resistance targets
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # House Earthing in Bangalore: Types, Materials and What It Costs 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+House earthing material in Bangalore costs about ₹3,500 to ₹9,000 per pit for conventional pipe or plate earthing, and ₹6,500 to ₹18,000 for chemical earthing. An independent house needs at least two pits. Chemical earthing is the practical default here, because rocky, dry soil makes low resistance harder to achieve. 
 
 Earthing is invisible, buried, and the first thing cut when a contractor wants to save money. It is also the system that decides whether a fault kills an appliance or a person. 
 

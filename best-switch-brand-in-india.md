@@ -1,11 +1,13 @@
 Title: Which Switch Brand Is Best in India? Our Answer: Legrand (2026)
 URL: https://mountcable.com/best-switch-brand-in-india
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which modular switch brand is best in India for a home? Our recommendation is Legrand, and why: mechanism quality, ISI shuttered sockets, a 10-year replacement
 
 Recommendation · Legrand for switches 
 
 # Which switch brand is best in India? 
+
+Legrand is our pick as the best switch brand for most Indian homes. Its switch action stays crisp, its sockets are shuttered and ISI marked, and Myrius and Britzy carry a 10-year manufacturing-defect replacement. Choose Britzy or Allzy on a budget, Lyncus for most homes and Myrius for premium ones. 
 
 Every switchboard in your house will be pressed thousands of times a year for twenty years or more. That makes the switch brand one of the few electrical choices you notice every day. After 35 years of supplying Bangalore homes, our answer is Legrand. 
 

@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Schneider Switches
 URL: https://mountcable.com/blog/how-to-identify-duplicate-schneider-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Schneider's Livia and Zencelo ranges command premium prices — and premium fakes. Here is how to verify finish, markings and pricing before an order.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Duplicate Schneider Switches: Verifying Livia and Zencelo Before You Buy 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+You can identify duplicate Schneider switches by hand: copies feel light, their plates flex and the click varies from piece to piece. Genuine Livia and Zencelo modules feel dense, sit flush and have sharp embossing and moulded ratings on the back. Operate five pieces from the same box to compare. 
 
 A contractor once showed us two Zencelo-branded switches side by side: one genuine, one not. From a metre away they were twins. In the hand, the story changed — the copy was lighter, its plate flexed, its click felt cheap. That is the pattern with counterfeit Schneider product: the deception is calibrated for the glance, not the grip. Schneider Electric is the injured party in all of this; the copies exist only because the brand's Livia and Zencelo ranges are worth imitating. 
 

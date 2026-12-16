@@ -1,11 +1,13 @@
 Title: Legrand Price List 2026: MRP and 65% Off Net Price
 URL: https://mountcable.com/price-lists/legrand-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand price list 2026 with MRP and our net price at 65% off: DX3 MCB and RCCB, Ekinox distribution boards, Myrius, Lyncus, Allzy and Britzy switches.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand price list 2026 for India 
+
+Legrand prices at Mount Cable India in 2026 start at ₹173 for a DX3 single-pole MCB, 6 to 32A C curve. A 40A double-pole 30 mA RCCB is ₹2,226 and an 8-way Ekinox SPN board with IP43 metal door is ₹1,423. Both Bangalore shops, Jayanagar and Chickpete, stock Legrand. 
 
 This is the Legrand India price list for 2026, taken from the Legrand Corp MPL 2026 and shown as MRP inclusive of GST. It covers the DX3 switchgear range (MCB, RCCB, RCBO, isolators), Ekinox distribution boards and the modular switch ranges Britzy, Allzy, Lyncus and Myrius. Mount Cable India stocks Legrand at Jayanagar and Chickpete in Bangalore and sells every Legrand product at 65% off MRP, one of the highest Legrand discounts in the city; the net price is shown in bold beside each MRP. 
 

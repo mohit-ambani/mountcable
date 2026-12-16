@@ -1,13 +1,13 @@
 Title: Original Finolex Wires in Bangalore: Where to Buy
 URL: https://mountcable.com/original-finolex-wires-in-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Where to buy original Finolex wires in Bangalore: Mount Cable India, authorised Finolex distributor, showrooms in Chickpete and Jayanagar, free next-day
 
 Original Finolex · Free Next-Day Delivery in Bangalore 
 
 # Original Finolex wires in Bangalore: where to buy them 
 
-Two showrooms, free delivery across the city, and a QR check on every coil at your own site before you accept it. 
+You can buy original Finolex wires in Bangalore from Mount Cable India, an authorised Finolex distributor with showrooms on BVK Iyengar Road (Chickpete) and in Jayanagar. Delivery is free across the city by the next day. You scan the QR codes on every coil at your site before you accept it. 
 
 Read this page in:[ಕನ್ನಡ](https://mountcable.com/kn/original-finolex-wires-in-bangalore) [தமிழ்](https://mountcable.com/ta/original-finolex-wires-in-bangalore) [తెలుగు](https://mountcable.com/te/original-finolex-wires-in-bangalore) [हिन्दी](https://mountcable.com/hi/original-finolex-wires-in-bangalore)
 

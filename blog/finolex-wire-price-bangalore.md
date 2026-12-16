@@ -1,6 +1,6 @@
 Title: Finolex Wire Price in Bangalore: How to Buy at Distributor Rate
 URL: https://mountcable.com/blog/finolex-wire-price-bangalore
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: Why wire prices move, how MRP differs from distributor price, and the simplest way to get today's genuine rate for your home.
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # Finolex Wire Price in Bangalore: How to Buy at Distributor Rate 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+Finolex FR wire in Bangalore costs approximately ₹1,950 to ₹2,250 for a 90 m coil of 1.5 sq mm, ₹3,150 to ₹3,650 for 2.5 sq mm and ₹4,700 to ₹5,400 for 4.0 sq mm in 2026. These reference bands move with copper. Send your wiring list on WhatsApp for today's distributor rate. 
 
 If you're wiring a house, wire is one of your biggest electrical costs — so it pays to understand how Finolex pricing works and how to buy at the genuine distributor rate. 
 

@@ -1,13 +1,13 @@
 Title: Finolex 90M Silver — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/90m-silver
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex 90M Silver in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ★ 100% Original · In Stock 
 
 # Finolex 90M Silver 
 
-FR-grade PVC house wire in a 90-metre coil — the dependable everyday choice. 
+Finolex 90M Silver is an FR (flame retardant) grade PVC house wire in a 90-metre coil, made for everyday lighting, fan and socket circuits. You can buy it in 0.75 to 6.0 sq mm from Mount Cable India, with free next-day delivery across Bangalore and payment at your site. 
 
 ## About Finolex 90M Silver 
 

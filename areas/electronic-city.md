@@ -1,13 +1,13 @@
 Title: Electrical Shop and Finolex Dealer in Electronic City
 URL: https://mountcable.com/areas/electronic-city
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Electronic City, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches
 
 📍 Free Next-Day Delivery in Electronic City 
 
 # Electrical products & Finolex wire dealer in Electronic City, Bangalore 
 
-Building or wiring a home in Electronic City? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Electronic City and nearby Bommanahalli, Hosur Road, Anekal and Bommasandra — by the next day — often the same day, free of cost. 
+You can order 100% original Finolex wires and other electrical products from Mount Cable India and get free delivery in Electronic City by the next day, often the same day. You buy at distributor prices and pay at your site. Bommanahalli, Hosur Road, Anekal and Bommasandra are covered too. 
 
 ## Your local electrical distributor for Electronic City 
 

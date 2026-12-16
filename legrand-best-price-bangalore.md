@@ -1,11 +1,13 @@
 Title: Best Price for Legrand in Bangalore (2026): 65% Off MRP
 URL: https://mountcable.com/legrand-best-price-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Best price for Legrand in Bangalore: 65% off MRP on every Legrand product from a stockist: DX3 MCBs and RCCBs, Ekinox DBs and the Myrius, Lyncus, Allzy
 
 65% off MRP on every Legrand product · Quote in 60 minutes 
 
 # Best price for Legrand in Bangalore: 65% off MRP on every product 
+
+Mount Cable India sells every Legrand product in Bangalore at 65% off MRP, one of the highest Legrand discounts in the city. It can do this because it buys by the carton through Legrand's authorised distribution. Delivery is free the next day, and you check each item before you pay. 
 
 Legrand publishes an MRP for every product and every dealer sells below it, so the question is not whether you can get a discount but who can give the largest one on original stock. Mount Cable India gives 65% off MRP on every Legrand product, one of the highest Legrand discounts in Bangalore, because a stockist buying by the carton from the authorised distributor has room a shop buying a box at a time does not. The full Legrand range is at Jayanagar and Chickpete, with free next-day delivery and payment after you have checked the goods. 
 

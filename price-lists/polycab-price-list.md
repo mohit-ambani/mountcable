@@ -1,11 +1,13 @@
 Title: Polycab Wire Price List 2026: House Wire, Flexible, Armoured
 URL: https://mountcable.com/price-lists/polycab-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Polycab wire price list 2026 from the distributor list: Etira, Primma, Optima and Maxima 90 m house-wire coils, 200 m and 300 m FRLF, FRLS-H and HFFR coils
 
 Polycab list wef 15 Aug 2026 · Ex-GST list prices 
 
 # Polycab wire price list 2026 
+
+The 2026 list price of Polycab Etira FR house wire is ₹3,820 for a 90 m coil of 1.5 sq mm, ₹6,095 for 2.5 sq mm and ₹9,115 for 4.0 sq mm, exclusive of GST, effective 8 June 2026. Mount Cable India sells below list, so message your requirement for the actual rate. 
 
 Polycab list prices for 2026 from the current Shree NM Electricals distributor lists (house-wire coils effective 8 June 2026, flexible cable list no. 04 effective 15 August 2026, armoured cable effective 18 August 2026, telecom and co-axial effective 25 May 2026), rates exclusive of GST. Mount Cable India stocks the full Polycab range in Bangalore and sells below list; message your requirement for the rate. 
 

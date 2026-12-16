@@ -1,6 +1,6 @@
 Title: Anchor by Panasonic Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/anchor-panasonic
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Anchor by Panasonic dealer & distributor in Bengaluru. Switches, wiring devices, lighting and fans backed by Panasonic.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ Anchor by Panasonic
 
 # Anchor by Panasonic dealer & distributor in Bengaluru 
 
-Switches, wiring devices, lighting and fans backed by Panasonic. 
+Mount Cable India is an authorized Anchor by Panasonic dealer in Bengaluru, with free next-day delivery to your site. You can buy genuine, warranty-backed Anchor modular and piano switches, sockets, wires, LED lighting, fans and conduits. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 ## About our Anchor by Panasonic range 
 

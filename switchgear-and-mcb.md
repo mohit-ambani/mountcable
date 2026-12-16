@@ -1,13 +1,13 @@
 Title: Switchgear & MCBs in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/switchgear-and-mcb
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy switchgear & mcbs in Bangalore at distributor prices. MCBs, RCCBs, isolators, distribution boards plus 3M tapes, connectors and cable accessories for safe
 
 🛡️ Distributor Price · Bangalore 
 
 # Switchgear & MCBs in Bangalore 
 
-MCBs, RCCBs, isolators, distribution boards plus 3M tapes, connectors and cable accessories for safe circuit protection. 
+Get original switchgear and MCBs delivered free to your Bangalore site by the next day, and pay when they arrive. Mount Cable India stocks MCBs, RCCBs, RCBOs, isolators and distribution boards from Schneider Electric, Legrand and HPL, plus 3M tapes and connectors. WhatsApp your list for an itemised quote within 60 minutes. 
 
 In This Category
 

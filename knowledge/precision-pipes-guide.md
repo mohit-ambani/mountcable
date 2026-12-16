@@ -1,6 +1,6 @@
 Title: Precision Pipes Conduits Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/precision-pipes-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Precision Pipes conduit guide for Bangalore: PVC conduit types and sizes, fittings, why conduit quality decides rewiring ease, and genuine-stock checks.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Precision Pipes: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Precision Pipes makes rigid PVC conduits for concealed house wiring, mainly in 20 mm and 25 mm sizes, along with bends, couplers and junction boxes. Choose medium or heavy grade for slabs, so the pipe survives concreting and you can still pull new wires through it years later. 
 
 Precision Pipes is a conduit and PVC pipe brand that the Bangalore electrical trade relies on for the least visible but most permanent part of a wiring job: the conduits buried in your slab and walls. Wires can be replaced by pulling new ones through the pipe — but only if the pipe itself was good enough to survive concreting and stay smooth inside. 
 

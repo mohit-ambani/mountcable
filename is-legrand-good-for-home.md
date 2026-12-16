@@ -1,11 +1,13 @@
 Title: Are Legrand Switches Good for Home? An Honest Answer
 URL: https://mountcable.com/is-legrand-good-for-home
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Are Legrand switches and MCBs good for a home? What Legrand does well, its four switch ranges and DX3 breakers, the 10-year replacement, how to avoid copies
 
 Honest answer · Legrand stockist 
 
 # Are Legrand switches good for home? 
+
+Yes, Legrand switches are good for home use. They have a reliable mechanism, ISI shuttered sockets and plates that keep their finish, and Legrand states a 10-year manufacturing-defect replacement on Myrius and Britzy. A Britzy 6A switch is ₹20 and a Lyncus ₹35 at Mount Cable India, so cost is rarely the obstacle. 
 
 Legrand is a premium name, and premium names attract two worries: is it worth the price, and is the one I am buying real? Here are both answered. 
 

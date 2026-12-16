@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Rajajinagar, Bangalore
 URL: https://mountcable.com/areas/rajajinagar
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Rajajinagar, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Rajajinagar 
 
 # Electrical products & Finolex wire dealer in Rajajinagar, Bangalore 
 
-Building or wiring a home in Rajajinagar? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Rajajinagar and nearby Malleshwaram, Basaveshwaranagar, Vijayanagar and Mahalakshmi Layout — by the next day — often the same day, free of cost. 
+Mount Cable India supplies Rajajinagar with 100% original Finolex wires and other electrical products, delivered free by the next day and often the same day. You pay at your site, in any mode. Delivery also covers Malleshwaram, Basaveshwaranagar, Vijayanagar and Mahalakshmi Layout. 
 
 ## Your local electrical distributor for Rajajinagar 
 

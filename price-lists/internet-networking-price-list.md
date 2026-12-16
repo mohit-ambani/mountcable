@@ -1,11 +1,13 @@
 Title: Networking Cable Price List Bangalore (2026) — Cat6, Coax
 URL: https://mountcable.com/price-lists/internet-networking-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Bangalore prices for Cat6 and Cat5e 305m boxes, patch cords, RJ45 connectors, keystones, RG-6 coax and telephone cable.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # Internet and Networking Cable Price List — Bangalore (2026) 
+
+A 305m box of Cat6 UTP networking cable costs roughly ₹4,500 to ₹6,500 in Bangalore in 2026 from D-Link, Polycab or Finolex. Cat5e is about ₹3,200 to ₹4,500 and RG-6 coax ₹2,200 to ₹3,200 a box. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 
 Below are approximate, MRP-linked price ranges for networking and communication cables in Bangalore for 2026. LAN cable prices follow copper and import costs, so actual rates move with the market. Mount Cable stocks Cat6, coax and telephone cable across brands at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

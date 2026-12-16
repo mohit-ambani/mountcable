@@ -1,11 +1,13 @@
 Title: Finolex LAN Cable Price List 2026: Cat 6, Cat 6A, Cat 5e
 URL: https://mountcable.com/price-lists/finolex-lan-cable-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex LAN cable prices for Cat 6 UTP, Cat 6 Lite, Cat 6A, Cat 5e and armoured Cat 6 per box, current to 4 September 2026.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex LAN cable price list 2026: Cat 6, Cat 6A and Cat 5e 
+
+Finolex LAN cable costs ₹11,638 for a 305 m pack of Cat 6 UTP, ₹15,018 for Cat 6A and ₹9,035 for Cat 5e. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. For a house, solid copper Cat 6 UTP is the right default. 
 
 Wired networking for a home office, CCTV recorder or smart TV runs best on Cat 6. These are Mount Cable India's selling prices for every Finolex LAN cable on the list effective 4 September 2026. Taxes extra as applicable. 
 

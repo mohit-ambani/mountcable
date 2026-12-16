@@ -1,6 +1,6 @@
 Title: Duplicate Polycab Wire Is Everywhere: Here Is How to Catch It
 URL: https://mountcable.com/blog/how-to-identify-duplicate-polycab-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Polycab's scale makes it a favourite target for counterfeiters. Learn the markings, packaging cues and pricing logic that separate genuine coils from fakes.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Duplicate Polycab Wire Is Everywhere: Here Is How to Catch It 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To catch duplicate Polycab wire, have the shop pull out three or four metres and read the insulation. Genuine wire shows the brand name, size, standards marking and metre numbers in clean sequence. Faint print, repeated numbers, misspelt cartons or a price far below other shops point to a fake. 
 
 When a brand becomes the largest wire and cable maker in the country, two things follow: everyone asks for it by name, and counterfeiters start printing its logo. Polycab is a victim of its own success. The people who copy it rely on a simple fact — wire is judged by its label, bought in a hurry, and then buried inside conduits where no one can inspect it for the next twenty years. 
 

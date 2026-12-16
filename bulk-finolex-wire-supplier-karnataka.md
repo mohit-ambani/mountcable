@@ -1,11 +1,13 @@
 Title: Bulk Finolex Wire Supplier in Karnataka | Builders & Contractors
 URL: https://mountcable.com/bulk-finolex-wire-supplier-karnataka
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Bulk Finolex wire supply for builders, contractors and electrical contractors across Karnataka.
 
 Bulk Supply · Builders, Contractors, Electrical Contractors 
 
 # Bulk Finolex wire supplier for Karnataka 
+
+Mount Cable India supplies bulk Finolex wire to builders and contractors across Karnataka from stock held in its Bengaluru godown. You get an itemised quote within 60 minutes of sending your bill of quantities, phased dispatch to match your site programme, and the right to scan every coil before you buy. 
 
 Buying Finolex wire in quantity is a different exercise from buying five coils. The rate matters, but so do dispatch phasing, verification at scale and knowing that what arrives on the tenth delivery is the same material as the first. This page is about all four. 
 

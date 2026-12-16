@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Kalaburagi, Karnataka
 URL: https://mountcable.com/karnataka/kalaburagi
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Kalaburagi (Gulbarga), Kalaburagi district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors
 
 Finolex Supply to Kalaburagi / Gulbarga · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Kalaburagi (Gulbarga), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Kalaburagi by road from its Bengaluru godown, roughly 615 km away, with freight itemised on the quote. For the district's hot summers, size AC and geyser circuits in 4.0 sq mm rather than stretching 2.5 sq mm. We have no showroom there. 
 
 Kalaburagi's summer heat is a genuine engineering input — conductor sizing that is marginal in a cooler district can run hot here. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Kalaburagi against transport from its Chickpete godown. 
 

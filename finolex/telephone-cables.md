@@ -1,11 +1,13 @@
 Title: Finolex Telephone Cables — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/telephone-cables
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex Telephone Cables in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ★ 100% Original · In Stock 
 
 # Finolex Telephone Cables 
+
+Finolex telephone cables give homes and offices clear voice lines over copper conductors, in 1, 2, 3, 5 and 10 pair. You can buy them in multiple lengths from Mount Cable India, with free next-day delivery across Bangalore and payment at your site. 
 
 Reliable multi-pair telephone cables for clear home & office lines. 
 

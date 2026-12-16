@@ -1,11 +1,13 @@
 Title: Original Legrand MCB: 7 Checks and Where to Buy in Bangalore
 URL: https://mountcable.com/original-legrand-mcb
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How to confirm a Legrand DX3 MCB is 100% original: cat number, laser rating label, integrated label holder, biconnect terminals, ISI mark, packing and the price
 
 Check every MCB at delivery · Pay after 
 
 # Legrand MCB 100% original: how to be sure, and where to buy in Bangalore 
+
+An original Legrand DX3 MCB has a six-digit cat number that matches on the product, the pack and the invoice, a crisp laser-printed rating label, and the ISI mark to IS/IEC 60898-1. A price well below a stockist's net suggests a copy. At Mount Cable India you check every piece before paying. 
 
 A miniature circuit breaker is the one product in a house you cannot test by using it. A counterfeit Legrand MCB switches the light on just like the real one; the difference shows only in a fault, when the copy may not trip. This page gives the seven checks that separate a genuine DX3 from a copy, explains why the copies exist, and describes how Mount Cable India lets you run every check at your site before you pay. 
 

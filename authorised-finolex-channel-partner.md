@@ -1,11 +1,13 @@
 Title: Authorised Finolex Channel Partner in Bangalore
 URL: https://mountcable.com/authorised-finolex-channel-partner
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: What an authorised Finolex channel partner is, how to check that a shop is one, and why it matters.
 
 Authorised Finolex Distributor · 35+ Years 
 
 # Authorised Finolex channel partner in Bangalore 
+
+An authorised Finolex channel partner is a dealer or distributor formally appointed by Finolex Cables, who buys through Finolex's own supply chain and holds a Finolex certificate. Mount Cable India is an authorised Finolex distributor in Bangalore, with over 35 years in the trade and showrooms in Chickpete and Jayanagar. 
 
 An authorised channel partner buys Finolex wire through Finolex's own supply chain. That single fact is what keeps duplicate wire out of your walls. 
 

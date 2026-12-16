@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Jayanagar, Bangalore
 URL: https://mountcable.com/areas/jayanagar
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Jayanagar, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Jayanagar 
 
 # Electrical products & Finolex wire dealer in Jayanagar, Bangalore 
 
-Building or wiring a home in Jayanagar? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Jayanagar and nearby Basavanagudi, JP Nagar, Banashankari and South Bengaluru — by the next day — often the same day, free of cost. 
+Mount Cable India is an electrical shop and Finolex wire dealer for Jayanagar, delivering 100% original wires, switches, MCBs and lighting free by the next day, often the same day. You pay at your site. Delivery also covers Basavanagudi, JP Nagar, Banashankari and South Bengaluru. 
 
 ## Your local electrical distributor for Jayanagar 
 

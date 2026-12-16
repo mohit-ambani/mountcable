@@ -1,6 +1,6 @@
 Title: Voltage Drop Calculator for Copper Cable | Mount Cable India
 URL: https://mountcable.com/tools/voltage-drop-calculator
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Calculate voltage drop over a copper cable run — enter size, length, current and phase to see the drop in volts and percent, with a pass or fail against the 3%
 
 Free Calculator 
@@ -8,6 +8,8 @@ Free Calculator
 # Voltage Drop Calculator 
 
 Mount Cable India · Bengaluru · 35 years in electrical distribution 
+
+This calculator works out the voltage drop in a copper cable from its size, one-way run length, current and supply type, and shows the smallest size that keeps the run within 3%. For house wiring, 3% is the recommended limit and 5% is generally treated as the maximum. 
 
 Voltage drop is what makes a borewell pump run hot, a top-floor air conditioner underperform and lights dim when a motor starts. It grows with distance, so a cable that is perfectly adequate at 10 metres can be undersized at 40. 
 

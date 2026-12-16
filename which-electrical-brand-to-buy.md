@@ -1,11 +1,13 @@
 Title: Which Electrical Brand to Buy for a New House?
 URL: https://mountcable.com/which-electrical-brand-to-buy
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Building a house and not sure which electrical brands to buy? Our straight answer: Finolex for wires and Legrand for switches, MCBs and distribution boards
 
 Our answer · Finolex wires + Legrand switches 
 
 # Which electrical brand should you buy for your house? 
+
+For a new house, buy Finolex for all the wires and Legrand for the switches, sockets, MCBs, RCCBs and distribution board. You can verify Finolex coil by coil, and Legrand gives you one maker behind every switch and breaker. Two brands from one distributor also make cartons and warranty claims easier to check. 
 
 A new house needs wires, switches, MCBs, a distribution board and lighting, and a shop will happily sell you five brands. Our advice to every house builder who walks into our showroom is simpler. 
 

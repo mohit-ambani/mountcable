@@ -1,11 +1,13 @@
 Title: 3M Electrical Tape Price List Bangalore (2026)
 URL: https://mountcable.com/price-lists/3m-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate 3M prices in Bangalore: Scotch Super 33+, Temflex tapes, Scotchlok connectors, cable ties and splice kits. WhatsApp 88676 76700 for an exact quote.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # 3M Electrical Tape and Accessories Price List — Bangalore (2026) 
+
+A roll of 3M Scotch Super 33+ electrical tape (19mm x 20m) costs roughly ₹280 to ₹360 in Bangalore in 2026, and 3M Temflex 1610 (18mm x 8m) about ₹18 to ₹30. A pack of 100 Scotchlok connectors is ₹280 to ₹420. WhatsApp 88676 76700 for an exact quote. 
 
 Below are approximate, MRP-linked price ranges for 3M electrical tapes and jointing accessories in Bangalore for 2026. 3M revises MRPs periodically and pack sizes change, so treat these as reference bands. Mount Cable stocks genuine 3M at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

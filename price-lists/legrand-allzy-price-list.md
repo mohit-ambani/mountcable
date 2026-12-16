@@ -1,11 +1,13 @@
 Title: Legrand Allzy Price List 2026: Switches at 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-allzy-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand Allzy switch, socket, fan regulator (including BLDC) and accessory prices from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand Allzy price list 2026 
+
+Legrand Allzy in white costs ₹20 for a 6A one-way switch, ₹53 for a 16A switch and ₹99 for a 6/16A socket at Mount Cable India. A BLDC fan regulator is ₹328. Allzy is an entry-level Legrand range, and matt black mechanisms run about 15 to 20 percent above white. 
 
 Allzy brings genuine Legrand mechanisms at entry-level prices, with coloured plates (white, rose gold, gold, matt black and champagne) and a BLDC fan regulator. Every line shows the Legrand MRP and Mount Cable India's price at 65% off. 
 

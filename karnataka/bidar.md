@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Bidar, Karnataka
 URL: https://mountcable.com/karnataka/bidar
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Bidar, Bidar district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Bidar · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Bidar, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Bidar by road from its Bengaluru godown, roughly 700 km away, for full-house and project orders only. The quote shows material rate, freight and transit time separately, so you can compare with local options. We have no showroom in Bidar. 
 
 Bidar is the furthest district headquarters from Bengaluru in Karnataka, so we quote it strictly at project or full-house scale. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Bidar against transport from its Chickpete godown. 
 

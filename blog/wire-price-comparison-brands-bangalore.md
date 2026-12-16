@@ -1,6 +1,6 @@
 Title: Wire Price Comparison: Finolex, Polycab, KEI, RR Kabel
 URL: https://mountcable.com/blog/wire-price-comparison-brands-bangalore
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: An approximate side-by-side of house wire price bands across the major brands in Bangalore, what actually differs between them, and how to compare quotes
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # Wire Price Comparison: Finolex, Polycab, KEI, RR Kabel and V-Guard in Bangalore 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Finolex, Polycab, KEI, RR Kabel and V-Guard house wire prices differ by only single-digit percent on the same grade. A 90 m coil of 1.5 sq mm FR wire falls in an approximate band of ₹1,800 to ₹2,300 across all five in Bangalore in 2026. These ranges move with copper. 
 
 Every house builder eventually lines up four quotes and finds they are not comparable — different brands, different grades, different coil lengths. This page puts the major brands side by side so you can at least compare like with like. 
 

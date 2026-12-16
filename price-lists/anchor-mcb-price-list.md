@@ -1,11 +1,13 @@
 Title: Anchor MCB Price List 2026: UNO MCB, RCCB, RCBO, DB MRP
 URL: https://mountcable.com/price-lists/anchor-mcb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Anchor by Panasonic UNO switchgear price list 2026: 10 kA and 6 kA MCB MRP by pole and rating, RCCB, RCBO, isolators, changeover switches, mini modular MCBs
 
 Panasonic pricelist April 2026 · MRP per piece 
 
 # Anchor MCB price list 2026 (UNO switchgear) 
+
+An Anchor UNO 10 kA single-pole MCB, 6 to 32A C curve, has an MRP of ₹308 in the April 2026 Panasonic pricelist. A double-pole MCB in the same band is ₹1,084, and a 40A double-pole 30 mA RCCB is ₹3,568. 
 
 Every Anchor UNO protection device with its MRP from the April 2026 Panasonic pricelist. UNO is the value switchgear range we quote against Legrand and Schneider for budget-conscious homes: the same 10 kA rating on MCBs at roughly two-thirds of the European MRP. 
 

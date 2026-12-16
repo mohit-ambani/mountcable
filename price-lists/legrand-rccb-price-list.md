@@ -1,11 +1,13 @@
 Title: Legrand RCCB and RCBO Price List 2026: 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-rccb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand DX3 RCCB (DP and FP, 30/100/300 mA, 25 to 63 A) and RCBO prices from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand RCCB and RCBO price list 2026 
+
+A Legrand DX3 double-pole 30 mA RCCB costs ₹2,226 in 40A, the size for most single-phase homes, and ₹2,736 in 63A at Mount Cable India. A three-phase home needs the four-pole version, at ₹2,824 in 40A. A double-pole 30 mA RCBO, 6 to 32A, is ₹2,441. 
 
 An RCCB is the device that saves a life in a shock: it trips in milliseconds when current leaks to earth. Every Legrand DX3 RCCB and RCBO below shows MRP and Mount Cable India's price at 65% off. 
 

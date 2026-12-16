@@ -1,11 +1,13 @@
 Title: Finolex Gold 90m Dealers in Bengaluru and Karnataka
 URL: https://mountcable.com/finolex-gold-90m-dealers
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex 90M Gold dealers in Bengaluru and across Karnataka. Mount Cable India stocks the premium FR house wire in every size from 0.75 to 6.0 sq mm, at the best
 
 Finolex 90M Gold · Premium FR House Wire 
 
 # Finolex Gold 90M dealers 
+
+Mount Cable India is a Finolex Gold 90m dealer in Bengaluru, with every size from 0.75 to 6.0 sq mm in stock at distributor pricing and supply across Karnataka. Gold is the premium tier of Finolex's FR house wire. It does the same jobs as Silver, within the same flame-retardant grade. 
 
 Finolex 90M Gold is the premium tier of Finolex's 90-metre FR house wire. This page covers what you are paying the premium for, when it is worth paying, and how to be certain the carton in front of you is genuinely Gold and genuinely Finolex. 
 

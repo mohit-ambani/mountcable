@@ -1,6 +1,6 @@
 Title: Best Electrical Brands for Home Wiring in India (2026 Guide)
 URL: https://mountcable.com/blog/best-electrical-brands-home-wiring-india
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: From wires to switches to protection — the trusted brands to consider for your home, and what each is known for.
 
 Guide 
@@ -8,6 +8,8 @@ Guide
 # Best Electrical Brands for Home Wiring in India (2026 Guide) 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+For home wiring in India, good choices are Finolex, Polycab, KEI or RR Kabel for wires, Anchor, Schneider, Legrand or Greatwhite for switches, and Schneider, Legrand or HPL for MCBs and distribution boards. No single brand is best for everything, so choose by your budget and where the product is used. 
 
 Choosing brands for a new home can be overwhelming. Here's a practical rundown of trusted electrical brands by category, all of which we stock at distributor prices. 
 

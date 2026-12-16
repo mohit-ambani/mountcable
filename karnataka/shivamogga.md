@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Shivamogga, Karnataka
 URL: https://mountcable.com/karnataka/shivamogga
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Shivamogga (Shimoga), Shivamogga district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors
 
 Finolex Supply to Shivamogga / Shimoga · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Shivamogga (Shimoga), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Shivamogga by road from its Bengaluru godown, roughly 275 km away, with freight itemised on the quote. Scan every carton before the wire goes into concealed conduit, because replacing it later costs far more. We have no showroom in Shivamogga. 
 
 Malnad building means heavy rainfall, plenty of independent houses and a lot of concealed conduit work where the wire has to last without ever being touched again. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Shivamogga against transport from its Chickpete godown. 
 

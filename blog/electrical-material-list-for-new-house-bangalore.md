@@ -1,6 +1,6 @@
 Title: Electrical Material List for a New House in Bangalore
 URL: https://mountcable.com/blog/electrical-material-list-for-new-house-bangalore
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Everything you actually need to buy to wire a new house — wires, conduit, switches, MCBs, DB, earthing, fans and lights — with approximate quantities and budget
 
 Buying Guide 
@@ -8,6 +8,8 @@ Buying Guide
 # The Complete Electrical Material List for a New House in Bangalore 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+A new house needs seven groups of electrical material: conduit and accessories, house wire, switches and sockets, switchgear, earthing, fans and lights, and special cables such as LAN and pump cable. Buy conduit first, because it goes in before plastering, and switches last. 
 
 Most first-time house builders in Bangalore discover the electrical list only when the contractor hands them a scribbled page and asks for money. This guide is that list, written out properly, so you know what you are buying before anyone quotes you for it. 
 

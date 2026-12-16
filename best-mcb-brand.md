@@ -1,11 +1,13 @@
 Title: Which MCB Brand Is Best for a House? Legrand DX3
 URL: https://mountcable.com/best-mcb-brand
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which MCB brand is best for home? Why we recommend Legrand DX3 MCBs and RCCBs: 10 kA ISI breakers, C and D curves, matching Ekinox boards, and 65% off MRP
 
 Recommendation · Legrand DX3 
 
 # Which MCB brand is best for a house? 
+
+Legrand DX3 is the MCB brand we recommend for a house, with a 30 mA Legrand RCCB on the incomer. DX3 breakers are ISI marked with 10 kA breaking capacity and fit Legrand's Ekinox boards. A 6 to 32 A single pole costs ₹173 at Mount Cable India. 
 
 An MCB has one job: trip before the wire overheats. You only find out whether it does that on the day it matters, so the brand has to be one you trust without testing. 
 

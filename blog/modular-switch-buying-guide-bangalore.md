@@ -1,6 +1,6 @@
 Title: Modular Switch Buying Guide: Ranges and Price Bands
 URL: https://mountcable.com/blog/modular-switch-buying-guide-bangalore
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How modular switch ranges are priced in India, what separates an entry series from a premium one, plate materials, socket types you actually need, and how many
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # Modular Switch Buying Guide: Ranges, Price Bands and What Actually Matters 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Modular switches cost roughly ₹180 to ₹350 per point at entry level, ₹350 to ₹700 in the mid range and ₹700 to ₹1,500 for premium, including the module, plate share and mounting box. The real difference is the contact material and rating inside, which decides how long the switch lasts. 
 
 Modular switches are the only electrical product in the house your family will touch every day and the only one guests will notice. They are also where the electrical budget swings most — the same house can take ₹35,000 or ₹1,60,000 of switches depending on the series. 
 

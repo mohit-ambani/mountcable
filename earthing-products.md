@@ -1,13 +1,13 @@
 Title: Earthing Products in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/earthing-products
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy earthing products in Bangalore at distributor prices. GI and copper-bonded earthing electrodes, strips, wires, chemical earthing compounds and lightning
 
 🌍 Distributor Price · Bangalore 
 
 # Earthing Products in Bangalore 
 
-GI and copper-bonded earthing electrodes, strips, wires, chemical earthing compounds and lightning protection for safe, code-compliant earthing. 
+Get earthing products delivered free to your Bangalore site by the next day, and pay when they arrive. Mount Cable India stocks GI and copper-bonded electrodes, earthing strips and wires, chemical compounds, pit covers and lightning arresters. WhatsApp your list for an itemised quote within 60 minutes. 
 
 In This Category
 

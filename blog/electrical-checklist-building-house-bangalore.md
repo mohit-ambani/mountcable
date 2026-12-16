@@ -1,6 +1,6 @@
 Title: Electrical Materials Checklist for Building a House in Bangalore
 URL: https://mountcable.com/blog/electrical-checklist-building-house-bangalore
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: A complete, room-ready checklist of everything electrical you'll need — so nothing holds up your construction.
 
 Checklist 
@@ -8,6 +8,8 @@ Checklist
 # Electrical Materials Checklist for Building a House in Bangalore 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+To wire a new house in Bangalore you need wires and cables, switches and sockets, distribution boards with MCBs and RCCBs, PVC conduits and boxes, lighting, and earthing material. Order everything in one go to avoid last-minute site delays. 
 
 Building a home means buying a lot of electrical material. Use this checklist so you order everything in one go and avoid last-minute site delays. 
 

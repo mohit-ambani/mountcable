@@ -1,11 +1,13 @@
 Title: Legrand Distribution Board Price List 2026: SPN and TPN
 URL: https://mountcable.com/price-lists/legrand-distribution-board-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand Ekinox SPN and TPN distribution boards, vertical TPN, Flexy, Mivan boards, enclosures and DX3 isolators from the Corp MPL 2026, with Mount Cable India's
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand distribution board (DB) price list 2026 
+
+A Legrand Ekinox SPN distribution board with an IP43 metal door costs ₹1,423 in 8 way and ₹1,709 in 12 way at Mount Cable India. For three-phase homes, an 8 way TPN board with the same door is ₹4,190. IP30, acrylic door and IP54 versions are also available. 
 
 The distribution board holds every MCB in the house, so it should be built for it. Legrand Ekinox boards, enclosures and DX3 isolators below show MRP and Mount Cable India's price at 65% off. 
 

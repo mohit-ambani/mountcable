@@ -1,11 +1,13 @@
 Title: Genuine Finolex Wires: How to Check and Where to Buy
 URL: https://mountcable.com/genuine-finolex-wires
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Genuine Finolex wire comes in a sealed carton with two QR codes that verify with Finolex. The checks to run before paying, and where to buy genuine Finolex
 
 100% Genuine · QR Verified at Your Site 
 
 # Genuine Finolex wires: how to check, and where to buy them 
+
+To check genuine Finolex wire, scan two QR codes with your phone: one on the carton label and one inside the box. Both must verify at check.finolex.com. If a coil fails, do not accept it. In Bangalore, Mount Cable India lets you scan every coil at your site before you accept delivery. 
 
 Genuine Finolex wire can be proved genuine in about a minute, by you, with a phone. Here is how, and what to do if a coil fails. 
 

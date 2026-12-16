@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Legrand Switches
 URL: https://mountcable.com/blog/how-to-identify-duplicate-legrand-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Premium pricing makes Legrand's Myrius and Arteor ranges prime counterfeit targets. Use these finish, embossing and channel checks before ordering.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify Duplicate Legrand Switches: Myrius and Arteor Checks 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To identify duplicate Legrand switches, check the back for shallow or blurred embossing, and the front for warped frames or uneven gaps. Genuine Myrius and Arteor switches have precise moulding, a firm, damped click and plates that sit flush. Also confirm the series name is spelt correctly on the module, plate and carton. 
 
 The higher a switch is priced, the more a counterfeiter earns per fake — which puts Legrand's Myrius and Arteor ranges squarely in the crosshairs. Buyers paying premium rates assume the premium itself guarantees authenticity. It does not. What guarantees authenticity is verification, and a premium switch actually gives you more to verify: better finishing, more precise moulding, more consistent packaging. Every gap between the copy and that standard is evidence. 
 

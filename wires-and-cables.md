@@ -1,13 +1,13 @@
 Title: Wires & Cables in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/wires-and-cables
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy wires & cables in Bangalore at distributor prices. House wiring, power, control and flexible cables from Finolex, Polycab, KEI, RR Kabel, V-Guard
 
 ⚡ Distributor Price · Bangalore 
 
 # Wires & Cables in Bangalore 
 
-House wiring, power, control and flexible cables from Finolex, Polycab, KEI, RR Kabel, V-Guard and Univyin — every gauge for your home. 
+Get original wires and cables delivered free to your Bangalore site by the next day, and pay when they arrive. Mount Cable India stocks house wires, flexible, power, control, co-axial and LAN cables from Finolex, Polycab, KEI, RR Kabel, V-Guard and Univyin. WhatsApp your list for a quote. 
 
 In This Category
 

@@ -1,6 +1,6 @@
 Title: Duplicate Legrand MCBs and RCCBs: The Checks That Matter Most
 URL: https://mountcable.com/blog/how-to-identify-duplicate-legrand-mcb
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: A fake MCB is a safety device that will not protect you. Learn the ISI, rating and breaking-capacity checks that expose counterfeit Legrand breakers.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Duplicate Legrand MCBs and RCCBs: The Checks That Matter Most 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To check a Legrand MCB or RCCB, look for a clear standards mark, the current rating and the breaking capacity printed sharply on the front. Then check that serial and date codes are not identical across the box and that terminal screws turn smoothly. You cannot test fault performance at the counter. 
 
 Of everything counterfeiters copy, the MCB is the most cynical. A fake wire is a slow hazard; a fake breaker is a betrayal — a device whose only job is to trip during a fault, built by someone who never intended it to. Legrand breakers are copied because they sit in almost every serious distribution board specification, and because a DB, once closed, is a cupboard nobody opens. You cannot test a breaker's fault performance at the counter, so you must verify everything you can see. 
 

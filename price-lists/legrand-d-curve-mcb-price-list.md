@@ -1,13 +1,13 @@
 Title: Legrand D Curve MCB Price List 2026: SP, DP, TP, FP
 URL: https://mountcable.com/price-lists/legrand-d-curve-mcb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand DX3 D curve MCB prices for SP, SPN, DP, TP, TPN and FP from 0.5 to 32 A, from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand D curve MCB price list 2026 
 
-D curve MCBs ride through the high starting current of motors, pumps and compressors without nuisance tripping. Every Legrand DX3 D curve MCB below shows MRP and Mount Cable India's price at 65% off. 
+A Legrand DX3 D curve MCB, 6 to 32A, costs ₹237 in single pole, ₹614 in double pole, ₹990 in triple pole and ₹1,318 in four pole at Mount Cable India. Use D curve for pumps, lifts and compressors, because it rides through their high starting current without nuisance tripping. 
 
 ## Legrand DX3 D curve MCB
 

@@ -1,6 +1,6 @@
 Title: Where to Buy Genuine Electrical Products in Bangalore
 URL: https://mountcable.com/blog/where-to-buy-genuine-electrical-products-bangalore
-Updated: 2026-07-22
+Updated: 2026-12-16
 Summary: A practical checklist covering wires, switches, MCBs, earthing and lighting together — the checks that work no matter which shop you are standing in.
 
 Buying Guide 
@@ -8,6 +8,8 @@ Buying Guide
 # Where to Buy Genuine Electrical Products in Bangalore: A Buyer's Checklist 
 
 By Mount Cable India · July 22, 2026 · 35 years serving Bengaluru 
+
+Buy electrical products in Bangalore from a shop that can show an authorisation certificate for the specific brand you want. Scan the QR code before you pay, compare the price with a reference quote, choose sealed factory packs and take a GST bill naming the brand and item. These checks work at any shop. 
 
 Duplicate electrical products are not limited to wire. Switches, MCBs, earthing accessories and even lighting fixtures are all copied when a brand becomes well known, because the same conditions apply across every one of these categories: buyers judge mostly by the label, purchases happen quickly, and once material is installed behind a switchboard or underground as an earthing electrode, nobody checks it again. This checklist is designed to work at any electrical shop in Bangalore, not just at Mount Cable. 
 

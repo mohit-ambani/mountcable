@@ -1,6 +1,6 @@
 Title: Is Your Shop an Authorised Finolex Dealer? How to Check
 URL: https://mountcable.com/blog/authorised-finolex-dealer-check
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Every authorised Finolex dealer and distributor holds a certificate from Finolex. Here's how to ask for it, what else to check, and why it's your strongest
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Is Your Shop an Authorised Finolex Dealer? Ask for the Certificate 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To check whether a shop is an authorised Finolex dealer, ask to see its Finolex certificate, which every authorised partner holds. Then scan the QR code on the cartons being billed, compare the price with two or three shops, insist on sealed boxes and take a GST bill naming the brand. 
 
 There's one question that instantly separates genuine Finolex sellers from the rest, and almost nobody asks it: **"Are you an authorised Finolex dealer or distributor — and may I see your certificate?"** 
 

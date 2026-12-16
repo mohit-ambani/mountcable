@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Anchor Switches (Penta and Roma)
 URL: https://mountcable.com/blog/how-to-identify-duplicate-anchor-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Anchor's Penta and Roma are the most copied switch series in India. Learn the fit-and-finish, embossing and pricing checks that expose a fake.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify Duplicate Anchor Switches (Penta and Roma) 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To identify duplicate Anchor Penta and Roma switches, turn the switch over: shallow, blurry or misspelt embossing is decisive evidence of a fake. Genuine switches also feel solid, click cleanly and sit flush in the plate with even gaps. Check the series name and the box printing before you pay. 
 
 Penta and Roma are arguably the most recognised switch series in India, which makes them the most profitable to counterfeit. A fake switch is even more dangerous than a fake wire in one respect: you touch it every day. Substandard contacts arc, heat and pit; brittle plates crack; and the failure happens at your fingertips. Buyers rarely inspect a switch beyond its face, and counterfeiters rely on exactly that habit. Anchor by Panasonic, to be clear, is the victim here — the copies trade on quality the brand actually delivers. 
 

@@ -1,6 +1,6 @@
 Title: How Some Electricians and Contractors Overcharge on House Wiring
 URL: https://mountcable.com/blog/electrician-contractor-frauds-house-wiring
-Updated: 2026-08-03
+Updated: 2026-12-16
 Summary: The specific ways money leaks on a house electrical job — commission shops, over-ordering, tie-up brands, excess billing, mixed genuine and duplicate stock
 
 Buyer Protection 
@@ -8,6 +8,8 @@ Buyer Protection
 # How Some Electricians and Contractors Overcharge on House Wiring 
 
 By Mount Cable India · August 3, 2026 · 35 years serving Bengaluru 
+
+Some electricians and contractors overcharge on house wiring by steering you to a shop that pays them commission, over-ordering and keeping the leftover coils, or billing a premium grade and supplying another. Buying the wire and switchgear yourself, in your own name, removes almost all of it. Most tradespeople are honest. 
 
 **Most electricians and contractors in Bangalore are honest tradespeople doing skilled work for fair money. A minority are not, and the ways they take money out of a house wiring job are consistent enough to list. If you are building, the single decision that removes almost all of it is to buy the wire and switchgear yourself, in your own name, independently of whoever is installing it.** 
 

@@ -1,13 +1,13 @@
 Title: Finolex 300M FRLS — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/300m-frls
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex 300M FRLS in Bangalore from Mount Cable India, an authorized Finolex distributor. Flame-retardant low-smoke & halogen wire in a 300-metre coil.
 
 ★ 100% Original · In Stock 
 
 # Finolex 300M FRLS 
 
-Flame-retardant low-smoke & halogen wire in a 300-metre coil. 
+Finolex 300M FRLS is an FR-LSH (Flamegard) house wire in a 300-metre coil, with insulation that gives off low smoke and low halogen in a fire. Choose it to wire a whole home in the low-smoke grade economically. Mount Cable India delivers it free across Bangalore by the next day. 
 
 ## About Finolex 300M FRLS 
 

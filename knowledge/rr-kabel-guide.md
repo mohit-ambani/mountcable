@@ -1,6 +1,6 @@
 Title: RR Kabel Wires Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/rr-kabel-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: RR Kabel guide for Bangalore homes: Superex and Firex wire ranges, unilay conductor design, honest positioning, genuine-coil checks and local pricing.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # RR Kabel: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+RR Kabel is a premium Indian wire brand that suits safety-conscious home buyers. Superex FR is its mainstream house wire, and Firex LS0H is its low-smoke, zero-halogen range for flats, high-rises and basements. Prices sit alongside Finolex and Polycab. 
 
 RR Kabel is one of the fastest-growing names in Indian house wiring and has positioned itself squarely on safety and conductor technology. Among Bangalore electricians it has moved from "alternative brand" to first-choice specification in many projects, especially apartments. 
 

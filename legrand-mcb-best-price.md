@@ -1,11 +1,13 @@
 Title: Legrand MCB, RCCB and DB Best Price in Bangalore: 65% Off
 URL: https://mountcable.com/legrand-mcb-best-price
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Best pricing on Legrand DX3 MCBs, RCCBs, RCBOs, isolators and Ekinox distribution boards in Bangalore.
 
 Every DX3 pole and rating in stock · 65% off MRP · Check at delivery 
 
 # Best price on Legrand MCBs, RCCBs and distribution boards in Bangalore 
+
+Mount Cable India sells Legrand MCBs, RCCBs and distribution boards in Bangalore at 65% off MRP. A DX3 single pole MCB of 6 to 32 A is ₹173, a 40 A DP 30 mA RCCB is ₹2,226, and a 12-way Ekinox SPN board with metal door is ₹1,709. A full 3BHK board is about ₹6,000. 
 
 The best price on Legrand switchgear comes from sending the distribution board schedule as one list: incomer, RCCB, every outgoing MCB by rating and pole, and the Ekinox board itself. Mount Cable India stocks the complete DX3 and Ekinox ranges in Bangalore at 65% off MRP, one of the highest Legrand discounts in the city, quotes within 60 minutes, and lets you check every breaker at your site before you pay. 
 

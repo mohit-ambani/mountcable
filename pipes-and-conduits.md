@@ -1,13 +1,13 @@
 Title: Pipes & Conduits in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/pipes-and-conduits
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy pipes & conduits in Bangalore at distributor prices. PVC electrical conduits, casing-capping, pipes, bends and fittings from Precision Pipes, Finolex
 
 🧰 Distributor Price · Bangalore 
 
 # Pipes & Conduits in Bangalore 
 
-PVC electrical conduits, casing-capping, pipes, bends and fittings from Precision Pipes, Finolex and Polycab for clean, safe cable runs. 
+Get PVC electrical pipes and conduits delivered free to your Bangalore site by the next day, and pay when they arrive. Mount Cable India stocks conduits, casing-capping, bends, junction boxes and flexible conduits from Precision Pipes, Finolex and Polycab. WhatsApp your list for an itemised quote within 60 minutes. 
 
 In This Category
 

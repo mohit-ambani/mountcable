@@ -1,6 +1,6 @@
 Title: Genuine or Fake? Verifying Anchor by Panasonic Wire
 URL: https://mountcable.com/blog/how-to-identify-duplicate-anchor-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Anchor by Panasonic wire is copied because the name sells itself. These checks — markings, packaging, price and channel — keep the fakes out of your conduits.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Genuine or Fake? Verifying Anchor by Panasonic Wire 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Genuine Anchor by Panasonic wire has the Anchor name, size and ISI or standards marking printed cleanly along the insulation, with metre numbers that rise steadily and bright copper at the cut end. Fuzzy logos, spelling mistakes, crooked labels or a price far below other shops suggest a fake. 
 
 Anchor is one of those rare names that home owners themselves ask for, and that is precisely why counterfeiters print it. When a brand sells on trust built over generations — now backed by Panasonic — a fake label does most of the selling. The counterfeiter's other ally is the product itself: wire is bought by the coil, installed within days, and sealed inside walls where its real quality is invisible until something goes wrong. 
 

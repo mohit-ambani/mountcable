@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Greatwhite Switches
 URL: https://mountcable.com/blog/how-to-identify-duplicate-greatwhite-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: As Greatwhite's Fiana and Myrah ranges gain popularity, copies have followed. These checks keep counterfeit switches off your walls.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Tell Genuine Greatwhite Switches from Duplicates (Fiana and Myrah) 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To tell genuine Greatwhite switches from duplicates, fit one module into its Fiana or Myrah plate and turn it over. Genuine parts sit flush with even gaps and carry sharp embossing and clearly moulded ratings. Rough edges, forced fits, misspelt series names or a price far below other shops point to a copy. 
 
 Popularity has a tax, and counterfeiting is how it gets collected. Greatwhite's Fiana and Myrah ranges have grown fast on the strength of design and finish — and copies have appeared just as fast. The counterfeiter's bet is simple: a switch is chosen by its face, bought by the box, and screwed into a wall where nobody re-examines it. The brand loses its reputation one failed fake at a time, and the buyer lives with arcing contacts behind a pretty plate. 
 

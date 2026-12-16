@@ -1,6 +1,6 @@
 Title: Flexible and Submersible Pump Cable: Sizes and Prices
 URL: https://mountcable.com/blog/flexible-cable-submersible-pump-cable-guide
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Choosing multi-core flexible cable and submersible pump cable — 2, 3 and 4 core, flat versus round, how to size for pump horsepower and depth, and approximate
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # Flexible Cable and Submersible Pump Cable: Sizes, Types and Prices 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+A single-phase submersible pump uses 3 core flat cable, sized by motor current and borewell depth. A 0.5 to 1 HP pump needs about 1.5 sq mm up to 150 ft, 2.5 sq mm to 300 ft and 4.0 sq mm to 500 ft. Confirm the size against the pump manufacturer's chart. 
 
 House wire covers the walls; flexible and submersible cable covers everything else — appliances, pumps, motors and outdoor runs. It is a smaller line on the bill and a common place to get the sizing wrong. 
 

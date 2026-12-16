@@ -1,11 +1,13 @@
 Title: Which Wire Brand Is Best in India? Our Answer: Finolex (2026)
 URL: https://mountcable.com/best-wire-brand-in-india
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which electrical wire brand is best for house wiring in India? Our recommendation is Finolex, and why: IS 694 copper, FR-LSH and halogen-free grades, a two-QR
 
 Recommendation · Finolex for wires 
 
 # Which wire brand is best in India? 
+
+Finolex is our pick as the best wire brand for most Indian homes. It is IS 694 copper wire in FR, low-smoke and halogen-free grades, and every carton has two QR codes you can scan at your site before paying. We are a Finolex distributor, with 35 years of supplying Bangalore homes. 
 
 Wire goes inside the walls and is never seen again. You cannot replace it without breaking plaster, so the brand you choose has to be right the first time. After 35 years of wiring Bangalore homes, our answer is Finolex. 
 

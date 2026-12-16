@@ -1,11 +1,13 @@
 Title: Safest Electrical Brand for Home: Finolex and Legrand
 URL: https://mountcable.com/safest-electrical-brand
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which electrical brand is safest for a home? What actually makes wiring safe, and why we recommend Finolex FR-LSH wire with Legrand switches, shuttered sockets
 
 Safety · Finolex wire + Legrand protection 
 
 # Which is the safest electrical brand for your home? 
+
+For a safe home, we recommend Finolex Flamegard FR-LSH or Finoultra wire with Legrand protection: DX3 MCBs sized to the wire, a 30 mA RCCB on the incomer, and shuttered sockets. Buying genuine matters most, because a counterfeit of any brand is the least safe product in the house. 
 
 Electrical safety is not one product. It is the wire that does not spread fire or smoke, the breaker that trips before the wire overheats, the RCCB that trips before a shock hurts someone, and the socket that keeps little fingers out. Here is how we build a safe house, and the brands we use. 
 

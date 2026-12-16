@@ -1,13 +1,13 @@
 Title: Finolex 90M FRLS — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/90m-frls
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex 90M FRLS in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ★ 100% Original · In Stock 
 
 # Finolex 90M FRLS 
 
-Flame-retardant, low-smoke & halogen house wire — safer for living spaces. 
+Finolex 90M FRLS (Flamegard) is an FR-LSH house wire in a 90-metre coil that resists flame and gives off low smoke and reduced halogen gases in a fire. It is recommended for bedrooms, children's rooms and enclosed spaces, and comes in 0.75 to 6.0 sq mm. 
 
 ## About Finolex 90M FRLS 
 

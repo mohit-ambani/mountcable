@@ -1,11 +1,13 @@
 Title: GreatWhite Switch Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/greatwhite-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate GreatWhite Fiana and Bliss switch prices in Bangalore: switches, sockets, regulators, plates and USB modules.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # GreatWhite Switch Price List — Bangalore (2026) 
+
+GreatWhite switch prices in Bangalore in 2026 are roughly ₹55 to ₹80 for a Fiana 6A one-way switch and ₹35 to ₹52 for the value Bliss range. A Fiana 6/16A universal socket is about ₹180 to ₹240. Rates move with MRP revisions, so WhatsApp 88676 76700 for an exact quote. 
 
 These are approximate, MRP-linked price ranges for GreatWhite switches and sockets in Bangalore for 2026. GreatWhite has grown fast in South India on the strength of its Fiana design range, and like every brand its billing rates shift with MRP revisions and market schemes. Mount Cable stocks GreatWhite at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

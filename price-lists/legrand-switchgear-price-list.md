@@ -1,11 +1,13 @@
 Title: Legrand Switchgear Price List 2026: RCCB, RCBO, DB
 URL: https://mountcable.com/price-lists/legrand-switchgear-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand switchgear price list 2026 with MRP for DX3 RCCBs (AC, Type S, HPI), RCBOs, isolators, Ekinox SPN, ETPN, vertical TPN, Flexy and Mivan distribution
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand switchgear price list 2026: RCCB, RCBO and distribution boards 
+
+A Legrand DX3 double-pole 30 mA RCCB costs ₹1,917 in 25A, ₹2,226 in 40A and ₹2,736 in 63A at Mount Cable India in Bangalore. A double-pole 30 mA RCBO, 6 to 32A, is ₹2,441. Ekinox distribution boards and DX3 isolators are stocked alongside. 
 
 Legrand's protection and distribution range with MRP from the Corp MPL 2026: earth-leakage devices, combined RCBOs, isolators, and the Ekinox boards they go into. Mount Cable India stocks the DX3 and Ekinox ranges in Bangalore and sells below MRP. 
 

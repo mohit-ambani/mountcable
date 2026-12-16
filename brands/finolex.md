@@ -1,6 +1,6 @@
 Title: Finolex Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/finolex
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Finolex dealer & distributor in Bengaluru. Our flagship — 100% original Finolex wires & cables, every range always in stock.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ Finolex
 
 # Finolex dealer & distributor in Bengaluru 
 
-Our flagship — 100% original Finolex wires & cables, every range always in stock. 
+Mount Cable India is a Finolex dealer and distributor in Bengaluru that sells only 100% original Finolex wires, with every range always in stock. Order 90M, 180M or 300M coils, FRLS, Ultra, co-axial or LAN cable, get free delivery to your site by the next day, and pay there. 
 
 ## About our Finolex range 
 

@@ -1,11 +1,13 @@
 Title: Anchor Panasonic Price List 2026: Roma, Penta Switches MRP
 URL: https://mountcable.com/price-lists/anchor-panasonic-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Anchor by Panasonic price list 2026 (April 2026 pricelist): Roma Urban, Roma Classic, Penta Modular and Penta piano switch MRP, cover plates, sockets, fan
 
 Panasonic pricelist April 2026 · MRP per piece 
 
 # Anchor Panasonic price list 2026 
+
+In the Anchor by Panasonic price list dated April 2026, a Roma Urban 10AX one-way switch has an MRP of ₹160, a two-way switch ₹243 and a 6A socket with shutter ₹248. Mount Cable India is an authorised Anchor dealer and sells below MRP, so send your list for the actual rate. 
 
 The Anchor by Panasonic price list for 2026, from the Panasonic Power for Every Home pricelist dated April 2026, shown as MRP per piece. It covers the switch ranges most Bangalore homes ask for, Roma Urban, Roma Classic, Penta Modular and the Penta piano range, along with plates and a summary of the UNO switchgear. Mount Cable India is an authorised Anchor dealer and sells below MRP. 
 

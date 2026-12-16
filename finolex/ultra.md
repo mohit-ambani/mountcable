@@ -1,11 +1,13 @@
 Title: Finolex Ultra — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/ultra
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex Ultra in Bangalore from Mount Cable India, an authorized Finolex distributor. E-Beam, low-smoke zero-halogen premium wire — the safest Finolex house
 
 ★ 100% Original · In Stock 
 
 # Finolex Ultra 
+
+Finolex Ultra is Finolex's flagship house wire, with electron-beam (E-Beam) irradiated LSZH insulation for better heat resistance and very low smoke in a fire. Choose it for high-end homes where fire safety comes first. It comes in 0.75 to 6.0 sq mm, in 90 and 180 metre coils. 
 
 E-Beam, low-smoke zero-halogen premium wire — the safest Finolex house wire. 
 

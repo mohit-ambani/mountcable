@@ -1,6 +1,6 @@
 Title: How Much Wire Is Required for a 2BHK or 3BHK House?
 URL: https://mountcable.com/blog/how-much-wire-required-2bhk-3bhk-house
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: A practical method to calculate house wire quantity — how many 90m coils of 1.0, 1.5, 2.5, 4.0 and 6.0 sq mm you need, why contractors over-order, and how
 
 Buying Guide 
@@ -8,6 +8,8 @@ Buying Guide
 # How Much Wire Is Required for a 2BHK or 3BHK House? 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+A 2BHK with about 70 points needs roughly 4 to 6 coils of 1.5 sq mm wire and 3 to 5 of 2.5 sq mm. A 3BHK with about 110 points needs 7 to 10 and 5 to 8. These are 90 m coils; the 1.0, 4.0, 6.0 sq mm and earth wires are extra. 
 
 Wire is the second-largest line on a house electrical bill and the easiest one to over-order. Contractors quote coils generously because leftover wire belongs to them, not to you. Here is how to work out the real number. 
 

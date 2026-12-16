@@ -1,13 +1,13 @@
 Title: Finolex LAN and Internet Cables: Buy in Bangalore
 URL: https://mountcable.com/finolex/internet-lan-cables
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex Internet / LAN Cables in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ★ 100% Original · In Stock 
 
 # Finolex Internet / LAN Cables 
 
-Cat5e & Cat6 LAN cables for fast, stable home and office networks. 
+Finolex LAN cables, in Cat5e and Cat6, give your home or office a fast, stable wired network for routers, smart devices and work from home. You can buy UTP and outdoor or armoured types by the box or reel from Mount Cable India, with free next-day delivery across Bangalore. 
 
 ## About Finolex Internet / LAN Cables 
 

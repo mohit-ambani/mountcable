@@ -1,11 +1,13 @@
 Title: Finolex Wire Price List in Bangalore (2026) | Distributor Rate
 URL: https://mountcable.com/finolex-wire-price-list-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for the Finolex wire price list in Bangalore? Get today's genuine distributor rate for every Finolex range (90M, 180M, 300M, FRLS, Ultra) and gauge
 
 💰 Live Distributor Pricing · Updated Daily 
 
 # Finolex wire price list in Bangalore — get today's distributor rate 
+
+You can get today's Finolex wire price list in Bangalore by sending your sizes and quantities on WhatsApp to +91 88676 76700. Mount Cable India replies within minutes with the current distributor rate for 0.75 to 6.0 sq mm. Rates move with the copper market, so check them on the day you order. 
 
 Want the latest Finolex wire price list in Bangalore? Because wire prices move with the copper market, we don't publish fixed figures that go stale — instead we send you today's genuine distributor rate within minutes. Message us your sizes and we'll share the current Finolex price list right away. 
 

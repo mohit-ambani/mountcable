@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Davanagere, Karnataka
 URL: https://mountcable.com/karnataka/davanagere
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Davanagere, Davanagere district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Davanagere · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Davanagere, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Davanagere by road from its Bengaluru godown, roughly 265 km away. The city is on a well-served transport corridor, so part-load freight is economical, and the quote shows it separately. We have no showroom in Davanagere. 
 
 Davanagere sits on the main Bengaluru–Hubballi corridor, which makes it one of the easier north-Karnataka runs for a part-load consignment. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Davanagere against transport from its Chickpete godown. 
 

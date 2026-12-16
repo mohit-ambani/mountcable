@@ -1,6 +1,6 @@
 Title: Schneider Electric Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/schneider
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Schneider Electric dealer & distributor in Bengaluru. World-class switches, switchgear and circuit protection.
 
 ★ Authorized Dealer & Distributor 
@@ -8,6 +8,8 @@ Summary: Authorized Schneider Electric dealer & distributor in Bengaluru. World-
 Schneider Electric 
 
 # Schneider Electric dealer & distributor in Bengaluru 
+
+Mount Cable India is a Schneider Electric dealer and distributor in Bengaluru, with free next-day delivery to your site. You can buy genuine Livia and Zencelo modular switches, MCBs, RCCBs, distribution boards, industrial switchgear and home automation. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 World-class switches, switchgear and circuit protection. 
 

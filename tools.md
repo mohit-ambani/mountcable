@@ -1,6 +1,6 @@
 Title: Free Electrical Calculators — Wire Size, Load, Cost
 URL: https://mountcable.com/tools
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Free calculators for Indian house wiring: wire size, wire quantity, house wiring cost, voltage drop, MCB rating, electrical load and a material list builder.
 
 Free Tools 
@@ -12,6 +12,8 @@ Seven free calculators built from the questions we are actually asked at the cou
 [Calculator 
 
 ### Wire Size Calculator 
+
+These seven free electrical calculators work out wire size in sq mm, the number of 90 m coils, house wiring cost, voltage drop, MCB rating, connected load and your full material list. Enter your own loads, point counts and run lengths. There is no sign-up, and every result is a planning estimate. 
 
 Find the correct sq mm for any circuit from its load and run length. Open calculator →](https://mountcable.com/tools/wire-size-calculator)[Calculator 
 

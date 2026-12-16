@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate RR Kabel Wire: 7 Checks Before You Pay
 URL: https://mountcable.com/blog/how-to-identify-duplicate-rr-kabel-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: RR Kabel is one of the most copied wire brands in India. These seven practical checks help you spot a fake coil before it disappears inside your walls.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify Duplicate RR Kabel Wire: 7 Checks Before You Pay 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To identify duplicate RR Kabel wire, look for faded or uneven printing, metre markings that repeat or skip, blurry labels, dull copper, a light coil or loose winding. Use the brand's QR code or hologram where provided. A price far below two or three other shops is also a warning sign. 
 
 RR Kabel has spent decades building a reputation for flame-retardant, long-life house wire, and that reputation is exactly what counterfeiters trade on. Wire is the perfect product to fake: once it goes inside a conduit and behind plaster, nobody ever sees it again, and very few buyers can judge copper quality by eye. A duplicate coil looks almost identical on the shelf but may carry thinner copper, recycled metal or substandard insulation that fails years later, hidden inside your walls. 
 

@@ -1,6 +1,6 @@
 Title: Unsure of the Shop? Buy Finolex 90-Metre Boxes — Here's Why
 URL: https://mountcable.com/blog/why-buy-finolex-90m-coils
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Sealed Finolex 90M cartons carry a QR code and printed batch details that are very hard to duplicate.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Unsure of the Shop? Buy Finolex 90-Metre Boxes — Here's Why 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+If you are unsure of a shop, buy Finolex in sealed 90-metre boxes, because you can verify them yourself. Each box has a QR code to scan, a factory seal, a printed batch number and metre markings on the wire. Loose or cut wire gives you none of these checks. 
 
 Here's a simple rule seasoned buyers follow: **when you're not 100% sure about a shop, buy Finolex in sealed 90-metre boxes.** It sounds almost too simple, but it closes off most of the ways duplicate wire gets sold. 
 

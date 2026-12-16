@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealers in Karnataka | Mount Cable India
 URL: https://mountcable.com/finolex-dealers-karnataka
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Mount Cable India is one of the largest dealers and distributors of Finolex cables, supplying 100% original Finolex wires across Karnataka from two Bengaluru
 
 Finolex Dealer & Distributor · Serving All of Karnataka 
 
 # Dealers of Finolex wires in Karnataka 
+
+Mount Cable India is one of the largest Finolex wire dealers and distributors, supplying original Finolex wire across Karnataka from two Bengaluru showrooms, in Chickpete and Jayanagar. Every range it lists is physically in stock, and you can scan any coil, or the entire stock, before you buy. 
 
 Mount Cable India has sold Finolex wire in Bengaluru for 35 years and is one of the largest dealers and distributors of Finolex cables in the country. This page explains what we hold, what we supply across Karnataka, and the one check that separates a real Finolex dealer from a firm that merely says it is one. 
 

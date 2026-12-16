@@ -1,6 +1,6 @@
 Title: House Wire Quantity Calculator — How Many Coils Do You Need
 URL: https://mountcable.com/tools/wire-quantity-calculator
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Calculate how many 90m coils of 1.0, 1.5, 2.5, 4.0 and 6.0 sq mm wire your house needs, from point counts. Free calculator from Mount Cable India, Bangalore.
 
 Free Calculator 
@@ -8,6 +8,8 @@ Free Calculator
 # Wire Quantity Calculator 
 
 Mount Cable India · Bengaluru · 35 years in electrical distribution 
+
+A 2BHK house usually needs 12 to 20 coils of 90 m wire across all sizes for about 70 points, including earth wire. Enter your point counts, average run length, meter to DB distance and wastage allowance, and the calculator gives the number of coils for your house. 
 
 Contractors quote coils generously because leftover wire stays with them. Enter your actual point counts and this gives you an independent estimate, including the earth wire that is so often under-ordered. 
 

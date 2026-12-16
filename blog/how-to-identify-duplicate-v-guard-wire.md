@@ -1,6 +1,6 @@
 Title: Is That V-Guard Wire Genuine? A Buyer's Checklist
 URL: https://mountcable.com/blog/how-to-identify-duplicate-v-guard-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: A practical checklist for verifying V-Guard house wire — from the printing on the insulation to the one price signal counterfeiters can never hide.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Is That V-Guard Wire Genuine? A Buyer's Checklist 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Genuine V-Guard wire has the brand name, size and ISI or standards mark printed sharply at regular intervals, metre numbers that climb steadily, and bright, uniform copper at the cut end. Check these at the counter, along with any hologram or QR code on the pack, before you pay. 
 
 Would you notice if the V-Guard coil handed across the counter was a fake? Most buyers would not, and counterfeiters know it. V-Guard has earned deep trust in South Indian households, which makes its name valuable to copy — and because wire vanishes into walls the day it is installed, a duplicate can hide for years before it fails. Substandard copper runs hot, insulation degrades, and by then the seller is untraceable. 
 

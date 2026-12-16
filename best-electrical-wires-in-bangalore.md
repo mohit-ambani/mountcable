@@ -1,11 +1,13 @@
 Title: Best Electrical Wires in Bangalore for House Wiring (2026)
 URL: https://mountcable.com/best-electrical-wires-in-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which electrical wire is best for a house in Bangalore: the brand, the grade (FR vs FR-LSH), the sizes, and how to make sure the coil is genuine.
 
 Advice From a 35-Year Bangalore Distributor 
 
 # Best electrical wires in Bangalore for house wiring 
+
+The best electrical wire for a Bangalore home, in our view as a Finolex distributor, is Finolex FR-LSH copper wire: 1.5 sq mm for lights, 2.5 sq mm for sockets and 4 sq mm for ACs and geysers. Polycab, KEI, RR Kabel and Havells are also sound choices if the coil is genuine. 
 
 The best wire for a Bangalore home is a reputed ISI-marked copper wire, in a flame-retardant low-smoke grade, in the right size, and above all a genuine coil. 
 

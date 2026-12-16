@@ -1,11 +1,13 @@
 Title: LED Light Price List Bangalore (2026) — Bulbs to Flood Lights
 URL: https://mountcable.com/price-lists/led-lighting-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Bangalore prices for LED bulbs, battens, panel lights, downlighters, flood and street lights across major brands.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # LED Lighting Price List — Bangalore (2026) 
+
+A 9W LED bulb costs roughly ₹90 to ₹150 in Bangalore in 2026, a 20W 4ft batten ₹250 to ₹400 and a 12W recessed panel ₹350 to ₹550. A 50W flood light is about ₹900 to ₹1,500. Prices vary by brand, so WhatsApp 88676 76700 for an exact quote. 
 
 This page lists approximate, MRP-linked price ranges for LED lighting in Bangalore for 2026, across brands such as Philips, Wipro, Crompton, Syska and Halonix. LED prices vary by brand tier and scheme cycles and move with the market. Mount Cable stocks lighting at Jayanagar and Chickpete. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 

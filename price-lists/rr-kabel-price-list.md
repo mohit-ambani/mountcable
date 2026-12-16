@@ -1,11 +1,13 @@
 Title: RR Kabel Wire Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/rr-kabel-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate RR Kabel wire prices in Bangalore: Superex FR and Unilay FRLS 90m coils, 1.0 to 6.0 sq mm.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # RR Kabel Wire Price List — Bangalore (2026) 
+
+RR Kabel Superex FR wire in Bangalore costs approximately ₹2,050 to ₹2,350 for a 90 m coil of 1.5 sq mm and ₹3,300 to ₹3,800 for 2.5 sq mm in 2026. Rates move with the copper market. WhatsApp your list to 88676 76700 for today's exact price within 60 minutes. 
 
 Here are approximate, MRP-linked price ranges for RR Kabel wires in Bangalore for 2026. RR Kabel positions itself at the premium end and its rates move with the copper market like every wire brand. Mount Cable stocks RR Kabel at Jayanagar and Chickpete. For today's exact price, WhatsApp your list to 88676 76700 and we quote within 60 minutes. 
 

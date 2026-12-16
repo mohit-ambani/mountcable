@@ -1,6 +1,6 @@
 Title: Spotting Duplicate GM Modular Switches: What to Look For
 URL: https://mountcable.com/blog/how-to-identify-duplicate-gm-switches
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: GM Modular's designer plates are widely imitated. These checks on finish, embossing, packaging and price help you avoid paying genuine rates for fakes.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # Spotting Duplicate GM Modular Switches: What to Look For 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Blurry or shallow brand embossing on the back is the most reliable sign of a duplicate GM Modular switch. Also look for warped plates, rattling modules, a spongy or scratchy click, and misspelt series names. A quote far cheaper than two or three other shops is a further warning. 
 
 GM Modular built its name on design — plates and finishes that home owners choose the way they choose tiles. Counterfeiters love design-led brands because a fake only has to look right in the showroom for thirty seconds; it does not have to survive ten years of daily switching. The internals are where duplicates cut cost: weaker contacts, thinner silver plating, brittle polymers. None of that is visible at purchase, which is why you need a method rather than an eye. 
 

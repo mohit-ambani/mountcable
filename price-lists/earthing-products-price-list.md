@@ -1,11 +1,13 @@
 Title: Earthing Products Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/earthing-products-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate Bangalore prices for earthing electrodes, GI and copper strips, chemical compound, earth pit covers and lightning arresters.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # Earthing Products Price List — Bangalore (2026) 
+
+A copper-bonded earthing electrode, 17.2mm x 2m, costs roughly ₹1,800 to ₹2,600 in Bangalore in 2026, and a GI pipe-in-pipe electrode, 48mm x 2m, about ₹1,400 to ₹2,000. A 25kg bag of chemical earthing compound is ₹450 to ₹700. Rates move with copper, zinc and steel prices. 
 
 These are approximate, MRP-linked price ranges for earthing materials in Bangalore for 2026. Earthing products track copper, zinc and steel prices, so rates move with the metal market. Mount Cable supplies complete earthing kits for homes, borewells and commercial buildings from Jayanagar and Chickpete. WhatsApp your requirement to 88676 76700 for an exact quote within 60 minutes. 
 

@@ -1,11 +1,13 @@
 Title: Legrand Switches Price List 2026: Myrius, Britzy, Lyncus
 URL: https://mountcable.com/price-lists/legrand-switches-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand modular switch price list 2026 with MRP for Britzy, Allzy, Lyncus and Myrius switches, sockets, fan regulators, data sockets, cover plates and flush
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand switches price list 2026: Myrius, Britzy, Lyncus and Allzy 
+
+A Legrand 6A one-way switch costs ₹20 in Britzy or Allzy, ₹35 in Lyncus classic white and ₹63 in Myrius regular white at Mount Cable India. Mechanisms and plates are priced separately, so add up the modules and the plate to get the price of a switchboard. 
 
 MRP for the four Legrand modular switch ranges most homes in Bangalore choose between, from the Corp MPL 2026: Britzy and Allzy at the entry level, Lyncus in the middle, Myrius at the top. Mechanisms and plates are priced separately in every Legrand range, so a switchboard price is the sum of its modules plus the plate. 
 

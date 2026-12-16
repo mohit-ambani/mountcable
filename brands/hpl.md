@@ -1,6 +1,6 @@
 Title: HPL Dealer & Distributor in Bengaluru | Mount Cable India
 URL: https://mountcable.com/brands/hpl
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized HPL dealer & distributor in Bengaluru. Switchgear, MCBs, wires, lighting and energy meters.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ HPL
 
 # HPL dealer & distributor in Bengaluru 
 
-Switchgear, MCBs, wires, lighting and energy meters. 
+Mount Cable India is an HPL dealer and distributor in Bengaluru, with free next-day delivery to your site. You can buy genuine HPL MCBs, RCCBs, isolators, distribution boards, wires, LED lighting and energy meters for homes and industry. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 ## About our HPL range 
 

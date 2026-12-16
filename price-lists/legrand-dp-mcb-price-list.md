@@ -1,13 +1,13 @@
 Title: Legrand DP MCB Price List 2026: DX3 2 Pole, 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-dp-mcb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand DX3 double pole (DP) MCB prices from 0.5 to 125 A in C and D curve, from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand DP (2 pole) MCB price list 2026 
 
-A double pole MCB switches both live and neutral, which is why it is used as the main switch of a single-phase home and for AC and geyser circuits. Every Legrand DX3 DP MCB below shows MRP and Mount Cable India's price at 65% off. 
+A Legrand DX3 double pole (DP) MCB, C curve, costs ₹593 in 6 to 32A and ₹932 in 40 to 63A at Mount Cable India. It switches both live and neutral, so use it as the main switch of a single-phase home and for AC and geyser circuits. 
 
 ## Legrand DX3 DP MCB
 

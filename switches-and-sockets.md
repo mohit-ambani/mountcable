@@ -1,13 +1,13 @@
 Title: Switches & Sockets in Bangalore | Buy at Distributor Price
 URL: https://mountcable.com/switches-and-sockets
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy switches & sockets in Bangalore at distributor prices. Modular switches, plates, sockets and wiring accessories from Anchor by Panasonic, Schneider
 
 🔌 Distributor Price · Bangalore 
 
 # Switches & Sockets in Bangalore 
 
-Modular switches, plates, sockets and wiring accessories from Anchor by Panasonic, Schneider, Legrand, Greatwhite, HPL & more. 
+Get original switches and sockets delivered free to your Bangalore site by the next day, and pay when they arrive. Mount Cable India stocks modular switches, plates, sockets and fan regulators from Anchor by Panasonic, Schneider, Legrand, Greatwhite and HPL. WhatsApp your list for an itemised quote. 
 
 In This Category
 

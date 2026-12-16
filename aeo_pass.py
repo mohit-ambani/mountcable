@@ -27,6 +27,9 @@ except ImportError:
     NO_LINE = ()
 
 ROOT = os.path.normpath(os.path.join(HERE, ROOT_REL))
+OVR = os.path.join(HERE, 'aeo_overrides.json')     # written by the 21-day refresh
+if os.path.exists(OVR):
+    TITLES = {**TITLES, **{k[:-5]: v['title'] for k, v in json.load(open(OVR, encoding='utf-8')).items() if v.get('title')}}
 STATE = os.path.join(HERE, 'aeo_dates.json')
 A, Z = '<!--AEOLINE-->', '<!--/AEOLINE-->'
 ALT = re.compile(r'<link rel="alternate" type="text/markdown"[^>]*>\n?')

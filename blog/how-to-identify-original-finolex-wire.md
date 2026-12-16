@@ -1,6 +1,6 @@
 Title: How to Check Finolex Wire Is Original or Duplicate
 URL: https://mountcable.com/blog/how-to-identify-original-finolex-wire
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: How to check a Finolex wire is original: scan the two QR codes on the carton, read the markings on the insulation, check the seal and the price.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify 100% Original Finolex Wire (and Avoid Fakes) 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+To check that Finolex wire is original, scan the QR code on the box and confirm it opens Finolex's official page with details matching the carton. Then look for clean printing, an intact seal, and sharp, evenly spaced brand, size and metre markings on the wire. Buying from an authorised distributor is the best safeguard. 
 
 Wire is hidden inside your walls for decades — so buying genuine, quality wire is one of the most important safety decisions in your home. Counterfeit and sub-standard wire uses less or impure copper and weaker insulation, which can overheat. Here's how to protect yourself. 
 

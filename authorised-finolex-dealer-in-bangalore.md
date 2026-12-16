@@ -1,11 +1,13 @@
 Title: Authorised Finolex Dealer in Bangalore | Mount Cable India
 URL: https://mountcable.com/authorised-finolex-dealer-in-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Mount Cable India is an authorised Finolex distributor in Bangalore: 35+ years, showrooms in Chickpete and Jayanagar, every Finolex range, free next-day
 
 Authorised Finolex Distributor · Bengaluru 
 
 # Authorised Finolex dealer and distributor in Bangalore 
+
+Mount Cable India is an authorised Finolex dealer and distributor in Bangalore, in business for over 35 years, with showrooms in Chickpete and Jayanagar. You get every Finolex range from stock, a GST invoice, free delivery by the next day, and a WhatsApp quote within 60 minutes. The authorisation is shown on request. 
 
 One of India's largest Finolex distributors, in Bengaluru for over 35 years, selling to home builders, electricians and contractors. 
 

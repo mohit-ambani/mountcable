@@ -1,11 +1,13 @@
 Title: Which Legrand MCB for Each Circuit in a House?
 URL: https://mountcable.com/legrand-mcb-for-house
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Which Legrand DX3 MCB to use for lights, sockets, geyser, AC, pump and the main incomer, with the matching Finolex wire size, the RCCB, and MRP and net prices
 
 Legrand DX3 · matched to Finolex wire sizes 
 
 # Which Legrand MCB for each circuit in a house 
+
+Use Legrand DX3 C curve MCBs: 6 or 10 A for lights on 1.5 sq mm wire, 16 A for sockets on 2.5 sq mm, 20 or 25 A double pole for geysers and 1.5-ton ACs on 4.0 sq mm, and 32 A for 2-ton ACs on 6.0 sq mm. Pumps need a D curve. 
 
 An MCB is chosen from the wire it protects. Get that pairing right and every circuit in the house is protected; get it wrong and the MCB either trips all day or never trips at all. 
 

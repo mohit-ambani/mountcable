@@ -1,13 +1,13 @@
 Title: Finolex Co-Axial Cables — Buy in Bangalore at Distributor Price
 URL: https://mountcable.com/finolex/co-axial-cables
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy Finolex Co-Axial Cables in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ★ 100% Original · In Stock 
 
 # Finolex Co-Axial Cables 
 
-RG-series co-axial cables for crisp TV, dish and CCTV signals. 
+Finolex co-axial cables carry cable TV, DTH dish and CCTV signals with low loss and minimal interference. You can buy RG-6, RG-11 and RG-59 in multiple lengths from Mount Cable India, with free next-day delivery across Bangalore and payment at your site. 
 
 ## About Finolex Co-Axial Cables 
 

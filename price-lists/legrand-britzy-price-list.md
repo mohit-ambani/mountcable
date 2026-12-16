@@ -1,13 +1,13 @@
 Title: Legrand Britzy Price List 2026: Switches at 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-britzy-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand Britzy switch, socket, regulator and cover plate prices from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP beside every line.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand Britzy price list 2026 
 
-Britzy is Legrand's value range: genuine Legrand mechanisms, a 10-year manufacturing-defect replacement on switches and power sockets, and the lowest price in the Legrand family. Every line shows the Legrand MRP and Mount Cable India's price at 65% off. 
+Legrand Britzy in white costs ₹20 for a 6A one-way switch, ₹66 for a 16A switch and ₹103 for a 6/16A socket at Mount Cable India. A 4 module plate is ₹66. Britzy is Legrand's value range, with a 10-year manufacturing-defect replacement on switches and power sockets. 
 
 ## Legrand Britzy white mechanisms
 

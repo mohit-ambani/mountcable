@@ -1,6 +1,6 @@
 Title: House Wiring Wire-Size Guide: Which Finolex Gauge for Each Room
 URL: https://mountcable.com/blog/house-wiring-wire-size-guide
-Updated: 2026-06-02
+Updated: 2026-12-16
 Summary: 0.75, 1.0, 1.5, 2.5, 4.0 or 6.0 sq mm? A simple room-by-room guide to choosing the right wire size for your new home.
 
 Guide 
@@ -8,6 +8,8 @@ Guide
 # House Wiring Wire-Size Guide: Which Finolex Gauge for Each Room 
 
 By Mount Cable India · June 2, 2026 · 35 years serving Bengaluru 
+
+For house wiring, use up to 1.0 sq mm wire for lights, 1.0 to 1.5 sq mm for fans, 2.5 sq mm for power sockets and kitchen points, 4.0 sq mm for ACs and geysers, and 6.0 sq mm for sub-mains and longer runs. Ask your electrician about the main incoming line. 
 
 One of the first questions every home builder faces is: which wire size do I need? Indian house wires are sold by cross-sectional area in square millimetres (sq mm), and using the right gauge keeps your home safe and your bills low. Here's a simple, practical guide. 
 

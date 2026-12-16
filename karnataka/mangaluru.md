@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Mangaluru, Karnataka
 URL: https://mountcable.com/karnataka/mangaluru
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Mangaluru (Mangalore), Dakshina Kannada district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors
 
 Finolex Supply to Mangaluru / Mangalore · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Mangaluru (Mangalore), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Mangaluru by road from its Bengaluru godown, roughly 350 km away, with freight itemised on the quote. FR, FR-LSH (Flamegard) and Finolex Ultra are all in stock for humid coastal homes. We have no showroom in Mangaluru. 
 
 The coastal climate makes insulation quality a practical concern in Mangaluru rather than a theoretical one, because humidity and salt air are unforgiving on poor PVC. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Mangaluru against transport from its Chickpete godown. 
 

@@ -1,6 +1,6 @@
 Title: How Duplicate Wire Reaches Your Home: The Electrician Nexus
 URL: https://mountcable.com/blog/electrician-retailer-nexus-duplicate-wires
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: In many cities, a quiet commission arrangement between some electricians and shops is how duplicate wire ends up inside honest customers' walls.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # The Electrician–Retailer Nexus: How Duplicate Wire Reaches Your Home 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Duplicate wire often reaches a home when an electrician steers the family to one shop, the shop bills a premium brand but supplies a copy, and part of the margin goes back as commission. To prevent it, scan the carton's QR code yourself and compare prices with two or three sellers. Most electricians are honest. 
 
 Most homeowners never buy their own wire. They hand the job to an electrician, the electrician "arranges the material", and the family trusts that what went into the walls is what they paid for. That trust is exactly what a small but real nexus between some electricians and some retailers exploits. 
 

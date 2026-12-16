@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Udupi, Karnataka
 URL: https://mountcable.com/karnataka/udupi
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Udupi, Udupi district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Udupi · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Udupi, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Udupi and Manipal by road from its Bengaluru godown, roughly 400 km away, for own homes and rental buildings. Freight is itemised on the quote, and you can scan any coil before you buy. We have no showroom in Udupi. 
 
 Udupi and Manipal have a steady stream of residential and rented-accommodation building, which produces a lot of repeat wiring work. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Udupi against transport from its Chickpete godown. 
 

@@ -1,11 +1,13 @@
 Title: Finolex in Bangalore: Dealer, Prices, Original Check, Delivery
 URL: https://mountcable.com/finolex-bangalore
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Everything about buying Finolex wires in Bangalore in one place: authorised distributor, showroom addresses, current prices per coil, how to check a coil
 
 Authorised Finolex Distributor · Bengaluru · Since 1991 
 
 # Finolex wires in Bangalore: dealer, prices, original check and delivery 
+
+You can buy Finolex wires in Bangalore from Mount Cable India, an authorised Finolex distributor trading since 1991, with showrooms in Chickpete and Jayanagar. Every range is in stock and prices are published per coil. Delivery is free by the next day, you can check each coil by QR, and you pay after delivery. 
 
 One page for every Finolex question in Bangalore: who sells it, where, at what price, how to know it is original, and how fast it reaches your site. 
 

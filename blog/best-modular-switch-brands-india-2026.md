@@ -1,6 +1,6 @@
 Title: Best Modular Switch Brands in India (2026)
 URL: https://mountcable.com/blog/best-modular-switch-brands-india-2026
-Updated: 2026-07-22
+Updated: 2026-12-16
 Summary: Anchor, Legrand, Schneider Electric and Greatwhite each sit at a different point on the price-and-positioning spectrum.
 
 Comparison 
@@ -8,6 +8,8 @@ Comparison
 # Best Modular Switch Brands in India (2026): Anchor vs Legrand vs Schneider vs Greatwhite 
 
 By Mount Cable India · July 22, 2026 · 35 years serving Bengaluru 
+
+Choose Anchor for a familiar switch brand that covers every budget, Legrand for a premium finish in living areas, Schneider Electric for a premium, engineering-led range, and Greatwhite for modern design at a competitive price. You can mix them, with a premium range only in the rooms guests see. 
 
 Modular switches and wiring devices are one of the few electrical decisions homeowners actually see and touch every day, so the brand choice matters as much for look and feel as it does for underlying build quality. Anchor, Legrand, Schneider Electric and Greatwhite are four of the most established names in the Indian market, and each occupies a distinct position worth understanding before you commit a whole home to one brand. 
 

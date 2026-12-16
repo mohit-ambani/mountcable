@@ -1,6 +1,6 @@
 Title: Cat6 LAN Cable Guide for Home Networking
 URL: https://mountcable.com/blog/cat6-lan-cable-home-networking-guide
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to wire a house for internet — Cat6 versus Cat6a, how many drops you need, where the router goes, coaxial and CCTV cabling, and approximate Bangalore price
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # Home Networking Cable Guide: Cat6, Coaxial and What to Lay Before Plastering 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Cat6 is the right LAN cable for homes: it carries 1 Gbps to 100 m and 10 Gbps to about 55 m, at roughly ₹6,000 to ₹12,000 for a 305 m box. Choose solid pure copper and lay it before plastering. A 2BHK typically needs 6 to 8 drops and a 3BHK 10 to 14. 
 
 Almost every homeowner who skips structured cabling regrets it within two years, usually while looking at a Wi-Fi extender plugged into a corridor socket. Network cable is cheap; running it after plastering is not. 
 

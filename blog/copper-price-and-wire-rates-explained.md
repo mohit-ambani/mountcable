@@ -1,6 +1,6 @@
 Title: Why Wire Prices Keep Changing: Copper Rates Explained
 URL: https://mountcable.com/blog/copper-price-and-wire-rates-explained
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Wire prices move with the copper market, not with the shop. Here is how copper pricing works, why every honest dealer quotes ranges, and how to use price
 
 Pricing 
@@ -8,6 +8,8 @@ Pricing
 # Why Wire Prices Keep Changing: Copper Rates Explained for House Builders 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Wire prices keep changing because copper is the largest part of a coil's value, and copper is priced in dollars on global exchanges. When copper moves several percent in a month, wire prices follow within weeks. The rupee-dollar rate, PVC costs and manufacturer MRP revisions also move the rate. 
 
 Every week someone asks us why the wire rate we gave last month is different today. The answer has nothing to do with the shop and everything to do with a commodity traded on international exchanges. 
 

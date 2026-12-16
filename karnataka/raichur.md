@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Raichur, Karnataka
 URL: https://mountcable.com/karnataka/raichur
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Raichur, Raichur district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Raichur · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Raichur, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Raichur by road from its Bengaluru godown, roughly 410 km away, with freight itemised on the quote. For Raichur's hot summers, choose wire sizes with some headroom and scan any coil before you buy. We have no showroom in Raichur. 
 
 Raichur is another hot district where conductor sizing and copper honesty matter more than the marketing on the box. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Raichur against transport from its Chickpete godown. 
 

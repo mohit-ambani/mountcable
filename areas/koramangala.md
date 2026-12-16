@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Koramangala, Bangalore
 URL: https://mountcable.com/areas/koramangala
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Koramangala, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Koramangala 
 
 # Electrical products & Finolex wire dealer in Koramangala, Bangalore 
 
-Building or wiring a home in Koramangala? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Koramangala and nearby HSR Layout, Madiwala, Ejipura and Indiranagar — by the next day — often the same day, free of cost. 
+You can order 100% original Finolex wires, switches, lighting and switchgear from Mount Cable India and get free delivery in Koramangala by the next day, often the same day. You pay at your site, in any mode. HSR Layout, Madiwala, Ejipura and Indiranagar are covered too. 
 
 ## Your local electrical distributor for Koramangala 
 

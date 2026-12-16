@@ -1,6 +1,6 @@
 Title: Precision Pipes Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/precision-pipes
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Precision Pipes dealer & distributor in Bengaluru. PVC conduits, pipes and fittings for clean electrical runs.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ Precision Pipes
 
 # Precision Pipes dealer & distributor in Bengaluru 
 
-PVC conduits, pipes and fittings for clean electrical runs. 
+Mount Cable India is a Precision Pipes dealer and distributor in Bengaluru, stocking the full range with free next-day delivery to your site. You can buy genuine Precision PVC electrical conduits, casing and capping, bends, couplers, fittings and junction boxes. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 ## About our Precision Pipes range 
 

@@ -1,11 +1,13 @@
 Title: Finolex Project Packing Dealers: Bulk Coils for Builders
 URL: https://mountcable.com/finolex-project-packing-dealers
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex project packing dealers in Bengaluru and Karnataka. Mount Cable India supplies project-quantity Finolex wire to builders and contractors with phased
 
 Project Packing · Builders & Contractors 
 
 # Finolex project packing dealers 
+
+Finolex project packing is wire supplied in project quantities and longer coils, commonly 180 and 300 metres, so a site has fewer joints and less offcut wastage than with 90-metre boxes. Mount Cable India supplies it to builders across Karnataka, with itemised quotes, phased dispatch and QR verification of every carton before payment. 
 
 Project packing is the trade term for Finolex wire supplied in project quantities and longer coil lengths, rather than in the retail 90-metre boxes a household buys. This page explains what it is, when it saves real money, and what a builder should insist on before accepting a consignment. 
 

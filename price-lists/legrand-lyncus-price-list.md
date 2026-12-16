@@ -1,11 +1,13 @@
 Title: Legrand Lyncus Price List 2026: Switches at 65% Off MRP
 URL: https://mountcable.com/price-lists/legrand-lyncus-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand Lyncus switch, socket, fan regulator, data socket and cover plate prices (classic white, chic grey, alu finishes) from the Corp MPL 2026, with Mount
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand Lyncus price list 2026 
+
+Legrand Lyncus in classic white costs ₹35 for a 6A one-way switch, ₹86 for a 16A switch and ₹152 for a 2 module 6/16A socket at Mount Cable India. A BLDC fan regulator is ₹349. Cover plates are priced separately and come in white, chic grey, silver and metallic finishes. 
 
 Lyncus is the Legrand range most Bangalore homes settle on: a clean modern look, plates in white, chic grey, silver and metallic finishes, and BLDC fan regulators. Every line shows the Legrand MRP and Mount Cable India's price at 65% off. 
 

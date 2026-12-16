@@ -1,11 +1,13 @@
 Title: Original Finolex Wires in Bangalore at Distributor Price
 URL: https://mountcable.com/original-finolex-wires
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Buy 100% original Finolex wires in Bangalore from Mount Cable India, an authorized Finolex distributor.
 
 ✓ 100% Original · Authorized Distributor 
 
 # 100% original Finolex wires — guaranteed genuine 
+
+Original Finolex wire comes in a sealed carton with two QR codes, one on the label and one inside the box, and both verify on Finolex's own system. Mount Cable India, an authorised Finolex distributor in Bangalore, sells only original coils at distributor price and lets you scan each one before you accept it. 
 
 Want 100% original Finolex wires for your home? Our surety is simple: Mount Cable India sells only genuine, sealed, warranty-backed Finolex wires, sourced through authorized channels — at honest distributor prices. No fakes, no seconds, no compromises. 
 

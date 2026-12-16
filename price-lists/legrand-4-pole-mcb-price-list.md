@@ -1,11 +1,13 @@
 Title: Legrand 4 Pole (FP) and TPN MCB Price List 2026
 URL: https://mountcable.com/price-lists/legrand-4-pole-mcb-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand DX3 four pole (FP), TPN and TP MCB prices from 0.5 to 125 A, from the Corp MPL 2026, with Mount Cable India's net price at 65% off MRP.
 
 Legrand Corp MPL 2026 · 65% off MRP at Mount Cable 
 
 # Legrand 4 pole (FP) and TPN MCB price list 2026 
+
+A Legrand DX3 4 pole (FP) MCB, C curve, costs ₹1,305 in 6 to 32A and ₹1,857 in 40 to 63A at Mount Cable India. The TPN version is ₹1,253 and ₹1,792. Both switch the neutral along with the three phases, which is what most three-phase homes use as the incomer. 
 
 Three-phase homes, villas and buildings need a three or four pole incomer. Every Legrand DX3 TP, TPN and FP MCB below shows MRP and Mount Cable India's price at 65% off. 
 

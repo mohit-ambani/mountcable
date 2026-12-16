@@ -1,6 +1,6 @@
 Title: Greatwhite Switches Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/greatwhite-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Greatwhite brand guide for Bangalore homes: Fiana and Myrah ranges, switches and accessories, where Greatwhite fits on design and price, genuine checks.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Greatwhite: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Greatwhite is an Indian switch and wiring accessory brand that gives you a premium, designer look at prices well below the European brands. Its flagship modular range is Fiana, known for a slim, seamless plate and wide colour options. It suits new flats and renovated rooms where the switchboard is visible. 
 
 Greatwhite is one of the fastest-rising switch and electrical-accessory brands in India. It has carved out a clear position: premium, designer-looking switch plates at prices well below the European brands. In Bangalore's apartment and villa market, Greatwhite boards have become a common sight in new interiors. 
 

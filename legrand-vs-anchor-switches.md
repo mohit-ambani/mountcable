@@ -1,11 +1,13 @@
 Title: Legrand vs Anchor Switches: Which Is Better? Price (2026)
 URL: https://mountcable.com/legrand-vs-anchor-switches
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Legrand vs Anchor switches compared on range, price, sockets and replacement policy. At 65% off MRP Legrand costs about the same as Anchor: see the figures side
 
 Fair comparison · we stock both 
 
 # Legrand vs Anchor switches: which is better? 
+
+Choose Legrand for its mechanism, its premium ranges and its 10-year manufacturing-defect replacement on Myrius and Britzy switches and sockets. Choose Anchor if you want a familiar, widely available value brand. Both are reputable and ISI marked. We sell both, and we recommend Legrand. 
 
 Anchor by Panasonic and Legrand are the two switch brands Bangalore buyers ask us about most, and we sell both. Here is a fair comparison, and our recommendation. 
 

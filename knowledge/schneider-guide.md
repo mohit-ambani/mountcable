@@ -1,6 +1,6 @@
 Title: Schneider Electric Guide 2026: Ranges and Genuine Checks
 URL: https://mountcable.com/knowledge/schneider-guide
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Schneider Electric guide for Bangalore homes: Livia and Zencelo switches, MCBs and distribution boards, honest positioning, genuine checks and pricing.
 
 Brand Guide 
@@ -8,6 +8,8 @@ Brand Guide
 # Schneider Electric: The Complete Brand Guide 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+Schneider Electric is a French electrical brand whose strongest products for a home are its MCBs, RCCBs and distribution boards. It also makes two modular switch ranges: Livia at a mainstream price and Zencelo, a premium flat design. Overall, Schneider sits at the premium end on price. 
 
 Schneider Electric is one of the world's largest energy-management and electrical companies, and in Indian homes it shows up in two places: elegant modular switches and the protection layer — MCBs, RCCBs and distribution boards. If you care about what protects your family from electrical faults, Schneider is a brand worth understanding. 
 

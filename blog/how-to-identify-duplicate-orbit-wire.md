@@ -1,6 +1,6 @@
 Title: How to Identify Duplicate Orbit Wire: A Field Checklist
 URL: https://mountcable.com/blog/how-to-identify-duplicate-orbit-wire
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Orbit wire's value pricing attracts copycats who undercut even that. Use these marking, packaging and price checks before you buy a single coil.
 
 Safety 
@@ -8,6 +8,8 @@ Safety
 # How to Identify Duplicate Orbit Wire: A Field Checklist 
 
 By Mount Cable India · July 21, 2026 · 35 years serving Bengaluru 
+
+To identify duplicate Orbit wire, check for faint or patchy printing, metre numbers that repeat or skip, dull or uneven copper strands, and cartons with fuzzy print or spelling errors. Even a value brand has a price floor, so treat a quote far below two or three other shops as a warning. 
 
 Counterfeiters do not only copy premium brands. Value-focused names like Orbit get faked too, because the counterfeit game is about margins, not prestige: print a known label on cheaper copper and pocket the difference. And since wire disappears into conduits the day it is installed, the buyer has no way of discovering the switch until the wiring runs hot years later. Orbit, like every legitimate manufacturer, is a victim of this trade — the fraud is entirely the counterfeiter's. 
 

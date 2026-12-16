@@ -1,13 +1,13 @@
 Title: Electrical Shop & Finolex Wire Dealer in Whitefield, Bangalore
 URL: https://mountcable.com/areas/whitefield
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Looking for electrical products or a Finolex wire dealer in Whitefield, Bangalore? Mount Cable India delivers 100% original Finolex wires, switches, cables
 
 📍 Free Next-Day Delivery in Whitefield 
 
 # Electrical products & Finolex wire dealer in Whitefield, Bangalore 
 
-Building or wiring a home in Whitefield? Mount Cable India delivers 100% original Finolex wires and every electrical essential to Whitefield and nearby Marathahalli, ITPL, Brookefield and Varthur — by the next day — often the same day, free of cost. 
+Mount Cable India delivers 100% original Finolex wires and other electrical products free to Whitefield by the next day, often the same day, so you need not leave your site. You pay at the site, in any mode. Marathahalli, ITPL, Brookefield and Varthur are covered too. 
 
 ## Your local electrical distributor for Whitefield 
 

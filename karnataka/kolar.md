@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Kolar, Karnataka
 URL: https://mountcable.com/karnataka/kolar
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Kolar, Kolar district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Kolar · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Kolar, Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Kolar, Malur and KGF by road from its Bengaluru godown, roughly 70 km from Kolar. Freight is small on this run and shown separately on the quote, and you can scan any coil before you buy. We have no showroom in Kolar. 
 
 Kolar is barely an hour beyond Bengaluru's eastern edge, so it behaves much like an extension of our regular delivery area. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Kolar against transport from its Chickpete godown. 
 

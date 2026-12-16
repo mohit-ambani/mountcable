@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Mysuru, Karnataka
 URL: https://mountcable.com/karnataka/mysuru
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Mysuru (Mysore), Mysuru district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex cables.
 
 Finolex Supply to Mysuru / Mysore · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Mysuru (Mysore), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Mysuru by road from its Bengaluru godown, roughly 145 km away. We have no showroom in Mysuru. You get a written quotation with freight shown separately, and you can scan any coil before you buy. 
 
 Mysuru's independent-house culture means most wiring decisions are still made by the family building the house rather than by a large contractor. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Mysuru against transport from its Chickpete godown. 
 

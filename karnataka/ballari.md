@@ -1,11 +1,13 @@
 Title: Finolex Wire Dealer & Supplier for Ballari, Karnataka
 URL: https://mountcable.com/karnataka/ballari
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wires supplied to Ballari (Bellary), Ballari district, from Mount Cable India in Bengaluru — one of the largest dealers and distributors of Finolex
 
 Finolex Supply to Ballari / Bellary · Quoted From Bengaluru 
 
 # Finolex wire dealer and supplier for Ballari (Bellary), Karnataka 
+
+Mount Cable India supplies 100% original Finolex wires to Ballari by road from its Bengaluru godown, roughly 310 km away, for single houses and project quantities. You get an itemised quotation within 60 minutes and can have every coil scanned before dispatch. We have no showroom in Ballari. 
 
 Ballari's mix of residential building and industrial activity means enquiries here range from a single house to sizeable project quantities. Mount Cable India has supplied Finolex in Bengaluru for 35 years and quotes Ballari against transport from its Chickpete godown. 
 

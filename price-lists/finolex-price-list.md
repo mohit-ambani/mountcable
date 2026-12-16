@@ -1,11 +1,13 @@
 Title: Finolex Wire Price List 2026: Every Size and Coil (Latest List)
 URL: https://mountcable.com/price-lists/finolex-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Finolex wire price list 2026 on the list effective 4 September 2026: 1.5 sq mm ₹2,257, 2.5 sq mm ₹3,683 per 90 m Silver coil.
 
 Finolex list wef 4 September 2026 · Our net prices 
 
 # Finolex wire price list 2026, updated September 2026 
+
+Finolex wire price in 2026 for a 90 m Silver Pack coil is ₹2,257 in 1.5 sq mm, ₹3,683 in 2.5 sq mm and ₹5,592 in 4.0 sq mm. These are Mount Cable India's selling prices, taxes extra, current to the Finolex list effective 4 September 2026. Larger quantities are priced better. 
 
 These are Mount Cable India's selling prices for every Finolex line we stock, worked from the Finolex list price sheet effective 4 September 2026. Taxes extra as applicable. Larger quantities are priced better. We are one of the largest Finolex distributors in India, 35 years in Bangalore, and every coil is QR-verifiable at your site before you pay. 
 

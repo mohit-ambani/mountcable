@@ -1,6 +1,6 @@
 Title: Univyin Cables Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/univyin-cables
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Univyin Cables dealer & distributor in Bengaluru. Reliable wires and flexible cables at value pricing.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ Univyin Cables
 
 # Univyin Cables dealer & distributor in Bengaluru 
 
-Reliable wires and flexible cables at value pricing. 
+Mount Cable India is a Univyin Cables dealer and distributor in Bengaluru, with ready stock and free next-day delivery to your site. You can buy genuine Univyin house wires, multi-core flexible cables, submersible cables and power cables for everyday wiring at value pricing. 
 
 ## About our Univyin Cables range 
 

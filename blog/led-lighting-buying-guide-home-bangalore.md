@@ -1,6 +1,6 @@
 Title: LED Lighting Buying Guide for Homes: Lumens and Price
 URL: https://mountcable.com/blog/led-lighting-buying-guide-home-bangalore
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to choose home LED lighting — panel vs COB vs strip, how many lumens each room needs, warm vs cool white, driver quality, and approximate Bangalore price
 
 Product Guide 
@@ -8,6 +8,8 @@ Product Guide
 # LED Lighting for Homes: Types, Lumens, Colour Temperature and Price Bands 
 
 By Mount Cable India · August 1, 2026 · 35 years serving Bengaluru 
+
+Choose LED lights by lumens, not watts: 20 to 30 lumens per sq ft for a living room, 15 to 20 for a bedroom and 40 to 60 for a kitchen. Use warm white in bedrooms and living rooms, and neutral 4000K in kitchens and bathrooms. LED bulbs cost about ₹70 to ₹350. 
 
 Lighting is bought last and planned first — the conduit and points for a false-ceiling scheme must go in months before anyone chooses a fixture. Here is what to decide, and when. 
 

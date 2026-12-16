@@ -1,6 +1,6 @@
 Title: Greatwhite Dealer & Distributor in Bengaluru
 URL: https://mountcable.com/brands/greatwhite
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Authorized Greatwhite dealer & distributor in Bengaluru. Modern modular switches, wires, fans and lighting.
 
 ★ Authorized Dealer & Distributor 
@@ -9,7 +9,7 @@ Greatwhite
 
 # Greatwhite dealer & distributor in Bengaluru 
 
-Modern modular switches, wires, fans and lighting. 
+Mount Cable India is a Greatwhite dealer and distributor in Bengaluru, with free next-day delivery to your site. You can buy genuine Greatwhite modular switches, including Fiana and Myrah, along with wires, fans, LED lighting and home automation. WhatsApp your list to +91 88676 76700 for pricing and stock. 
 
 ## About our Greatwhite range 
 

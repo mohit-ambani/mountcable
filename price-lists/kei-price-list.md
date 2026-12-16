@@ -1,11 +1,13 @@
 Title: KEI Wire Price List Bangalore (2026) — Approx Rates
 URL: https://mountcable.com/price-lists/kei-price-list
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Approximate KEI Homecab wire prices in Bangalore: FR and FRLSH 90m coils, 1.0 to 6.0 sq mm plus flexible cables.
 
 💰 Approx Rates · Exact Quote in 60 Minutes on +91 88676 76700 
 
 # KEI Wire Price List — Bangalore (2026) 
+
+KEI FR house wire in Bangalore costs approximately ₹1,850 to ₹2,150 for a 90 m coil of 1.5 sq mm and ₹3,000 to ₹3,500 for 2.5 sq mm in 2026. Rates move with copper, so use these bands for budgeting. WhatsApp your list to 88676 76700 for an exact quote within 60 minutes. 
 
 This page lists approximate, MRP-linked price ranges for KEI wires in Bangalore for 2026. KEI rates track the copper index and move with the market, so use these bands for budgeting rather than as final rates. Mount Cable stocks KEI at both Jayanagar and Chickpete showrooms. For an exact quote, WhatsApp your list to 88676 76700 — we respond within 60 minutes. 
 

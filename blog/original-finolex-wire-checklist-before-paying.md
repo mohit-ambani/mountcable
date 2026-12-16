@@ -1,6 +1,6 @@
 Title: The 12-Point Checklist Before You Pay for Finolex Wire
 URL: https://mountcable.com/blog/original-finolex-wire-checklist-before-paying
-Updated: 2026-08-02
+Updated: 2026-12-16
 Summary: A complete site verification sequence for a Finolex delivery — seal, carton, outer QR, inner QR, markings, copper, length, price and paperwork — in the order
 
 Checklist 
@@ -8,6 +8,8 @@ Checklist
 # The 12-Point Checklist Before You Pay for Finolex Wire 
 
 By Mount Cable India · August 2, 2026 · 35 years serving Bengaluru 
+
+Before you pay for Finolex wire, order it in your own name, confirm the seller is authorised and get a reference price. On delivery, check the factory seals, the carton printing and the outer QR on every carton, then the wire itself. All twelve checks take about fifteen minutes on a house delivery. 
 
 **Run these twelve checks at your own site, before payment and before installation. Together they take about fifteen minutes on a house delivery and they close every route by which duplicate wire reaches a wall.** The order matters — each step is arranged to catch problems before you have invested more effort. 
 
