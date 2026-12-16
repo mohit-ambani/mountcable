@@ -1,6 +1,6 @@
 Title: Electrical Guides for Home Builders in Bangalore
 URL: https://mountcable.com/blog
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Practical guides for building your home: house-wiring wire sizes, Finolex wire prices in Bangalore, FR vs FR-LSH, materials checklists, QR-code verification
 
 📖 Guides for Home Builders 
@@ -9,7 +9,11 @@ Summary: Practical guides for building your home: house-wiring wire sizes, Finol
 
 Honest, practical advice on wires, brands, pricing and safety — including how to identify duplicate products of every major brand. Also see the [Original vs Duplicate buyer-protection guide](https://mountcable.com/original-vs-duplicate-electrical-products) and our [brand-wise price lists](https://mountcable.com/price-lists). 
 
-[Pricing 
+[Buying Guide 
+
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
+
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)[Pricing 
 
 ### Finolex Wire Price Today: Current Rate for Every Size (2026) 
 

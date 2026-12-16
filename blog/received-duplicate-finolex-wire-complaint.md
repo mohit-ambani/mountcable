@@ -108,8 +108,8 @@ Keep Reading
 
 ### Best Electrical Brands for Home Wiring in India (2026 Guide) 
 
-From wires to switches to protection — the trusted brands to consider for your home, and what each is known for. Read guide →](https://mountcable.com/blog/best-electrical-brands-home-wiring-india)[Pricing 
+From wires to switches to protection — the trusted brands to consider for your home, and what each is known for. Read guide →](https://mountcable.com/blog/best-electrical-brands-home-wiring-india)[Buying Guide 
 
-### Finolex Wire Price Today: Current Rate for Every Size (2026) 
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
 
-Finolex wire price today at Mount Cable India: 1.5 sq mm ₹2,257, 2.5 sq mm ₹3,683 per 90 m Silver coil, on the Finolex list effective 4 September 2026. Every size and grade. Read guide →](https://mountcable.com/blog/finolex-wire-price-today)
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)

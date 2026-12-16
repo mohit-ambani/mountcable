@@ -67,7 +67,11 @@ More Reading
 
 ## Buyer-protection guides 
 
-[Pricing 
+[Buying Guide 
+
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
+
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)[Pricing 
 
 ### Finolex Wire Price Today: Current Rate for Every Size (2026) 
 
@@ -87,8 +91,4 @@ Finolex telephone cable price: 2 pair ₹1,488 per 90 m coil (0.5 mm). Every pai
 
 ### Legrand MCB Price by Ampere: 6A, 16A, 32A, 63A (2026, 65% Off) 
 
-Legrand DX3 MCB price by rating: a 6A to 32A single pole MCB is ₹173 net (MRP ₹494), 40A to 63A is ₹413. SP, DP, TP and FP for every ampere rating. Read guide →](https://mountcable.com/blog/legrand-mcb-price-by-ampere)[Buying Guide 
-
-### How Many Metres Is One Coil of Wire? 90 m, 180 m, 300 m Explained 
-
-One coil of house wire in India is normally 90 metres. Coil lengths by size, how to price wire per metre, and how many coils a house needs. Read guide →](https://mountcable.com/blog/how-many-metres-in-one-coil-of-wire)
+Legrand DX3 MCB price by rating: a 6A to 32A single pole MCB is ₹173 net (MRP ₹494), 40A to 63A is ₹413. SP, DP, TP and FP for every ampere rating. Read guide →](https://mountcable.com/blog/legrand-mcb-price-by-ampere)

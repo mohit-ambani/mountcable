@@ -687,6 +687,7 @@ PRICE_LISTS = merge_price_lists(PRICE_LISTS, extra=MORE_PRICE_PAGES)
 from data_blog_compare import BLOG_COMPARE
 from data_blog_gsc_nov import BLOG_GSC_NOV
 from data_blog_price_nov import BLOG_PRICE_NOV, GRADE_FAQS
+from data_blog_compliance import BLOG_COMPLIANCE
 from data_seo_scanner import SCANNER_PAGE
 from data_seo_legrand import LEGRAND_SEO_PAGES, LEGRAND_BLOG, LEGRAND_CLUSTER, LEGRAND_PAGE_LINKS
 from data_knowledge import KNOWLEDGE
@@ -713,7 +714,7 @@ from data_seo_best import BEST_SEO_PAGES, BEST_PAGE_LINKS
 from data_seo_bestprice import FINOLEX_BEST_PRICE
 BEST_PAGE_LINKS = [("finolex-best-price-bangalore.html", "Best price for Finolex in Bangalore"),
                    ("legrand-best-price-bangalore.html", "Best price for Legrand in Bangalore")] + BEST_PAGE_LINKS
-BLOG = (BLOG_PRICE_NOV + BLOG_GSC_NOV + LEGRAND_BLOG + BLOG_COMPARE + BLOG_AEO + BLOG_VS + BLOG_FINOLEX_PRICES + BLOG_KARNATAKA + BLOG_FINOLEX + BLOG_2026 + BLOG + DUPLICATE_BLOGS
+BLOG = (BLOG_COMPLIANCE + BLOG_PRICE_NOV + BLOG_GSC_NOV + LEGRAND_BLOG + BLOG_COMPARE + BLOG_AEO + BLOG_VS + BLOG_FINOLEX_PRICES + BLOG_KARNATAKA + BLOG_FINOLEX + BLOG_2026 + BLOG + DUPLICATE_BLOGS
         + BUYING_GUIDE_BLOGS + BRAND_GUIDE_BLOGS)
 SEO_PAGES = SEO_PAGES + DEALER_SEO_PAGES + [SCANNER_PAGE] + LEGRAND_SEO_PAGES + BEST_SEO_PAGES + [FINOLEX_BEST_PRICE]
 

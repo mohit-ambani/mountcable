@@ -4,6 +4,7 @@ ROOT_REL = '.'
 LINE_STYLE = 'max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#4b5563'
 SUFFIXES = [' | Mount Cable India', ' | Mount Cable']
 TITLES = {
+    'blog/isi-mark-wires-switches-mcb-check': 'ISI Mark on Wires, Switches and MCBs: What to Check',
     'areas/electronic-city': 'Electrical Shop and Finolex Dealer in Electronic City',
     'blog/ac-geyser-wiring-wire-size-mcb-guide': 'AC and Geyser Wiring: Wire Size and MCB Rating',
     'blog/authorised-finolex-dealer-check': 'Is Your Shop an Authorised Finolex Dealer? How to Check',

@@ -337,7 +337,11 @@ From Our Blog
 
 Practical advice on wires, brands and buying right for your new home. 
 
-[Pricing 
+[Buying Guide 
+
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
+
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)[Pricing 
 
 ### Finolex Wire Price Today: Current Rate for Every Size (2026) 
 
@@ -345,11 +349,7 @@ Finolex wire price today at Mount Cable India: 1.5 sq mm ₹2,257, 2.5 sq mm ₹
 
 ### Finolex FR vs FRLS Price: How Much More Does FR-LSH Cost? 
 
-Finolex FR vs FRLS price by size: FR-LSH (Flamegard) costs only ₹34 more than Silver FR on a 1.5 sq mm coil and ₹56 more on 2.5 sq mm. Full table and which to buy. Read guide →](https://mountcable.com/blog/finolex-fr-vs-frls-price)[Pricing 
-
-### Finolex Wire Online Price 2026: Order Online, Pay After Delivery 
-
-Finolex wire online price: 1.5 sq mm ₹2,257, 2.5 sq mm ₹3,683 per 90 m coil from an authorised distributor. How to order online in Bangalore and what to check on any online seller. Read guide →](https://mountcable.com/blog/finolex-wire-online-price) 
+Finolex FR vs FRLS price by size: FR-LSH (Flamegard) costs only ₹34 more than Silver FR on a 1.5 sq mm coil and ₹56 more on 2.5 sq mm. Full table and which to buy. Read guide →](https://mountcable.com/blog/finolex-fr-vs-frls-price) 
 
 Visit Us 
 

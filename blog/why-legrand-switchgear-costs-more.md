@@ -87,14 +87,14 @@ Keep Reading
 
 [Buying Guide 
 
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
+
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)[Buying Guide 
+
 ### How Many Metres Is One Coil of Wire? 90 m, 180 m, 300 m Explained 
 
 One coil of house wire in India is normally 90 metres. Coil lengths by size, how to price wire per metre, and how many coils a house needs. Read guide →](https://mountcable.com/blog/how-many-metres-in-one-coil-of-wire)[Buying Guide 
 
 ### Legrand DX3 MCB Selection Guide: Which Breaker for Each Circuit in a House 
 
-How to pick the Legrand DX3 MCB, RCCB and isolator for every circuit in an Indian home: rating, pole, curve and sensitivity, with the MRP of each choice from the Legrand MPL 2026. Read guide →](https://mountcable.com/blog/legrand-dx3-mcb-selection-guide-home)[Buying Guide 
-
-### Finolex Wires in Bangalore: Where to Buy, What They Cost and How to Verify (2026) 
-
-A plain guide to buying Finolex house wire in Bangalore: which ranges exist, what the current net prices are, which sellers are actually authorised, and the two-QR check that protects you whoever you buy from. Read guide →](https://mountcable.com/blog/finolex-wires-in-bangalore)
+How to pick the Legrand DX3 MCB, RCCB and isolator for every circuit in an Indian home: rating, pole, curve and sensitivity, with the MRP of each choice from the Legrand MPL 2026. Read guide →](https://mountcable.com/blog/legrand-dx3-mcb-selection-guide-home)

@@ -75,14 +75,14 @@ Keep Reading
 
 [Buying Guide 
 
+### ISI Mark on Wires, Switches and MCBs: What to Check Before You Pay 
+
+House wires, switches, MCBs and RCCBs need the ISI mark in India. See the IS number for each product and how to check the licence number on your phone. Read guide →](https://mountcable.com/blog/isi-mark-wires-switches-mcb-check)[Buying Guide 
+
 ### Legrand DX3 MCB Selection Guide: Which Breaker for Each Circuit in a House 
 
 How to pick the Legrand DX3 MCB, RCCB and isolator for every circuit in an Indian home: rating, pole, curve and sensitivity, with the MRP of each choice from the Legrand MPL 2026. Read guide →](https://mountcable.com/blog/legrand-dx3-mcb-selection-guide-home)[Buying Guide 
 
 ### Why Legrand Switchgear Costs More, and When It Is Worth Paying 
 
-What you actually get for the Legrand premium over Anchor or HPL on MCBs, RCCBs and DBs, where the difference matters in a home, and where a budget brand does the same job. Read guide →](https://mountcable.com/blog/why-legrand-switchgear-costs-more)[Buying Guide 
-
-### Finolex Wires in Bangalore: Where to Buy, What They Cost and How to Verify (2026) 
-
-A plain guide to buying Finolex house wire in Bangalore: which ranges exist, what the current net prices are, which sellers are actually authorised, and the two-QR check that protects you whoever you buy from. Read guide →](https://mountcable.com/blog/finolex-wires-in-bangalore)
+What you actually get for the Legrand premium over Anchor or HPL on MCBs, RCCBs and DBs, where the difference matters in a home, and where a budget brand does the same job. Read guide →](https://mountcable.com/blog/why-legrand-switchgear-costs-more)

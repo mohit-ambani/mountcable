@@ -30,6 +30,15 @@ def links():
 
 
 A, Z = '<!--RELATED-->', '<!--/RELATED-->'
+def country():
+    n = 0
+    for p in glob.glob('**/*.html', recursive=True):
+        if p.startswith('node_modules'): continue
+        s = rd(p); u = re.sub(r'(<html[^>]*\blang=")en(")', r'\g<1>en-IN\2', s, count=1)
+        if u != s: wr(p, u); n += 1
+    print('language set to en-IN on', n, 'pages')
+
+
 def related():
     pages = {}
     for u in re.findall(r'<loc>%s([^<]*)' % re.escape(SITE), rd('sitemap.xml')):
@@ -73,7 +82,7 @@ def related():
     print('related guides on', len(U), 'pages, changed', n, '| fewest links to a page:', min(inn[b] for b in U))
 
 
-def main(): os.chdir(ROOT); links(); related()
+def main(): os.chdir(ROOT); links(); country(); related()
 
 
 if __name__ == '__main__': main()
