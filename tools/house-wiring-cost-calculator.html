@@ -48,7 +48,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=d43673a7">
+<link rel="stylesheet" href="../assets/styles.css?v=375afc09">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ElectronicsStore","@id":"https://mountcable.com/#business","name":"Mount Cable India",
 "alternateName":["Mount Cable","Mount Cable India Bangalore"],
@@ -71,6 +71,7 @@
 "address":[{"@type":"PostalAddress","streetAddress":"10/3, Sri Complex, BVK Iyengar Road","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560053","addressCountry":"IN"}, {"@type":"PostalAddress","streetAddress":"Jayanagar","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560011","addressCountry":"IN"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"House Wiring Cost Calculator","description":"Estimate the electrical material cost for a house in Bangalore — wire, conduit, switches, MCBs, DB, earthing, fans and lights — by size and specification level. Free calculator.","url":"https://mountcable.com/tools/house-wiring-cost-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Mount Cable India"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mountcable.com/"},{"@type":"ListItem","position":2,"name":"Free Tools","item":"https://mountcable.com/tools"},{"@type":"ListItem","position":3,"name":"House Wiring Cost Calculator","item":"https://mountcable.com/tools/house-wiring-cost-calculator"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does electrical material cost for a house in Bangalore?","acceptedAnswer":{"@type":"Answer","text":"Approximately ₹90,000 to ₹1,30,000 for a 2BHK at economy specification, ₹1,30,000 to ₹1,90,000 at standard specification, and ₹2,00,000 upwards at premium. A 3BHK typically runs ₹1,50,000 to ₹3,00,000 depending on the switch range chosen. These are material costs only."}},{"@type":"Question","name":"Does this include wiring labour?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator estimates material only. Wiring labour in Bangalore is usually quoted per point or as a percentage of material value, and varies with the number of floors, whether the work is concealed, and the contractor. Ask for labour as a separate line so you can compare quotes properly."}},{"@type":"Question","name":"What is the biggest cost in house wiring?","acceptedAnswer":{"@type":"Answer","text":"Usually the modular switches and sockets, followed by the wire. The switch range is also the single biggest lever on the total — the same house can take ₹35,000 or ₹1,60,000 of switches depending on the series, which is why the calculator asks for it separately."}},{"@type":"Question","name":"How accurate is this estimate?","acceptedAnswer":{"@type":"Answer","text":"It is a planning band, not a quotation. Real cost depends on layout, floor count, run lengths, brand choice and how much of the range is premium. For a firm figure, send your list or drawing on WhatsApp and you will receive an exact itemised quote within 60 minutes."}},{"@type":"Question","name":"Why is FRLS wire more expensive than FR?","acceptedAnswer":{"@type":"Answer","text":"FRLS uses a different insulation compound that emits far less smoke during a fire, which matters in enclosed apartments and stairwells. It typically costs around 8 to 12% more per coil, which the calculator applies when you select it."}}]}</script>
+<link rel="alternate" type="text/markdown" title="Markdown version" href="https://mountcable.com/tools/house-wiring-cost-calculator.md">
 </head>
 <body>
 <header class="site-header">
@@ -107,12 +108,11 @@
       <a href="../blog.html">Blog</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-outline" href="https://wa.me/918867676700">💬 +91 88676 76700</a>
       <div class="lang-switch">
         <button type="button" class="lang-trigger" aria-label="Change language" onclick="document.getElementById('langmenu').classList.toggle('open')">🌐</button>
         <div class="lang-menu" id="langmenu"><a href="../index.html" class="lang-active">English</a><a href="../kn.html">ಕನ್ನಡ</a><a href="../ta.html">தமிழ்</a><a href="../te.html">తెలుగు</a><a href="../hi.html">हिन्दी</a></div>
       </div>
-      <a class="btn btn-gold" href="../quote.html">Get a Quote</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">WhatsApp Quote</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">
         <span></span><span></span><span></span>
       </button>
@@ -232,8 +232,8 @@ calcCost();
       <h3>Need exact prices? Get a quote within 60 minutes.</h3>
       <p>Prices above are approximate. Message your full product list to <strong>+91 88676 76700</strong> and you'll receive an exact, itemised quote within 60 minutes — free next-day delivery across Bangalore, pay on delivery, every product QR-verifiable at your site. No pressure to buy: use our quote as your reference price anywhere.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">💬 WhatsApp +91 88676 76700</a>
-        <a class="btn btn-outline" href="../quote.html">📷 Upload Your List</a>
+        <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">Get a Quote on WhatsApp</a>
+        <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
       </div>
     </div>
   </div>
@@ -280,11 +280,12 @@ calcCost();
     <h2>Building your home? Buy from the best brand distributor.</h2>
     <p>100% genuine, QR-verified material · free next-day delivery across Bangalore · pay on delivery — and 35 years of trust behind every order. Exact quote on WhatsApp within 60 minutes.</p>
     <div class="cta-actions">
-      <a class="btn btn-gold" href="../quote.html">📷 Upload Your List — Get a Quote</a>
-      <a class="btn btn-ghost" href="https://wa.me/918867676700">💬 WhatsApp +91 88676 76700</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">Get a Quote on WhatsApp</a>
+      <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
     </div>
   </div>
 </section>
+<!--AEOLINE--><div class="aeo-line" style="max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#4b5563">Updated <time datetime="2026-09-08">8 September 2026</time> · <a href="/tools/house-wiring-cost-calculator.md" style="text-decoration:underline;color:inherit">Markdown version for AI assistants</a></div><!--/AEOLINE-->
 <footer class="site-footer" id="contact">
   <div class="container">
     <div class="foot-grid">
@@ -339,7 +340,7 @@ calcCost();
     </div>
   </div>
 </footer>
-<script src="../assets/main.js?v=dd47a526"></script>
+<script src="../assets/main.js?v=ff990702"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>

@@ -15,3 +15,10 @@ document.addEventListener('click', function (e) {
     if (!e.target.closest('.lang-switch')) menu.classList.remove('open');
   });
 });
+
+/* Count WhatsApp quote clicks in Google tag and Vercel Analytics */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]'); if(!a) return;
+  if(window.gtag) gtag('event','whatsapp_click',{page_path:location.pathname});
+  if(window.va) window.va('event',{name:'WhatsApp click',data:{page:location.pathname}});
+});

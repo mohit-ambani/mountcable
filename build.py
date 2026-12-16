@@ -1110,9 +1110,8 @@ def header(prefix="", active_lang="en"):
       <a href="{prefix}blog.html">Blog</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-outline" href="https://wa.me/{WHATSAPP}">💬 {PHONE}</a>
       {lang_switch(prefix, active_lang)}
-      <a class="btn btn-gold" href="{prefix}quote.html">Get a Quote</a>
+      <a class="btn btn-wa" href="https://wa.me/{WHATSAPP}?text={WA_TEXT}">WhatsApp Quote</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">
         <span></span><span></span><span></span>
       </button>
@@ -1322,8 +1321,8 @@ def build_index():
   <div class="container hero-wrap">
   <div class="hero-inner">
     <span class="hero-badge"><span class="dot"></span> Bangalore's No.1 electrical supplier · {YEARS}+ years</span>
-    <h1>100% genuine <span class="accent">electrical products</span> at Bangalore's best pricing.</h1>
-    <p class="lead">One of India's largest <strong>Finolex</strong> distributors, and Bangalore's No.1 supplier of electrical wires, switches, earthing, networking and lighting. <strong>Scan and verify every coil at your own site, before you pay.</strong></p>
+    <h1>Finolex and Legrand <span class="accent">dealer in Bangalore</span></h1>
+    <p class="lead">Send your list on WhatsApp and get an exact price within 60 minutes. We deliver original Finolex wires and Legrand switches and MCBs to your site free, usually the next day. <strong>Scan and verify every coil at your own site, before you pay.</strong></p>
     <div class="hero-actions">
       <a class="btn btn-gold" href="quote.html">📷 Upload Your List — Get a Quote</a>
       <a class="btn btn-ghost" href="https://wa.me/{WHATSAPP}?text=Hi,%20I'm%20building%20my%20home%20and%20need%20a%20quote%20for%20electrical%20material">💬 WhatsApp 88676 76700</a>
@@ -3918,7 +3917,33 @@ def llms_txt():
         "- A person replies to the buyer on WhatsApp within 60 minutes, Monday to Saturday 10:00 to 20:00 IST. No payment is taken online; payment is after delivery."]
     return "\n".join(lines) + "\n"
 
+WA_TEXT = "Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list"
+_PAIR = re.compile(
+    r'<a class="btn btn-gold"([^>]*?) href="((?:\.\./)*)quote\.html">((?:(?!</a>).)*)</a>(\s*)'
+    r'<a class="btn btn-(?:ghost|outline)" href="https://wa\.me/(\d+)(\?text=[^"]*)?">((?:(?!</a>).)*)</a>', re.S)
+_PAIR2 = re.compile(
+    r'<a class="btn btn-gold" href="https://wa\.me/(\d+)(\?text=[^"]*)?">((?:(?!</a>).)*)</a>(\s*)'
+    r'<a class="btn btn-(?:ghost|outline)" href="((?:\.\./)*)quote\.html">((?:(?!</a>).)*)</a>', re.S)
+
+def one_cta(h):
+    """One main action everywhere: the WhatsApp quote. Uploading a list becomes a text link."""
+    en = '<html lang="en"' in h
+    clean = lambda t: re.sub("^[\U0001F4F7\U0001F4AC\\s]+", "", t).strip()
+    def put(num, text, wa, up, pre, gap):
+        wa = "Get a Quote on WhatsApp" if en else clean(wa)
+        up = "or upload a photo of your list" if en else clean(up)
+        return (f'<a class="btn btn-wa" href="https://wa.me/{num}{text or "?text=" + WA_TEXT}">{wa}</a>{gap}'
+                f'<a class="btn-text" href="{pre}quote.html">{up}</a>')
+    h = _PAIR.sub(lambda m: put(m[5], m[6], m[7], m[3], m[2], m[4]), h)
+    h = _PAIR2.sub(lambda m: put(m[1], m[2], m[3], m[6], m[5], m[4]), h)
+    if en:
+        h = re.sub(r'<a class="btn btn-gold"( style="[^"]*")? href="(?:\.\./)*quote\.html">(?:(?!</a>).)*</a>',
+                   lambda m: f'<a class="btn btn-wa"{m[1] or ""} href="https://wa.me/{WHATSAPP}?text={WA_TEXT}">Get a Quote on WhatsApp</a>', h, flags=re.S)
+    return h
+
 def write(path, content):
+    if path.endswith(".html"):
+        content = one_cta(content)
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True) if os.path.dirname(full) else None
     with open(full, "w") as f:
@@ -4028,6 +4053,8 @@ if __name__ == "__main__":
     build_tools_hub()
     for t in TOOLS: build_tool(t)
     build_sitemap()
+    import aeo_pass
+    aeo_pass.main()      # titles, updated dates, Markdown copies; always last
     total = 1 + len(I18N_LANGS) + len(BRANDS) + len(CATEGORIES) + len(AREAS) + len(KARNATAKA_CITIES) + 7 + len(BLOG) + len(SEO_PAGES) + len(FINOLEX_RANGE) + len(PRICE_LISTS) + len(KNOWLEDGE) + len(TOOLS)
     print(f"Done — {total} pages + sitemap.xml + robots.txt")
     print(f"  1 home, {len(BRANDS)} brands, {len(CATEGORIES)} categories, {len(AREAS)} Bengaluru areas, "

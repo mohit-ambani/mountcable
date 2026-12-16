@@ -34,6 +34,11 @@ img{max-width:100%;display:block}
 .btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;padding:13px 24px;border-radius:100px;border:1px solid transparent;cursor:pointer;transition:.2s ease;white-space:nowrap}
 .btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#231a05;box-shadow:0 8px 22px -8px rgba(200,162,75,.7)}
 .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(200,162,75,.85)}
+.btn-wa{background:#157347;color:#fff;box-shadow:0 8px 22px -8px rgba(21,115,71,.6)}
+.btn-wa:hover{background:#115c39;transform:translateY(-2px)}
+.btn-text{align-self:center;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:inherit;opacity:.9}
+.btn-text:hover{opacity:1}
+.hero .btn-text,.cta-band .btn-text,.bp-hero .btn-text,.post-cta .btn-text{color:#fff}
 .btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.25)}
 .btn-ghost:hover{background:rgba(255,255,255,.14)}
 .btn-dark{background:var(--navy);color:#fff}
@@ -554,13 +559,13 @@ a.prod:hover .go{color:var(--blue)}
    causing horizontal scroll on every page. */
 @media (max-width:560px){
   .nav-cta{gap:8px;min-width:0}
-  .nav-cta .btn-gold{padding:9px 14px;font-size:13.5px;white-space:nowrap}
+  .nav-cta .btn-wa{padding:9px 14px;font-size:13.5px;white-space:nowrap}
   .brand{font-size:17px;min-width:0}
   .brand small{font-size:9.5px}
   .lang-trigger{width:34px;height:34px}
 }
 @media (max-width:400px){
-  .nav-cta .btn-gold{padding:8px 11px;font-size:12.5px}
+  .nav-cta .btn-wa{padding:8px 11px;font-size:12.5px}
   .brand span:not(.mark){max-width:118px;overflow:hidden}
 }
 /* Mobile hero: keep the trust bar in the first view on a phone too. */
@@ -574,7 +579,7 @@ a.prod:hover .go{color:var(--blue)}
   .container{padding:0 16px}
   .office{padding:20px 18px}
   .nav-cta{gap:6px}
-  .nav-cta .btn-gold{padding:8px 10px;font-size:12px}
+  .nav-cta .btn-wa{padding:8px 10px;font-size:12px}
   .nav-toggle{width:30px}
 }
 /* Belt and braces: nothing should ever push the page sideways. */
@@ -651,3 +656,6 @@ img,figure,table,pre{max-width:100%}
 .ptable .mrp{color:var(--muted);text-decoration:line-through;font-size:13px;margin-right:4px;white-space:nowrap}.ptable .off{color:var(--navy);font-weight:800;white-space:nowrap}
 .hero-links{margin-top:18px;font-size:14.5px;color:rgba(255,255,255,.8)}
 .hero-links a{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+.btn-wa{justify-content:center}
+@media(max-width:640px){.hero-actions .btn-text,.cta-actions .btn-text{align-self:center;padding:8px 0}}

@@ -48,7 +48,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=d43673a7">
+<link rel="stylesheet" href="../assets/styles.css?v=375afc09">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ElectronicsStore","@id":"https://mountcable.com/#business","name":"Mount Cable India",
 "alternateName":["Mount Cable","Mount Cable India Bangalore"],
@@ -71,6 +71,7 @@
 "address":[{"@type":"PostalAddress","streetAddress":"10/3, Sri Complex, BVK Iyengar Road","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560053","addressCountry":"IN"}, {"@type":"PostalAddress","streetAddress":"Jayanagar","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560011","addressCountry":"IN"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Wire Quantity Calculator","description":"Calculate how many 90m coils of 1.0, 1.5, 2.5, 4.0 and 6.0 sq mm wire your house needs, from point counts. Free calculator from Mount Cable India, Bangalore.","url":"https://mountcable.com/tools/wire-quantity-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Mount Cable India"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mountcable.com/"},{"@type":"ListItem","position":2,"name":"Free Tools","item":"https://mountcable.com/tools"},{"@type":"ListItem","position":3,"name":"Wire Quantity Calculator","item":"https://mountcable.com/tools/wire-quantity-calculator"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many wire coils are needed for a 2BHK house?","acceptedAnswer":{"@type":"Answer","text":"Usually 12 to 20 coils of 90m across all sizes for about 70 points, including earth wire. The number depends on your point count, the average run length from the distribution board, and the distance from the meter to the board, which alone can consume a full coil of 6.0 sq mm."}},{"@type":"Question","name":"How is house wire quantity calculated?","acceptedAnswer":{"@type":"Answer","text":"Count the points on each circuit type, multiply by the average run length and by two conductors for phase and neutral, add earth wire separately, add 10 to 20% for bends, loops and wastage, then divide by the coil length. This calculator does exactly that from your point counts."}},{"@type":"Question","name":"Should I buy 90m, 180m or 300m coils?","acceptedAnswer":{"@type":"Answer","text":"90m is the standard pack and the easiest to verify, return and account for. If a single size needs four or more coils, 180m or 300m works out cheaper per metre and reduces joint wastage, so it is worth asking for on larger houses."}},{"@type":"Question","name":"Why does the calculator ask for the meter to DB distance separately?","acceptedAnswer":{"@type":"Answer","text":"Because the mains run from the energy meter to the distribution board uses heavier cable, usually 6.0 or 10.0 sq mm, and is often the single longest run in the house. Estimates that ignore it routinely fall a full coil short of the largest size."}},{"@type":"Question","name":"How much extra wire should I order?","acceptedAnswer":{"@type":"Answer","text":"Order about 90% of the estimate and top up once the first floor has been pulled. Wire is available next day across Bangalore, and surplus coils tie up money and tend to disappear from site."}}]}</script>
+<link rel="alternate" type="text/markdown" title="Markdown version" href="https://mountcable.com/tools/wire-quantity-calculator.md">
 </head>
 <body>
 <header class="site-header">
@@ -107,12 +108,11 @@
       <a href="../blog.html">Blog</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-outline" href="https://wa.me/918867676700">💬 +91 88676 76700</a>
       <div class="lang-switch">
         <button type="button" class="lang-trigger" aria-label="Change language" onclick="document.getElementById('langmenu').classList.toggle('open')">🌐</button>
         <div class="lang-menu" id="langmenu"><a href="../index.html" class="lang-active">English</a><a href="../kn.html">ಕನ್ನಡ</a><a href="../ta.html">தமிழ்</a><a href="../te.html">తెలుగు</a><a href="../hi.html">हिन्दी</a></div>
       </div>
-      <a class="btn btn-gold" href="../quote.html">Get a Quote</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">WhatsApp Quote</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">
         <span></span><span></span><span></span>
       </button>
@@ -224,8 +224,8 @@ calcQty();
       <h3>Need exact prices? Get a quote within 60 minutes.</h3>
       <p>Prices above are approximate. Message your full product list to <strong>+91 88676 76700</strong> and you'll receive an exact, itemised quote within 60 minutes — free next-day delivery across Bangalore, pay on delivery, every product QR-verifiable at your site. No pressure to buy: use our quote as your reference price anywhere.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">💬 WhatsApp +91 88676 76700</a>
-        <a class="btn btn-outline" href="../quote.html">📷 Upload Your List</a>
+        <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">Get a Quote on WhatsApp</a>
+        <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
       </div>
     </div>
   </div>
@@ -272,11 +272,12 @@ calcQty();
     <h2>Building your home? Buy from the best brand distributor.</h2>
     <p>100% genuine, QR-verified material · free next-day delivery across Bangalore · pay on delivery — and 35 years of trust behind every order. Exact quote on WhatsApp within 60 minutes.</p>
     <div class="cta-actions">
-      <a class="btn btn-gold" href="../quote.html">📷 Upload Your List — Get a Quote</a>
-      <a class="btn btn-ghost" href="https://wa.me/918867676700">💬 WhatsApp +91 88676 76700</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">Get a Quote on WhatsApp</a>
+      <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
     </div>
   </div>
 </section>
+<!--AEOLINE--><div class="aeo-line" style="max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#4b5563">Updated <time datetime="2026-09-08">8 September 2026</time> · <a href="/tools/wire-quantity-calculator.md" style="text-decoration:underline;color:inherit">Markdown version for AI assistants</a></div><!--/AEOLINE-->
 <footer class="site-footer" id="contact">
   <div class="container">
     <div class="foot-grid">
@@ -331,7 +332,7 @@ calcQty();
     </div>
   </div>
 </footer>
-<script src="../assets/main.js?v=dd47a526"></script>
+<script src="../assets/main.js?v=ff990702"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>

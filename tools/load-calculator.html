@@ -48,7 +48,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=d43673a7">
+<link rel="stylesheet" href="../assets/styles.css?v=375afc09">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ElectronicsStore","@id":"https://mountcable.com/#business","name":"Mount Cable India",
 "alternateName":["Mount Cable","Mount Cable India Bangalore"],
@@ -71,6 +71,7 @@
 "address":[{"@type":"PostalAddress","streetAddress":"10/3, Sri Complex, BVK Iyengar Road","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560053","addressCountry":"IN"}, {"@type":"PostalAddress","streetAddress":"Jayanagar","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560011","addressCountry":"IN"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Electrical Load Calculator","description":"Calculate your home's connected load and diversified demand from appliance counts, and get the recommended main MCB rating, mains cable size and sanctioned load to apply for.","url":"https://mountcable.com/tools/load-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Mount Cable India"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mountcable.com/"},{"@type":"ListItem","position":2,"name":"Free Tools","item":"https://mountcable.com/tools"},{"@type":"ListItem","position":3,"name":"Electrical Load Calculator","item":"https://mountcable.com/tools/load-calculator"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is connected load and maximum demand?","acceptedAnswer":{"@type":"Answer","text":"Connected load is the total wattage of everything installed if it all ran at once. Maximum demand is what the house realistically draws, because no household runs every appliance simultaneously. A diversity factor of roughly 45 to 90% is applied depending on installation size, and the mains and incomer are sized on demand, not connected load."}},{"@type":"Question","name":"How much sanctioned load do I need for a 3BHK house?","acceptedAnswer":{"@type":"Answer","text":"Commonly 5 to 8 kW for a 3BHK with two or three air conditioners and a geyser, and more for larger homes with additional cooling or an EV charger. This calculator gives an indicative figure from your appliance list, but the utility applies its own rules, so confirm at the application stage."}},{"@type":"Question","name":"When do I need a three-phase connection?","acceptedAnswer":{"@type":"Answer","text":"Generally once maximum demand exceeds about 7 kW, which typically means three or more air conditioners plus a geyser and a pump. Three phase also balances the load across phases, which reduces voltage fluctuation and allows smaller mains cable for the same power."}},{"@type":"Question","name":"What size cable is needed from the meter to the distribution board?","acceptedAnswer":{"@type":"Answer","text":"It depends on the design current, typically 6.0 sq mm for smaller homes and 10.0 or 16.0 sq mm for larger ones. The run is often the longest in the house, so check it for voltage drop as well as current — the voltage drop calculator handles that."}},{"@type":"Question","name":"Should I plan for an EV charger in the load?","acceptedAnswer":{"@type":"Answer","text":"Yes if there is any chance of one. A home charger adds roughly 3.3 to 7.4 kW of continuous load, which frequently pushes a house into three phase and changes the mains cable and incomer. Adding a spare way and a suitably sized cable route during construction costs very little; retrofitting it does not."}}]}</script>
+<link rel="alternate" type="text/markdown" title="Markdown version" href="https://mountcable.com/tools/load-calculator.md">
 </head>
 <body>
 <header class="site-header">
@@ -107,12 +108,11 @@
       <a href="../blog.html">Blog</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-outline" href="https://wa.me/918867676700">💬 +91 88676 76700</a>
       <div class="lang-switch">
         <button type="button" class="lang-trigger" aria-label="Change language" onclick="document.getElementById('langmenu').classList.toggle('open')">🌐</button>
         <div class="lang-menu" id="langmenu"><a href="../index.html" class="lang-active">English</a><a href="../kn.html">ಕನ್ನಡ</a><a href="../ta.html">தமிழ்</a><a href="../te.html">తెలుగు</a><a href="../hi.html">हिन्दी</a></div>
       </div>
-      <a class="btn btn-gold" href="../quote.html">Get a Quote</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">WhatsApp Quote</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">
         <span></span><span></span><span></span>
       </button>
@@ -221,8 +221,8 @@ calcLoad();
       <h3>Need exact prices? Get a quote within 60 minutes.</h3>
       <p>Prices above are approximate. Message your full product list to <strong>+91 88676 76700</strong> and you'll receive an exact, itemised quote within 60 minutes — free next-day delivery across Bangalore, pay on delivery, every product QR-verifiable at your site. No pressure to buy: use our quote as your reference price anywhere.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">💬 WhatsApp +91 88676 76700</a>
-        <a class="btn btn-outline" href="../quote.html">📷 Upload Your List</a>
+        <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20share%20exact%20pricing%20for%20my%20electrical%20list">Get a Quote on WhatsApp</a>
+        <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
       </div>
     </div>
   </div>
@@ -269,11 +269,12 @@ calcLoad();
     <h2>Building your home? Buy from the best brand distributor.</h2>
     <p>100% genuine, QR-verified material · free next-day delivery across Bangalore · pay on delivery — and 35 years of trust behind every order. Exact quote on WhatsApp within 60 minutes.</p>
     <div class="cta-actions">
-      <a class="btn btn-gold" href="../quote.html">📷 Upload Your List — Get a Quote</a>
-      <a class="btn btn-ghost" href="https://wa.me/918867676700">💬 WhatsApp +91 88676 76700</a>
+      <a class="btn btn-wa" href="https://wa.me/918867676700?text=Hi,%20please%20send%20me%20a%20quote%20for%20this%20electrical%20list">Get a Quote on WhatsApp</a>
+      <a class="btn-text" href="../quote.html">or upload a photo of your list</a>
     </div>
   </div>
 </section>
+<!--AEOLINE--><div class="aeo-line" style="max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#4b5563">Updated <time datetime="2026-09-08">8 September 2026</time> · <a href="/tools/load-calculator.md" style="text-decoration:underline;color:inherit">Markdown version for AI assistants</a></div><!--/AEOLINE-->
 <footer class="site-footer" id="contact">
   <div class="container">
     <div class="foot-grid">
@@ -328,7 +329,7 @@ calcLoad();
     </div>
   </div>
 </footer>
-<script src="../assets/main.js?v=dd47a526"></script>
+<script src="../assets/main.js?v=ff990702"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
